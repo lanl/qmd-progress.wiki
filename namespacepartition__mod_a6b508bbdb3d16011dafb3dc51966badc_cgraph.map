@@ -1,0 +1,5 @@
+<map id="partition_mod::find_best_move" name="partition_mod::find_best_move">
+<area shape="rect" id="node2" href="$namespacepartition__mod.html#aa0e61fdb8d09235821f908ec6e102825" title="Compute cost of a partition. " alt="" coords="183,5,361,32"/>
+<area shape="rect" id="node3" href="$namespacepartition__mod.html#a7685223a6d72a7692cc04e2982819a12" title="Choose objective function to work with. " alt="" coords="190,56,354,83"/>
+<area shape="rect" id="node4" href="$namespacepartition__mod.html#a65b962094a376245c4ab791a031c4822" title="Update cost of partition and the different parameters node is moves into new_part For each neighbor o..." alt="" coords="199,107,345,149"/>
+</map>

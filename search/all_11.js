@@ -1,0 +1,28 @@
+var searchData=
+[
+  ['rand_5fnode',['rand_node',['../namespacepartition__mod.html#a1c4be14eeec8d758cc4c857334da993c',1,'partition_mod']]],
+  ['rand_5fshuffle',['rand_shuffle',['../namespacepartition__mod.html#aecb50573daa543bf998423a8e0b1561b',1,'partition_mod']]],
+  ['rank',['rank',['../structparallel__mod_1_1rankreducedata__t.html#a8d3957715cbcd582645af5fca0d9f68f',1,'parallel_mod::rankreducedata_t']]],
+  ['rankreducedata_5ft',['rankreducedata_t',['../structparallel__mod_1_1rankreducedata__t.html',1,'parallel_mod']]],
+  ['read_5fatomic_5fparameters',['read_atomic_parameters',['../namespacehuckel__latte__mod.html#abcd316c623949fd2ffba25f5498f9f89',1,'huckel_latte_mod']]],
+  ['read_5fmatrix',['read_matrix',['../namespacehamiltonian__mod.html#a247c7a414700d50969dd2f441e1fd74c',1,'hamiltonian_mod']]],
+  ['readme_2emd',['README.md',['../README_8md.html',1,'']]],
+  ['readme_2emd',['README.md',['../tests_2README_8md.html',1,'']]],
+  ['readpart',['readpart',['../namespacegraph__mod.html#af5942ac223c0dd24e9b0a69d87f6e6e3',1,'graph_mod']]],
+  ['realcoul_5ftimer',['realcoul_timer',['../namespacetimer__mod.html#ac987aa282e97254fe54b9bccf3132435',1,'timer_mod']]],
+  ['recip_5fvector',['recip_vector',['../structsystem__mod_1_1system__type.html#af9bafa29db76378472c074d7daa89c44',1,'system_mod::system_type']]],
+  ['recipcoul_5ftimer',['recipcoul_timer',['../namespacetimer__mod.html#a03f3a1e5a533034b1b8fb6763c901eba',1,'timer_mod']]],
+  ['recvparallel',['recvparallel',['../namespaceparallel__mod.html#ac9a19d9fa776c88ead2433614e900a70',1,'parallel_mod']]],
+  ['reorder',['reorder',['../structgraph__mod_1_1graph__partitioning__t.html#a11640225b071af4985b4ad6323588e78',1,'graph_mod::graph_partitioning_t']]],
+  ['reqcount',['reqcount',['../namespaceparallel__mod.html#a961ce8e3f6399db77515bd5e9c66b1c4',1,'parallel_mod']]],
+  ['requestlist',['requestlist',['../namespaceparallel__mod.html#ad8100ac8f925d7b6a44fa32d9111837d',1,'parallel_mod']]],
+  ['resindex',['resindex',['../structsystem__mod_1_1system__type.html#af48ff516d49551d52e5d159ba7f411ad',1,'system_mod::system_type']]],
+  ['respdata_5ftype',['respdata_type',['../structresponse__mod_1_1respdata__type.html',1,'response_mod']]],
+  ['respmode',['respmode',['../structresponse__mod_1_1respdata__type.html#acf4b987260989bee2a8d467aa256dd3d',1,'response_mod::respdata_type']]],
+  ['response_5fmod',['response_mod',['../namespaceresponse__mod.html',1,'']]],
+  ['response_5fmod_2ef90',['response_mod.F90',['../response__mod_8F90.html',1,'']]],
+  ['restart',['restart',['../structlatteparser__latte__mod_1_1latte__type.html#ad8db246835e35475d4e57d977eb3fdfc',1,'latteparser_latte_mod::latte_type']]],
+  ['rho',['rho',['../structsystem__mod_1_1estruct__type.html#aa66372273e4069ab9714b66dbb4814ea',1,'system_mod::estruct_type']]],
+  ['rho_5fbml',['rho_bml',['../namespacevariable__names.html#a18d01a59c9ceda31ad57bca48c88faf7',1,'variable_names']]],
+  ['rused',['rused',['../namespaceparallel__mod.html#ae4d5ff1e5dff7fcbe23237f364318ab8',1,'parallel_mod']]]
+];

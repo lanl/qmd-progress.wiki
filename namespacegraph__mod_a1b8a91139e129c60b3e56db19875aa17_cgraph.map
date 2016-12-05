@@ -1,0 +1,5 @@
+<map id="graph_mod::initgraphpartitioning" name="graph_mod::initgraphpartitioning">
+<area shape="rect" id="node2" href="$namespaceparallel__mod.html#ad0b0b7176c1d6e22b8bef904e2b9c02e" title="parallel_mod::getnranks" alt="" coords="262,5,422,32"/>
+<area shape="rect" id="node3" href="$namespaceparallel__mod.html#ab1410333fe7b7bae8d621c6f0e409ce9" title="parallel_mod::getmyrank" alt="" coords="260,56,424,83"/>
+<area shape="rect" id="node4" href="$namespaceparallel__mod.html#ade1ad2d5361d42d4fc449382900a2b8a" title="parallel_mod::printrank" alt="" coords="265,107,419,133"/>
+</map>

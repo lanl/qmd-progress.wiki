@@ -1,0 +1,28 @@
+var structgraph__mod_1_1graph__partitioning__t =
+[
+    [ "ehomo", "structgraph__mod_1_1graph__partitioning__t.html#adad2a725143f6375e106a2887b1399f9", null ],
+    [ "elumo", "structgraph__mod_1_1graph__partitioning__t.html#a3041d8419984225138d795281a12f777", null ],
+    [ "globalpartextent", "structgraph__mod_1_1graph__partitioning__t.html#afed5c007c3272af0332005a1b6dc5199", null ],
+    [ "globalpartmax", "structgraph__mod_1_1graph__partitioning__t.html#af8b7b839ca068f7035e2263c1cd4ad3d", null ],
+    [ "globalpartmin", "structgraph__mod_1_1graph__partitioning__t.html#ab519ae5facc4dfcfc6f373ff2e175bec", null ],
+    [ "localpartextent", "structgraph__mod_1_1graph__partitioning__t.html#ab137ed51df94bfa63dce4ef61f28ef2e", null ],
+    [ "localpartmax", "structgraph__mod_1_1graph__partitioning__t.html#ad78f35bec9f90972fd606ddeb8ed242d", null ],
+    [ "localpartmin", "structgraph__mod_1_1graph__partitioning__t.html#a81cd212affa3bcc400beb4c41ea25988", null ],
+    [ "maxeval", "structgraph__mod_1_1graph__partitioning__t.html#a7a22357b8b6439b194b56dfc0d51b453", null ],
+    [ "maxiter", "structgraph__mod_1_1graph__partitioning__t.html#acebdaec4ba7794e61b7ec0107b7430c2", null ],
+    [ "mineval", "structgraph__mod_1_1graph__partitioning__t.html#aee2a1609816cff4f11308cbfda0849f9", null ],
+    [ "myrank", "structgraph__mod_1_1graph__partitioning__t.html#a0f5fb60086edbf7ac874a627dccdb068", null ],
+    [ "nnodesinpart", "structgraph__mod_1_1graph__partitioning__t.html#af3733f027f4f07506501b092e5eb9018", null ],
+    [ "nnodesinpartall", "structgraph__mod_1_1graph__partitioning__t.html#a2879a061d7d3cb280307349abee8043b", null ],
+    [ "nparts", "structgraph__mod_1_1graph__partitioning__t.html#a54c5adb8eff5f6568ebae801c45a1aba", null ],
+    [ "order", "structgraph__mod_1_1graph__partitioning__t.html#a9ad4cbaca3a42e950a226d243d3ba57c", null ],
+    [ "pname", "structgraph__mod_1_1graph__partitioning__t.html#a645319e4f72198a071b44e06ea1526d2", null ],
+    [ "pp", "structgraph__mod_1_1graph__partitioning__t.html#af5d1add7eb6c3838175c830d952a7929", null ],
+    [ "reorder", "structgraph__mod_1_1graph__partitioning__t.html#a11640225b071af4985b4ad6323588e78", null ],
+    [ "sgraph", "structgraph__mod_1_1graph__partitioning__t.html#a7dd2da75619965f24e5baa6b7fb6de3c", null ],
+    [ "totalnodes", "structgraph__mod_1_1graph__partitioning__t.html#aab8ca6bb68f877943b286ad8881f7385", null ],
+    [ "totalnodes2", "structgraph__mod_1_1graph__partitioning__t.html#a21e68ac01f0c7ff60630a3fc607d7c6a", null ],
+    [ "totalparts", "structgraph__mod_1_1graph__partitioning__t.html#aae773b355997b386feb2a963b2a75c99", null ],
+    [ "totalprocs", "structgraph__mod_1_1graph__partitioning__t.html#a94ca1fd9a8cf0d43b8a8f0dc8bce3129", null ],
+    [ "vv", "structgraph__mod_1_1graph__partitioning__t.html#a05d3506d21f2d326e2cfa19ee6da36dc", null ]
+];

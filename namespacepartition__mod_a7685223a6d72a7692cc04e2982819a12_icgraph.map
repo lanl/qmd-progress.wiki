@@ -1,0 +1,8 @@
+<map id="partition_mod::costindex" name="partition_mod::costindex">
+<area shape="rect" id="node2" href="$namespacepartition__mod.html#a0557525fb0e88981259b23136a231266" title="Graph partitioning based on Simulated Annealing. " alt="" coords="229,5,413,32"/>
+<area shape="rect" id="node3" href="$namespacepartition__mod.html#accf15e052f2dffbd1cff91a9c938f07f" title="Graph partitioning based on inspired by Kernighan&#45;Lin Review METiS manual for description of k&#45;way im..." alt="" coords="248,56,395,83"/>
+<area shape="rect" id="node4" href="$namespacepartition__mod.html#a6b508bbdb3d16011dafb3dc51966badc" title="For kerlin_queue to find (vertex, new_part) pair with highest gain. " alt="" coords="257,107,386,149"/>
+<area shape="rect" id="node6" href="$namespacepartition__mod.html#a638f5a4b8b50e9a63fbe1d35de54b85e" title="partition_mod::kernlin2" alt="" coords="245,173,398,200"/>
+<area shape="rect" id="node7" href="$namespacepartition__mod.html#a48293b3943882d14e17a643e5f8d906a" title="partition_mod::simannealing_old" alt="" coords="217,224,425,251"/>
+<area shape="rect" id="node5" href="$namespacepartition__mod.html#a184252e4557c539ca12a8fffa0764d13" title="Greedy algorithm. At each step it chooses the (vertex, new_part) pair with highest gain Currently imp..." alt="" coords="473,107,620,149"/>
+</map>
