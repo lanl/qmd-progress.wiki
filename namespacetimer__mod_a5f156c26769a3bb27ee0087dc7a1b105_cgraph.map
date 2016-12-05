@@ -1,7 +1,0 @@
-<map id="timer_mod::timer_collect" name="timer_mod::timer_collect">
-<area shape="rect" id="node2" href="$namespaceparallel__mod.html#ad0b0b7176c1d6e22b8bef904e2b9c02e" title="parallel_mod::getnranks" alt="" coords="246,5,406,32"/>
-<area shape="rect" id="node3" href="$namespaceparallel__mod.html#a14799b0c47c49a6ca10058d9e59ac1b3" title="parallel_mod::sumrealparallel" alt="" coords="231,56,421,83"/>
-<area shape="rect" id="node4" href="$namespaceparallel__mod.html#ab1410333fe7b7bae8d621c6f0e409ce9" title="parallel_mod::getmyrank" alt="" coords="244,107,408,133"/>
-<area shape="rect" id="node5" href="$namespaceparallel__mod.html#a701c524daad42d89d86c6e1813b093d1" title="parallel_mod::minrankrealparallel" alt="" coords="221,157,431,184"/>
-<area shape="rect" id="node6" href="$namespaceparallel__mod.html#a126c82afa29feba047fee694ae25a963" title="parallel_mod::maxrankrealparallel" alt="" coords="219,208,433,235"/>
-</map>

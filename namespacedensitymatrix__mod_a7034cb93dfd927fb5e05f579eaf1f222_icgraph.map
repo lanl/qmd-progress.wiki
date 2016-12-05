@@ -1,5 +1,0 @@
-<map id="densitymatrix_mod::fermi" name="densitymatrix_mod::fermi">
-<area shape="rect" id="node2" href="$namespacedensitymatrix__mod.html#ac2a12b6b2180d06adffb9d8d8a616167" title="Builds the density matrix from &#160;for electronic temperature T. &#160;Where, &#160;is the matrix eigenvector and ..." alt="" coords="387,29,527,71"/>
-<area shape="rect" id="node3" href="$namespacedensitymatrix__mod.html#a276479c0e656e597b7f1eb07bdc0d48a" title="Builds the density matrix from &#160;for electronic temperature T. &#160;Where, &#160;is the matrix eigenvector and ..." alt="" coords="193,25,339,67"/>
-<area shape="rect" id="node4" href="$namespacedensitymatrix__mod.html#ab292dacbb408137824920a404f48a56c" title="Routine to compute the Fermi level given a set of eigenvalues and a temperature. It applies the Bisec..." alt="" coords="196,91,336,132"/>
-</map>

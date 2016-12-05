@@ -1,6 +1,0 @@
-<map id="ham_latte_mod::bondintegral" name="ham_latte_mod::bondintegral">
-<area shape="rect" id="node2" href="$namespaceham__latte__mod.html#a63242430636842b7195a4c45e9aa5058" title="Standard Slater&#45;Koster sp&#45;parameterization for an atomic block between a pair of atoms. " alt="" coords="243,71,380,112"/>
-<area shape="rect" id="node3" href="$namespaceham__latte__mod.html#aee997baf4f3e2ab02437251a84698682" title="Constructs Hamiltonian and Overlap Matrix. " alt="" coords="428,5,565,47"/>
-<area shape="rect" id="node4" href="$namespacehsderivative__latte__mod.html#a9f50ee36b25ecc3e28c44466d98b5512" title="This routine computes the derivative of H matrix. " alt="" coords="435,71,559,112"/>
-<area shape="rect" id="node5" href="$namespacehsderivative__latte__mod.html#a1ff6735a5cab2069602a1861af293349" title="This routine computes the derivative of S matrix. " alt="" coords="435,136,559,177"/>
-</map>

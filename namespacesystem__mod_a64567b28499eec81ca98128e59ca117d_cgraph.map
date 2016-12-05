@@ -1,5 +1,0 @@
-<map id="system_mod::write_system" name="system_mod::write_system">
-<area shape="rect" id="node2" href="$namespaceopenfiles__mod.html#a79b2cf9d6eaaec83ced74fb04bff97a7" title="Opens a file to write. " alt="" coords="236,13,403,39"/>
-<area shape="rect" id="node4" href="$namespacesystem__mod.html#acd1d290ee99b6e9fba63b803b439d957" title="Transforms the lattice vectors into lattice parameters. " alt="" coords="245,64,393,105"/>
-<area shape="rect" id="node3" href="$namespaceopenfiles__mod.html#a9fb5f6fa66e052601ab2a20325d385b8" title="Returns a unit number that is not in use. " alt="" coords="451,5,583,47"/>
-</map>

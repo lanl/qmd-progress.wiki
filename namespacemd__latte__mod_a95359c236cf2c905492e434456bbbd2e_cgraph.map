@@ -1,7 +1,0 @@
-<map id="md_latte_mod::parse_md" name="md_latte_mod::parse_md">
-<area shape="rect" id="node2" href="$namespacekernelparser__mod.html#aa496170e0f7be8f1d8b7f012c8a22ac2" title="The general parsing function. It is used to vectorize a set of &quot;keywords&quot; &quot;value&quot; pairs as included i..." alt="" coords="223,71,397,112"/>
-<area shape="rect" id="node3" href="$namespaceopenfiles__mod.html#a1a2932d4f493b30e4ba7d3549b923c43" title="Opens a file to read. " alt="" coords="458,5,601,47"/>
-<area shape="rect" id="node5" href="$namespacekernelparser__mod.html#a392eaba8703a531bc82439cfd03f60c9" title="Check for valid keywords (checks for an = sign) " alt="" coords="445,71,613,112"/>
-<area shape="rect" id="node6" href="$namespaceparallel__mod.html#ade1ad2d5361d42d4fc449382900a2b8a" title="parallel_mod::printrank" alt="" coords="453,137,606,163"/>
-<area shape="rect" id="node4" href="$namespaceopenfiles__mod.html#a9fb5f6fa66e052601ab2a20325d385b8" title="Returns a unit number that is not in use. " alt="" coords="661,5,793,47"/>
-</map>

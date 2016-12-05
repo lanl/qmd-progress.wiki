@@ -1,7 +1,0 @@
-<map id="normalize_mod::gershgorinreduction" name="normalize_mod::gershgorinreduction">
-<area shape="rect" id="node2" href="$namespaceparallel__mod.html#ad0b0b7176c1d6e22b8bef904e2b9c02e" title="parallel_mod::getnranks" alt="" coords="298,5,458,32"/>
-<area shape="rect" id="node3" href="$namespaceparallel__mod.html#a55d8964061a707b82714622e6e9b78fe" title="parallel_mod::minrealreduce" alt="" coords="286,56,470,83"/>
-<area shape="rect" id="node5" href="$namespaceparallel__mod.html#a23a25306ab1974224584eeed8da8a118" title="parallel_mod::maxrealreduce" alt="" coords="284,107,472,133"/>
-<area shape="rect" id="node4" href="$namespaceparallel__mod.html#a101b75fcbb12e00f429ea3bbcf885618" title="parallel_mod::minrealparallel" alt="" coords="522,56,709,83"/>
-<area shape="rect" id="node6" href="$namespaceparallel__mod.html#aced54b4e4b2f2105b835270663f6338b" title="parallel_mod::maxrealparallel" alt="" coords="520,107,711,133"/>
-</map>

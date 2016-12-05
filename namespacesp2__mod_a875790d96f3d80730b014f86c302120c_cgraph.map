@@ -1,8 +1,0 @@
-<map id="sp2_mod::sp2_alg1_seq" name="sp2_mod::sp2_alg1_seq">
-<area shape="rect" id="node2" href="$namespacenormalize__mod.html#adc6d0ecb21e0b6092940c2e08a7cd401" title="Normalize a Hamiltonian matrix prior to running the SP2 algorithm. " alt="" coords="226,5,401,32"/>
-<area shape="rect" id="node3" href="$namespaceparallel__mod.html#ad0b0b7176c1d6e22b8bef904e2b9c02e" title="parallel_mod::getnranks" alt="" coords="233,56,393,83"/>
-<area shape="rect" id="node4" href="$namespaceparallel__mod.html#aef08d8533daf3be1d3647be8fba92149" title="parallel_mod::sumrealreduce3" alt="" coords="216,107,411,133"/>
-<area shape="rect" id="node6" href="$namespaceparallel__mod.html#ade1ad2d5361d42d4fc449382900a2b8a" title="parallel_mod::printrank" alt="" coords="237,157,390,184"/>
-<area shape="rect" id="node7" href="$namespaceparallel__mod.html#ad3af74279a2593716a0112af04050815" title="parallel_mod::allgatherparallel" alt="" coords="217,208,410,235"/>
-<area shape="rect" id="node5" href="$namespaceparallel__mod.html#a14799b0c47c49a6ca10058d9e59ac1b3" title="parallel_mod::sumrealparallel" alt="" coords="459,107,649,133"/>
-</map>

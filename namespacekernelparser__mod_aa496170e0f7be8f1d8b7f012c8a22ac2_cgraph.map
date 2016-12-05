@@ -1,6 +1,0 @@
-<map id="kernelparser_mod::parsing_kernel" name="kernelparser_mod::parsing_kernel">
-<area shape="rect" id="node2" href="$namespaceopenfiles__mod.html#a1a2932d4f493b30e4ba7d3549b923c43" title="Opens a file to read. " alt="" coords="241,5,383,47"/>
-<area shape="rect" id="node4" href="$namespacekernelparser__mod.html#a392eaba8703a531bc82439cfd03f60c9" title="Check for valid keywords (checks for an = sign) " alt="" coords="228,71,396,112"/>
-<area shape="rect" id="node5" href="$namespaceparallel__mod.html#ade1ad2d5361d42d4fc449382900a2b8a" title="parallel_mod::printrank" alt="" coords="235,137,389,163"/>
-<area shape="rect" id="node3" href="$namespaceopenfiles__mod.html#a9fb5f6fa66e052601ab2a20325d385b8" title="Returns a unit number that is not in use. " alt="" coords="444,5,576,47"/>
-</map>

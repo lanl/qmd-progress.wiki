@@ -1,7 +1,0 @@
-<map id="extras_mod::mls" name="extras_mod::mls">
-<area shape="rect" id="node2" href="$namespacegenz__mod.html#a5b1718954efae8a117ca96670cf912d3" title="Usual subroutine involving diagonalization. " alt="" coords="179,5,327,32"/>
-<area shape="rect" id="node4" href="$namespacegenz__mod.html#aac61a92bdc2090dddfe0c67a15200d9d" title="Inverse factorization using niklasson&#39;s algorithm. " alt="" coords="381,81,544,108"/>
-<area shape="rect" id="node6" href="$namespacegenz__mod.html#ad4d4d15915b3258129f0f2a59f377c0b" title="genz_mod::genz_sp_ref" alt="" coords="172,107,333,133"/>
-<area shape="rect" id="node3" href="$main_8F90.html#a8ec2266d83cd6c0b762cbcbc92c0af3d" title="Applies a series of tests. The name of the test is pased by an argument. To use this program run: ..." alt="" coords="437,5,488,32"/>
-<area shape="rect" id="node5" href="$namespacegenz__mod.html#ab3024bb28d8ea6245b87da1ec3de1546" title="Generates the Z matrix. " alt="" coords="592,81,732,108"/>
-</map>

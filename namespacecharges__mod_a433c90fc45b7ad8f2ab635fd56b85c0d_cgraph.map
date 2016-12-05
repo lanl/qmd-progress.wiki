@@ -1,4 +1,0 @@
-<map id="charges_mod::prg_get_charges" name="charges_mod::prg_get_charges">
-<area shape="rect" id="node2" href="$namespaceparallel__mod.html#ad0b0b7176c1d6e22b8bef904e2b9c02e" title="parallel_mod::getnranks" alt="" coords="221,5,381,32"/>
-<area shape="rect" id="node3" href="$namespaceparallel__mod.html#ad3af74279a2593716a0112af04050815" title="parallel_mod::allgatherparallel" alt="" coords="204,56,397,83"/>
-</map>

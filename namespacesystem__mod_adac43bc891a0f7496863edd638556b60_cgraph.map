@@ -1,9 +1,0 @@
-<map id="system_mod::parse_system" name="system_mod::parse_system">
-<area shape="rect" id="node2" href="$namespacesystem__mod.html#a991acd2ca7e07eb32de841170aea3c32" title="Get the name and extension of a file. " alt="" coords="240,5,441,32"/>
-<area shape="rect" id="node3" href="$namespaceopenfiles__mod.html#a1a2932d4f493b30e4ba7d3549b923c43" title="Opens a file to read. " alt="" coords="269,57,412,98"/>
-<area shape="rect" id="node5" href="$namespaceptable__mod.html#af19f357b52d380626faaf3d80fe2f415" title="ptable_mod::element\l_atomic_number" alt="" coords="269,122,412,163"/>
-<area shape="rect" id="node6" href="$namespaceptable__mod.html#a2c8523eebf4ef3585fffce4349daa68f" title="ptable_mod::element\l_atomic_number_upper" alt="" coords="262,187,419,229"/>
-<area shape="rect" id="node7" href="$namespacesystem__mod.html#a787314c994faa13e04765c7c509e5e73" title="Transforms the lattice parameters into lattice vectors. " alt="" coords="255,253,426,294"/>
-<area shape="rect" id="node8" href="$namespaceopenfiles__mod.html#a79b2cf9d6eaaec83ced74fb04bff97a7" title="Opens a file to write. " alt="" coords="257,319,424,345"/>
-<area shape="rect" id="node4" href="$namespaceopenfiles__mod.html#a9fb5f6fa66e052601ab2a20325d385b8" title="Returns a unit number that is not in use. " alt="" coords="489,185,621,226"/>
-</map>

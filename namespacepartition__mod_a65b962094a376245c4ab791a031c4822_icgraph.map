@@ -1,8 +1,0 @@
-<map id="partition_mod::update_costpartition" name="partition_mod::update_costpartition">
-<area shape="rect" id="node2" href="$namespacepartition__mod.html#a0557525fb0e88981259b23136a231266" title="Graph partitioning based on Simulated Annealing. " alt="" coords="212,5,396,32"/>
-<area shape="rect" id="node3" href="$namespacepartition__mod.html#accf15e052f2dffbd1cff91a9c938f07f" title="Graph partitioning based on inspired by Kernighan&#45;Lin Review METiS manual for description of k&#45;way im..." alt="" coords="231,56,377,83"/>
-<area shape="rect" id="node4" href="$namespacepartition__mod.html#a184252e4557c539ca12a8fffa0764d13" title="Greedy algorithm. At each step it chooses the (vertex, new_part) pair with highest gain Currently imp..." alt="" coords="456,129,603,170"/>
-<area shape="rect" id="node5" href="$namespacepartition__mod.html#a6b508bbdb3d16011dafb3dc51966badc" title="For kerlin_queue to find (vertex, new_part) pair with highest gain. " alt="" coords="239,158,369,199"/>
-<area shape="rect" id="node6" href="$namespacepartition__mod.html#a638f5a4b8b50e9a63fbe1d35de54b85e" title="partition_mod::kernlin2" alt="" coords="227,224,381,251"/>
-<area shape="rect" id="node7" href="$namespacepartition__mod.html#a48293b3943882d14e17a643e5f8d906a" title="partition_mod::simannealing_old" alt="" coords="200,275,408,301"/>
-</map>

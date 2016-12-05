@@ -1,6 +1,0 @@
-<map id="parallel_mod::sumrealreduce2" name="parallel_mod::sumrealreduce2">
-<area shape="rect" id="node2" href="$namespacesp2__mod.html#aabe1daa498127fd0a9315724f3a53114" title="Calculates the density matrix from a Hamiltonian matrix by purification. The method implemented here ..." alt="" coords="248,5,391,32"/>
-<area shape="rect" id="node4" href="$namespacesp2__mod.html#ae73d9e4b71bdd4b43f24fc368e46b5ae" title="sp2_mod::sp2_alg2" alt="" coords="252,56,387,83"/>
-<area shape="rect" id="node5" href="$namespacesp2__mod.html#a7867ea45bbc8c0792cf818784d6fab70" title="sp2_mod::sp2_alg1" alt="" coords="252,107,387,133"/>
-<area shape="rect" id="node3" href="$main_8F90.html#a8ec2266d83cd6c0b762cbcbc92c0af3d" title="Applies a series of tests. The name of the test is pased by an argument. To use this program run: ..." alt="" coords="439,56,489,83"/>
-</map>

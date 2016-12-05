@@ -1,5 +1,0 @@
-<map id="system_mod::vectors_to_parameters" name="system_mod::vectors_to_parameters">
-<area shape="rect" id="node2" href="$namespacesystem__mod.html#a64567b28499eec81ca98128e59ca117d" title="Write system in .xyz, .dat or pdb file. " alt="" coords="207,5,390,32"/>
-<area shape="rect" id="node4" href="$namespacesystem__mod.html#a623b30bf28d958832d345e5b1624fca7" title="Write trajectory in .xyz, .dat or pdb file. " alt="" coords="201,56,396,83"/>
-<area shape="rect" id="node3" href="$main_8F90.html#a8ec2266d83cd6c0b762cbcbc92c0af3d" title="Applies a series of tests. The name of the test is pased by an argument. To use this program run: ..." alt="" coords="444,5,495,32"/>
-</map>

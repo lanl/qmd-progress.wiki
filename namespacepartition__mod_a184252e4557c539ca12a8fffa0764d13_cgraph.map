@@ -1,6 +1,0 @@
-<map id="partition_mod::kernlin_queue" name="partition_mod::kernlin_queue">
-<area shape="rect" id="node2" href="$namespacepartition__mod.html#a6b508bbdb3d16011dafb3dc51966badc" title="For kerlin_queue to find (vertex, new_part) pair with highest gain. " alt="" coords="200,49,329,90"/>
-<area shape="rect" id="node5" href="$namespacepartition__mod.html#a65b962094a376245c4ab791a031c4822" title="Update cost of partition and the different parameters node is moves into new_part For each neighbor o..." alt="" coords="393,107,540,149"/>
-<area shape="rect" id="node3" href="$namespacepartition__mod.html#aa0e61fdb8d09235821f908ec6e102825" title="Compute cost of a partition. " alt="" coords="377,5,556,32"/>
-<area shape="rect" id="node4" href="$namespacepartition__mod.html#a7685223a6d72a7692cc04e2982819a12" title="Choose objective function to work with. " alt="" coords="385,56,549,83"/>
-</map>

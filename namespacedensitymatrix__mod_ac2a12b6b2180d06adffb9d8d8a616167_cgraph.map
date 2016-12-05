@@ -1,5 +1,0 @@
-<map id="densitymatrix_mod::build_density_t" name="densitymatrix_mod::build_density_t">
-<area shape="rect" id="node2" href="$namespaceparallel__mod.html#ade1ad2d5361d42d4fc449382900a2b8a" title="parallel_mod::printrank" alt="" coords="193,5,347,32"/>
-<area shape="rect" id="node3" href="$namespacedensitymatrix__mod.html#ab292dacbb408137824920a404f48a56c" title="Routine to compute the Fermi level given a set of eigenvalues and a temperature. It applies the Bisec..." alt="" coords="200,57,340,98"/>
-<area shape="rect" id="node4" href="$namespacedensitymatrix__mod.html#a7034cb93dfd927fb5e05f579eaf1f222" title="Gives the Fermi distribution value for energy e. " alt="" coords="395,86,535,127"/>
-</map>
