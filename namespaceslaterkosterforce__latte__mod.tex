@@ -1,0 +1,75 @@
+\hypertarget{namespaceslaterkosterforce__latte__mod}{}\section{slaterkosterforce\+\_\+latte\+\_\+mod Module Reference}
+\label{namespaceslaterkosterforce__latte__mod}\index{slaterkosterforce\+\_\+latte\+\_\+mod@{slaterkosterforce\+\_\+latte\+\_\+mod}}
+
+
+Slater-\/\+Koster force module.  
+
+
+\subsection*{Functions/\+Subroutines}
+\begin{DoxyCompactItemize}
+\item 
+subroutine, public \hyperlink{namespaceslaterkosterforce__latte__mod_a64c7adfcea0cdadb5dfbf91d1e7d66a7}{get\+\_\+skforce} (Nr\+\_\+atoms, rho\+\_\+bml, d\+H0x\+\_\+bml, d\+H0y\+\_\+bml, d\+H0z\+\_\+bml, hindex, S\+K\+Force, threshold)
+\begin{DoxyCompactList}\small\item\em Gets the SK contribution to the force. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\subsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+integer, parameter \hyperlink{namespaceslaterkosterforce__latte__mod_abf89523207ffb569a18792454f7c1283}{dp} = kind(1.\+0d0)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Slater-\/\+Koster force module. 
+
+Module to compute the Slater-\/\+Koster contribution to the force. 
+
+\subsection{Function/\+Subroutine Documentation}
+\index{slaterkosterforce\+\_\+latte\+\_\+mod@{slaterkosterforce\+\_\+latte\+\_\+mod}!get\+\_\+skforce@{get\+\_\+skforce}}
+\index{get\+\_\+skforce@{get\+\_\+skforce}!slaterkosterforce\+\_\+latte\+\_\+mod@{slaterkosterforce\+\_\+latte\+\_\+mod}}
+\subsubsection[{\texorpdfstring{get\+\_\+skforce(\+Nr\+\_\+atoms, rho\+\_\+bml, d\+H0x\+\_\+bml, d\+H0y\+\_\+bml, d\+H0z\+\_\+bml, hindex, S\+K\+Force, threshold)}{get_skforce(Nr_atoms, rho_bml, dH0x_bml, dH0y_bml, dH0z_bml, hindex, SKForce, threshold)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public slaterkosterforce\+\_\+latte\+\_\+mod\+::get\+\_\+skforce (
+\begin{DoxyParamCaption}
+\item[{integer, intent(in)}]{Nr\+\_\+atoms, }
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(in)}]{rho\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(in)}]{d\+H0x\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(in)}]{d\+H0y\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(in)}]{d\+H0z\+\_\+bml, }
+\item[{integer, dimension(\+:,\+:), intent(in)}]{hindex, }
+\item[{real({\bf dp}), dimension(\+:,\+:), intent(inout), allocatable}]{S\+K\+Force, }
+\item[{real({\bf dp}), intent(in)}]{threshold}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceslaterkosterforce__latte__mod_a64c7adfcea0cdadb5dfbf91d1e7d66a7}{}\label{namespaceslaterkosterforce__latte__mod_a64c7adfcea0cdadb5dfbf91d1e7d66a7}
+
+
+Gets the SK contribution to the force. 
+
+\begin{DoxyNote}{Note}
+This is computed from\+: from $ Tr[\rho \frac{dH0}{dR}] $ 
+\end{DoxyNote}
+
+\begin{DoxyParams}{Parameters}
+{\em Nr\+\_\+atoms} & Number of atoms. \\
+\hline
+{\em rho\+\_\+bml} & Density matrix. \\
+\hline
+{\em d\+H0x\+\_\+bml} & x derivative of H0. \\
+\hline
+{\em d\+H0y\+\_\+bml} & y derivative of H0. \\
+\hline
+{\em d\+H0z\+\_\+bml} & z derivative of H0. \\
+\hline
+{\em hindex} & Contains the Hamiltonian indices for every atom (see get\+\_\+hindex). \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 30 of file slaterkosterforce\+\_\+latte\+\_\+mod.\+F90.
+
+
+
+\subsection{Variable Documentation}
+\index{slaterkosterforce\+\_\+latte\+\_\+mod@{slaterkosterforce\+\_\+latte\+\_\+mod}!dp@{dp}}
+\index{dp@{dp}!slaterkosterforce\+\_\+latte\+\_\+mod@{slaterkosterforce\+\_\+latte\+\_\+mod}}
+\subsubsection[{\texorpdfstring{dp}{dp}}]{\setlength{\rightskip}{0pt plus 5cm}integer, parameter slaterkosterforce\+\_\+latte\+\_\+mod\+::dp = kind(1.\+0d0)\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{namespaceslaterkosterforce__latte__mod_abf89523207ffb569a18792454f7c1283}{}\label{namespaceslaterkosterforce__latte__mod_abf89523207ffb569a18792454f7c1283}
+
+
+Definition at line 13 of file slaterkosterforce\+\_\+latte\+\_\+mod.\+F90.
+

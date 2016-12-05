@@ -1,0 +1,306 @@
+\hypertarget{namespacesp2__fermi__mod}{}\section{sp2\+\_\+fermi\+\_\+mod Module Reference}
+\label{namespacesp2__fermi__mod}\index{sp2\+\_\+fermi\+\_\+mod@{sp2\+\_\+fermi\+\_\+mod}}
+
+
+The S\+P2 Fermi module.  
+
+
+\subsection*{Functions/\+Subroutines}
+\begin{DoxyCompactItemize}
+\item 
+subroutine, public \hyperlink{namespacesp2__fermi__mod_a73827d7284c9e49ac6e5444fe32d5bcc}{sp2\+\_\+fermi\+\_\+init} (h\+\_\+bml, nsteps, nocc, tscale, threshold, occ\+Err\+Limit, trace\+Limit, x\+\_\+bml, mu, beta, h1, hN, sgnlist)
+\begin{DoxyCompactList}\small\item\em Truncated S\+P2 initiialization. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacesp2__fermi__mod_a765a1da737074653658cd9439840086e}{sp2\+\_\+fermi} (h\+\_\+bml, osteps, nsteps, nocc, mu, beta, h1, hN, sgnlist, threshold, eps, trace\+Limit, x\+\_\+bml)
+\begin{DoxyCompactList}\small\item\em Calculate Truncated S\+P2. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacesp2__fermi__mod_aaace718abfc932d77029cc13eb572e04}{sp2\+\_\+entropy} (mu, h1, hN, nsteps, sgnlist, GG, ee)
+\begin{DoxyCompactList}\small\item\em Calculate S\+P2 entropy using gaussian quadrature. Note that GG and ee are allocated and returned from this routine. \end{DoxyCompactList}\item 
+real(\hyperlink{namespacesp2__fermi__mod_aee38f9911a712e342b36b0c0aacbcd8c}{dp}) function, public \hyperlink{namespacesp2__fermi__mod_a4bb54577e999cb1b252fa9e5e1d1a049}{sp2\+\_\+entropy\+\_\+ts} (D0\+\_\+bml, GG, ee)
+\begin{DoxyCompactList}\small\item\em Test S\+P2 entropy. Get the entrophy contribution TS to the total free energy. \end{DoxyCompactList}\item 
+real(\hyperlink{namespacesp2__fermi__mod_aee38f9911a712e342b36b0c0aacbcd8c}{dp}) function, public \hyperlink{namespacesp2__fermi__mod_a4892d7f10c0fb78149c3c22c621c251f}{sp2\+\_\+inverse} (f, mu, h1, hN, nsteps, sgnlist)
+\begin{DoxyCompactList}\small\item\em Calculate the S\+P2 inverse. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\subsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+integer, parameter \hyperlink{namespacesp2__fermi__mod_aee38f9911a712e342b36b0c0aacbcd8c}{dp} = kind(1.\+0d0)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+The S\+P2 Fermi module. 
+
+\subsection{Function/\+Subroutine Documentation}
+\index{sp2\+\_\+fermi\+\_\+mod@{sp2\+\_\+fermi\+\_\+mod}!sp2\+\_\+entropy@{sp2\+\_\+entropy}}
+\index{sp2\+\_\+entropy@{sp2\+\_\+entropy}!sp2\+\_\+fermi\+\_\+mod@{sp2\+\_\+fermi\+\_\+mod}}
+\subsubsection[{\texorpdfstring{sp2\+\_\+entropy(mu, h1, h\+N, nsteps, sgnlist, G\+G, ee)}{sp2_entropy(mu, h1, hN, nsteps, sgnlist, GG, ee)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public sp2\+\_\+fermi\+\_\+mod\+::sp2\+\_\+entropy (
+\begin{DoxyParamCaption}
+\item[{real({\bf dp}), intent(in)}]{mu, }
+\item[{real({\bf dp}), intent(in)}]{h1, }
+\item[{real({\bf dp}), intent(in)}]{hN, }
+\item[{integer, intent(in)}]{nsteps, }
+\item[{integer, dimension(\+:), intent(in)}]{sgnlist, }
+\item[{real({\bf dp}), dimension(\+:), intent(inout), allocatable}]{GG, }
+\item[{real({\bf dp}), dimension(\+:), intent(inout), allocatable}]{ee}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacesp2__fermi__mod_aaace718abfc932d77029cc13eb572e04}{}\label{namespacesp2__fermi__mod_aaace718abfc932d77029cc13eb572e04}
+
+
+Calculate S\+P2 entropy using gaussian quadrature. Note that GG and ee are allocated and returned from this routine. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em mu} & Shifted chemical potential \\
+\hline
+{\em h1} & Minimum scaled Gershgorin bound \\
+\hline
+{\em hN} & Maximum scaled Gershgorin bound \\
+\hline
+{\em nsteps} & Number of S\+P2 steps \\
+\hline
+{\em sgnlist} & S\+P2 sequence \\
+\hline
+{\em GG} & Entropy function \\
+\hline
+{\em ee} & 1D mesh \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 261 of file sp2\+\_\+fermi\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=326pt]{namespacesp2__fermi__mod_aaace718abfc932d77029cc13eb572e04_cgraph}
+\end{center}
+\end{figure}
+
+
+\index{sp2\+\_\+fermi\+\_\+mod@{sp2\+\_\+fermi\+\_\+mod}!sp2\+\_\+entropy\+\_\+ts@{sp2\+\_\+entropy\+\_\+ts}}
+\index{sp2\+\_\+entropy\+\_\+ts@{sp2\+\_\+entropy\+\_\+ts}!sp2\+\_\+fermi\+\_\+mod@{sp2\+\_\+fermi\+\_\+mod}}
+\subsubsection[{\texorpdfstring{sp2\+\_\+entropy\+\_\+ts(\+D0\+\_\+bml, G\+G, ee)}{sp2_entropy_ts(D0_bml, GG, ee)}}]{\setlength{\rightskip}{0pt plus 5cm}real({\bf dp}) function, public sp2\+\_\+fermi\+\_\+mod\+::sp2\+\_\+entropy\+\_\+ts (
+\begin{DoxyParamCaption}
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(in)}]{D0\+\_\+bml, }
+\item[{real({\bf dp}), dimension(\+:), intent(in)}]{GG, }
+\item[{real({\bf dp}), dimension(\+:), intent(in)}]{ee}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacesp2__fermi__mod_a4bb54577e999cb1b252fa9e5e1d1a049}{}\label{namespacesp2__fermi__mod_a4bb54577e999cb1b252fa9e5e1d1a049}
+
+
+Test S\+P2 entropy. Get the entrophy contribution TS to the total free energy. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em D0\+\_\+bml} & B\+ML matrix? \\
+\hline
+{\em GG} & Entropy function \\
+\hline
+{\em ee} & 1D mesh \\
+\hline
+{\em TS} & Energy contribution \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 324 of file sp2\+\_\+fermi\+\_\+mod.\+F90.
+
+\index{sp2\+\_\+fermi\+\_\+mod@{sp2\+\_\+fermi\+\_\+mod}!sp2\+\_\+fermi@{sp2\+\_\+fermi}}
+\index{sp2\+\_\+fermi@{sp2\+\_\+fermi}!sp2\+\_\+fermi\+\_\+mod@{sp2\+\_\+fermi\+\_\+mod}}
+\subsubsection[{\texorpdfstring{sp2\+\_\+fermi(h\+\_\+bml, osteps, nsteps, nocc, mu, beta, h1, h\+N, sgnlist, threshold, eps, trace\+Limit, x\+\_\+bml)}{sp2_fermi(h_bml, osteps, nsteps, nocc, mu, beta, h1, hN, sgnlist, threshold, eps, traceLimit, x_bml)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public sp2\+\_\+fermi\+\_\+mod\+::sp2\+\_\+fermi (
+\begin{DoxyParamCaption}
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(in)}]{h\+\_\+bml, }
+\item[{integer, intent(in)}]{osteps, }
+\item[{integer, intent(in)}]{nsteps, }
+\item[{real({\bf dp}), intent(in)}]{nocc, }
+\item[{real({\bf dp}), intent(inout)}]{mu, }
+\item[{real({\bf dp}), intent(in)}]{beta, }
+\item[{real({\bf dp}), intent(in)}]{h1, }
+\item[{real({\bf dp}), intent(in)}]{hN, }
+\item[{integer, dimension(\+:), intent(in)}]{sgnlist, }
+\item[{real({\bf dp}), intent(in)}]{threshold, }
+\item[{real({\bf dp}), intent(in)}]{eps, }
+\item[{real({\bf dp}), intent(in)}]{trace\+Limit, }
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(inout)}]{x\+\_\+bml}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacesp2__fermi__mod_a765a1da737074653658cd9439840086e}{}\label{namespacesp2__fermi__mod_a765a1da737074653658cd9439840086e}
+
+
+Calculate Truncated S\+P2. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em h\+\_\+bml} & Hamiltonian matrix \\
+\hline
+{\em osteps} & Outer loop steps \\
+\hline
+{\em nsteps} & Number of sequence branches \\
+\hline
+{\em nocc} & Number of occupation states \\
+\hline
+{\em mu} & Shifted chemical potential \\
+\hline
+{\em beta} & Inverse temperature \\
+\hline
+{\em h1} & Minimum scaled Gershgorin bound. \\
+\hline
+{\em hN} & Maximum scaled Gershgorin bound. \\
+\hline
+{\em sgnlist} & S\+P2 sequence \\
+\hline
+{\em threshold} & Threshold for multiplies \\
+\hline
+{\em eps} & Occupation error limit \\
+\hline
+{\em trace\+Limit} & Trace limit \\
+\hline
+{\em x\+\_\+bml} & Output density matrix \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 174 of file sp2\+\_\+fermi\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacesp2__fermi__mod_a765a1da737074653658cd9439840086e_cgraph}
+\end{center}
+\end{figure}
+
+
+\index{sp2\+\_\+fermi\+\_\+mod@{sp2\+\_\+fermi\+\_\+mod}!sp2\+\_\+fermi\+\_\+init@{sp2\+\_\+fermi\+\_\+init}}
+\index{sp2\+\_\+fermi\+\_\+init@{sp2\+\_\+fermi\+\_\+init}!sp2\+\_\+fermi\+\_\+mod@{sp2\+\_\+fermi\+\_\+mod}}
+\subsubsection[{\texorpdfstring{sp2\+\_\+fermi\+\_\+init(h\+\_\+bml, nsteps, nocc, tscale, threshold, occ\+Err\+Limit, trace\+Limit, x\+\_\+bml, mu, beta, h1, h\+N, sgnlist)}{sp2_fermi_init(h_bml, nsteps, nocc, tscale, threshold, occErrLimit, traceLimit, x_bml, mu, beta, h1, hN, sgnlist)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public sp2\+\_\+fermi\+\_\+mod\+::sp2\+\_\+fermi\+\_\+init (
+\begin{DoxyParamCaption}
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(in)}]{h\+\_\+bml, }
+\item[{integer, intent(in)}]{nsteps, }
+\item[{real({\bf dp}), intent(in)}]{nocc, }
+\item[{real({\bf dp}), intent(in)}]{tscale, }
+\item[{real({\bf dp}), intent(in)}]{threshold, }
+\item[{real({\bf dp}), intent(in)}]{occ\+Err\+Limit, }
+\item[{real({\bf dp}), intent(in)}]{trace\+Limit, }
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(inout)}]{x\+\_\+bml, }
+\item[{real({\bf dp}), intent(inout)}]{mu, }
+\item[{real({\bf dp}), intent(inout)}]{beta, }
+\item[{real({\bf dp}), intent(inout)}]{h1, }
+\item[{real({\bf dp}), intent(inout)}]{hN, }
+\item[{integer, dimension(\+:), intent(inout)}]{sgnlist}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacesp2__fermi__mod_a73827d7284c9e49ac6e5444fe32d5bcc}{}\label{namespacesp2__fermi__mod_a73827d7284c9e49ac6e5444fe32d5bcc}
+
+
+Truncated S\+P2 initiialization. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em h\+\_\+bml} & Input Hamiltonian matrix. \\
+\hline
+{\em nsteps} & Number of sp2 iterations. \\
+\hline
+{\em nocc} & Number of occupied states. \\
+\hline
+{\em tscale} & Temperature rescaling factor. \\
+\hline
+{\em threshold} & Threshold for multiplication. \\
+\hline
+{\em occ\+Err\+Limit} & Occupation error limit. \\
+\hline
+{\em trace\+Limit} & Trace limit. \\
+\hline
+{\em x\+\_\+bml} & Output initial matrix. \\
+\hline
+{\em mu} & Shifted chemical potential \\
+\hline
+{\em beta} & Output inverse temperature. \\
+\hline
+{\em h1} & Output temperature-\/scaled minimum gershgorin bound. \\
+\hline
+{\em hN} & Output temperature-\/scaled maximum gershgorin bound. \\
+\hline
+{\em sgnlist} & S\+P2 sequence \\
+\hline
+\end{DoxyParams}
+Calculate Gershgorin bounds and rescale
+
+Determine sequence branching first time through 
+
+Definition at line 45 of file sp2\+\_\+fermi\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacesp2__fermi__mod_a73827d7284c9e49ac6e5444fe32d5bcc_cgraph}
+\end{center}
+\end{figure}
+
+
+\index{sp2\+\_\+fermi\+\_\+mod@{sp2\+\_\+fermi\+\_\+mod}!sp2\+\_\+inverse@{sp2\+\_\+inverse}}
+\index{sp2\+\_\+inverse@{sp2\+\_\+inverse}!sp2\+\_\+fermi\+\_\+mod@{sp2\+\_\+fermi\+\_\+mod}}
+\subsubsection[{\texorpdfstring{sp2\+\_\+inverse(f, mu, h1, h\+N, nsteps, sgnlist)}{sp2_inverse(f, mu, h1, hN, nsteps, sgnlist)}}]{\setlength{\rightskip}{0pt plus 5cm}real({\bf dp}) function, public sp2\+\_\+fermi\+\_\+mod\+::sp2\+\_\+inverse (
+\begin{DoxyParamCaption}
+\item[{real({\bf dp}), intent(in)}]{f, }
+\item[{real({\bf dp}), intent(in)}]{mu, }
+\item[{real({\bf dp}), intent(in)}]{h1, }
+\item[{real({\bf dp}), intent(in)}]{hN, }
+\item[{integer, intent(in)}]{nsteps, }
+\item[{integer, dimension(\+:), intent(in)}]{sgnlist}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacesp2__fermi__mod_a4892d7f10c0fb78149c3c22c621c251f}{}\label{namespacesp2__fermi__mod_a4892d7f10c0fb78149c3c22c621c251f}
+
+
+Calculate the S\+P2 inverse. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em f} & Occupation factor \\
+\hline
+{\em mu} & Shifted chemical potential \\
+\hline
+{\em h1} & Minimum scaled Gershgorin bound \\
+\hline
+{\em hN} & Maximum scaled Gershgorin bound \\
+\hline
+{\em nsteps} & Numbers of S\+P2 iterations \\
+\hline
+{\em sgnlist} & S\+P2 sequence \\
+\hline
+{\em ee} & Energy value \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 375 of file sp2\+\_\+fermi\+\_\+mod.\+F90.
+
+
+
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=326pt]{namespacesp2__fermi__mod_a4892d7f10c0fb78149c3c22c621c251f_icgraph}
+\end{center}
+\end{figure}
+
+
+
+
+\subsection{Variable Documentation}
+\index{sp2\+\_\+fermi\+\_\+mod@{sp2\+\_\+fermi\+\_\+mod}!dp@{dp}}
+\index{dp@{dp}!sp2\+\_\+fermi\+\_\+mod@{sp2\+\_\+fermi\+\_\+mod}}
+\subsubsection[{\texorpdfstring{dp}{dp}}]{\setlength{\rightskip}{0pt plus 5cm}integer, parameter sp2\+\_\+fermi\+\_\+mod\+::dp = kind(1.\+0d0)\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{namespacesp2__fermi__mod_aee38f9911a712e342b36b0c0aacbcd8c}{}\label{namespacesp2__fermi__mod_aee38f9911a712e342b36b0c0aacbcd8c}
+
+
+Definition at line 19 of file sp2\+\_\+fermi\+\_\+mod.\+F90.
+

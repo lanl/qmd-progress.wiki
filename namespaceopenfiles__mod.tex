@@ -1,0 +1,145 @@
+\hypertarget{namespaceopenfiles__mod}{}\section{openfiles\+\_\+mod Module Reference}
+\label{namespaceopenfiles__mod}\index{openfiles\+\_\+mod@{openfiles\+\_\+mod}}
+
+
+Module to handle input output files for the P\+R\+O\+G\+R\+E\+SS lib.  
+
+
+\subsection*{Functions/\+Subroutines}
+\begin{DoxyCompactItemize}
+\item 
+integer function, public \hyperlink{namespaceopenfiles__mod_a9fb5f6fa66e052601ab2a20325d385b8}{get\+\_\+file\+\_\+unit} (io\+\_\+max)
+\begin{DoxyCompactList}\small\item\em Returns a unit number that is not in use. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespaceopenfiles__mod_a79b2cf9d6eaaec83ced74fb04bff97a7}{open\+\_\+file} (io, name)
+\begin{DoxyCompactList}\small\item\em Opens a file to write. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespaceopenfiles__mod_a1a2932d4f493b30e4ba7d3549b923c43}{open\+\_\+file\+\_\+to\+\_\+read} (io, name)
+\begin{DoxyCompactList}\small\item\em Opens a file to read. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Module to handle input output files for the P\+R\+O\+G\+R\+E\+SS lib. 
+
+\subsection{Function/\+Subroutine Documentation}
+\index{openfiles\+\_\+mod@{openfiles\+\_\+mod}!get\+\_\+file\+\_\+unit@{get\+\_\+file\+\_\+unit}}
+\index{get\+\_\+file\+\_\+unit@{get\+\_\+file\+\_\+unit}!openfiles\+\_\+mod@{openfiles\+\_\+mod}}
+\subsubsection[{\texorpdfstring{get\+\_\+file\+\_\+unit(io\+\_\+max)}{get_file_unit(io_max)}}]{\setlength{\rightskip}{0pt plus 5cm}integer function, public openfiles\+\_\+mod\+::get\+\_\+file\+\_\+unit (
+\begin{DoxyParamCaption}
+\item[{integer}]{io\+\_\+max}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceopenfiles__mod_a9fb5f6fa66e052601ab2a20325d385b8}{}\label{namespaceopenfiles__mod_a9fb5f6fa66e052601ab2a20325d385b8}
+
+
+Returns a unit number that is not in use. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em io\+\_\+max} & Maximum units to search. \\
+\hline
+{\em get\+\_\+file\+\_\+unit} & Unit return to use for the file. \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 19 of file openfiles\+\_\+mod.\+F90.
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespaceopenfiles__mod_a9fb5f6fa66e052601ab2a20325d385b8_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{openfiles\+\_\+mod@{openfiles\+\_\+mod}!open\+\_\+file@{open\+\_\+file}}
+\index{open\+\_\+file@{open\+\_\+file}!openfiles\+\_\+mod@{openfiles\+\_\+mod}}
+\subsubsection[{\texorpdfstring{open\+\_\+file(io, name)}{open_file(io, name)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public openfiles\+\_\+mod\+::open\+\_\+file (
+\begin{DoxyParamCaption}
+\item[{integer}]{io, }
+\item[{character(len=$\ast$)}]{name}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceopenfiles__mod_a79b2cf9d6eaaec83ced74fb04bff97a7}{}\label{namespaceopenfiles__mod_a79b2cf9d6eaaec83ced74fb04bff97a7}
+
+
+Opens a file to write. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em io} & Unit for the file. \\
+\hline
+{\em name} & Name of the file. \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 38 of file openfiles\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=340pt]{namespaceopenfiles__mod_a79b2cf9d6eaaec83ced74fb04bff97a7_cgraph}
+\end{center}
+\end{figure}
+
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespaceopenfiles__mod_a79b2cf9d6eaaec83ced74fb04bff97a7_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{openfiles\+\_\+mod@{openfiles\+\_\+mod}!open\+\_\+file\+\_\+to\+\_\+read@{open\+\_\+file\+\_\+to\+\_\+read}}
+\index{open\+\_\+file\+\_\+to\+\_\+read@{open\+\_\+file\+\_\+to\+\_\+read}!openfiles\+\_\+mod@{openfiles\+\_\+mod}}
+\subsubsection[{\texorpdfstring{open\+\_\+file\+\_\+to\+\_\+read(io, name)}{open_file_to_read(io, name)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public openfiles\+\_\+mod\+::open\+\_\+file\+\_\+to\+\_\+read (
+\begin{DoxyParamCaption}
+\item[{integer}]{io, }
+\item[{character(len=$\ast$)}]{name}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceopenfiles__mod_a1a2932d4f493b30e4ba7d3549b923c43}{}\label{namespaceopenfiles__mod_a1a2932d4f493b30e4ba7d3549b923c43}
+
+
+Opens a file to read. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em io} & Unit for the file. \\
+\hline
+{\em name} & Name of the file. \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 54 of file openfiles\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=322pt]{namespaceopenfiles__mod_a1a2932d4f493b30e4ba7d3549b923c43_cgraph}
+\end{center}
+\end{figure}
+
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespaceopenfiles__mod_a1a2932d4f493b30e4ba7d3549b923c43_icgraph}
+\end{center}
+\end{figure}
+
+

@@ -1,0 +1,43 @@
+\section*{Testing program for the progress library }
+
+\subsection*{To run the tests\+:}
+
+Go into the build folder and type\+: \begin{DoxyVerb}  make test
+\end{DoxyVerb}
+
+
+To run the tests in verbose mode\+: \begin{DoxyVerb}  make test ARGS="-V"
+\end{DoxyVerb}
+
+
+\subsection*{To run a single test\+:}
+
+To run a test on its own (in build) we just need to type\+: \begin{DoxyVerb}/qmd-progress/build/main  <test_name> 
+\end{DoxyVerb}
+
+
+, where \char`\"{}test\+\_\+name\char`\"{} is the name of the test we want to run. Right now the keywords (test\+\_\+name) we can pass are the following\+:
+
+
+\begin{DoxyItemize}
+\item density \+: Tests the diagonalization routine to build the density.
+\item sp2\+\_\+short \+: Tests the first version of sp2
+\item sp2\+\_\+alg1 \+: Algorithm 1 for sp2
+\item sp2\+\_\+alg2 \+: Algorithm 2 for sp2
+\item sp2\+\_\+alg2\+\_\+ellpack \+: Algorithm 2 for sp2 with ellpack
+\item sp2\+\_\+alg1\+\_\+seq \+: See \hyperlink{sp2__mod_8F90}{sp2\+\_\+mod.\+F90} source file
+\item sp2\+\_\+alg2\+\_\+seq \+: See \hyperlink{sp2__mod_8F90}{sp2\+\_\+mod.\+F90} source file
+\item deorthogonalize\+\_\+dense\+: See nonortho.\+F90 source file
+\item orthogonalize\+\_\+dense\+: See nonortho.\+F90 source file
+\item buildzdiag\+: See \hyperlink{genz__mod_8F90}{genz\+\_\+mod.\+F90} source file
+\end{DoxyItemize}
+
+\subsection*{To add a test\+:}
+
+
+\begin{DoxyItemize}
+\item add the corresponding name of the test in /progress/tests/\+C\+Make\+Lists.txt
+\item add the corresponding keyword and test in /progress/tests/src/main.F90
+\item Copy any file that is necessary to run (data) in /progress/tests/tests\+\_\+data/
+\item reconfigure and recompile 
+\end{DoxyItemize}

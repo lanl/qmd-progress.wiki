@@ -1,0 +1,123 @@
+\hypertarget{namespacekernelparser__mod}{}\section{kernelparser\+\_\+mod Module Reference}
+\label{namespacekernelparser__mod}\index{kernelparser\+\_\+mod@{kernelparser\+\_\+mod}}
+
+
+Some general parsing functions.  
+
+
+\subsection*{Functions/\+Subroutines}
+\begin{DoxyCompactItemize}
+\item 
+subroutine, public \hyperlink{namespacekernelparser__mod_aa496170e0f7be8f1d8b7f012c8a22ac2}{parsing\+\_\+kernel} (keyvector\+\_\+char, valvector\+\_\+char, keyvector\+\_\+int, valvector\+\_\+int, keyvector\+\_\+re, valvector\+\_\+re, keyvector\+\_\+log, valvector\+\_\+log, filename, startstop)
+\begin{DoxyCompactList}\small\item\em The general parsing function. It is used to vectorize a set of \char`\"{}keywords\char`\"{} \char`\"{}value\char`\"{} pairs as included in a general parsing routine. \end{DoxyCompactList}\item 
+subroutine \hyperlink{namespacekernelparser__mod_a392eaba8703a531bc82439cfd03f60c9}{check\+\_\+valid} (invalidc)
+\begin{DoxyCompactList}\small\item\em Check for valid keywords (checks for an = sign) \end{DoxyCompactList}\end{DoxyCompactItemize}
+\subsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+integer, parameter \hyperlink{namespacekernelparser__mod_ab0eae7edcd1c82e240c1238555f934eb}{dp} = kind(1.\+0d0)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Some general parsing functions. 
+
+\begin{DoxyAuthor}{Author}
+C. F. A. Negre (\href{mailto:cnegre@lanl.gov}{\tt cnegre@lanl.\+gov}) 
+\end{DoxyAuthor}
+
+
+\subsection{Function/\+Subroutine Documentation}
+\index{kernelparser\+\_\+mod@{kernelparser\+\_\+mod}!check\+\_\+valid@{check\+\_\+valid}}
+\index{check\+\_\+valid@{check\+\_\+valid}!kernelparser\+\_\+mod@{kernelparser\+\_\+mod}}
+\subsubsection[{\texorpdfstring{check\+\_\+valid(invalidc)}{check_valid(invalidc)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine kernelparser\+\_\+mod\+::check\+\_\+valid (
+\begin{DoxyParamCaption}
+\item[{character(len=$\ast$), intent(in)}]{invalidc}
+\end{DoxyParamCaption}
+)\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{namespacekernelparser__mod_a392eaba8703a531bc82439cfd03f60c9}{}\label{namespacekernelparser__mod_a392eaba8703a531bc82439cfd03f60c9}
+
+
+Check for valid keywords (checks for an = sign) 
+
+
+\begin{DoxyParams}{Parameters}
+{\em invalidc} & Keyword to check. \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 358 of file kernelparser\+\_\+mod.\+F90.
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacekernelparser__mod_a392eaba8703a531bc82439cfd03f60c9_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{kernelparser\+\_\+mod@{kernelparser\+\_\+mod}!parsing\+\_\+kernel@{parsing\+\_\+kernel}}
+\index{parsing\+\_\+kernel@{parsing\+\_\+kernel}!kernelparser\+\_\+mod@{kernelparser\+\_\+mod}}
+\subsubsection[{\texorpdfstring{parsing\+\_\+kernel(keyvector\+\_\+char, valvector\+\_\+char, keyvector\+\_\+int, valvector\+\_\+int, keyvector\+\_\+re, valvector\+\_\+re, keyvector\+\_\+log, valvector\+\_\+log, filename, startstop)}{parsing_kernel(keyvector_char, valvector_char, keyvector_int, valvector_int, keyvector_re, valvector_re, keyvector_log, valvector_log, filename, startstop)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public kernelparser\+\_\+mod\+::parsing\+\_\+kernel (
+\begin{DoxyParamCaption}
+\item[{character(50), dimension(\+:)}]{keyvector\+\_\+char, }
+\item[{character(100), dimension(\+:)}]{valvector\+\_\+char, }
+\item[{character(50), dimension(\+:)}]{keyvector\+\_\+int, }
+\item[{integer, dimension(\+:)}]{valvector\+\_\+int, }
+\item[{character(50), dimension(\+:)}]{keyvector\+\_\+re, }
+\item[{real({\bf dp}), dimension(\+:)}]{valvector\+\_\+re, }
+\item[{character(50), dimension(\+:)}]{keyvector\+\_\+log, }
+\item[{logical, dimension(\+:)}]{valvector\+\_\+log, }
+\item[{character(len=$\ast$)}]{filename, }
+\item[{character(len=$\ast$), dimension(2), intent(in), optional}]{startstop}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacekernelparser__mod_aa496170e0f7be8f1d8b7f012c8a22ac2}{}\label{namespacekernelparser__mod_aa496170e0f7be8f1d8b7f012c8a22ac2}
+
+
+The general parsing function. It is used to vectorize a set of \char`\"{}keywords\char`\"{} \char`\"{}value\char`\"{} pairs as included in a general parsing routine. 
+
+\begin{DoxyNote}{Note}
+This parsing strategy can only parse a file of 500 lines by 500 words. 
+\end{DoxyNote}
+\begin{DoxyWarning}{Warning}
+If the length of variable vect is changed, this could produce a segmentation fault. 
+\end{DoxyWarning}
+
+
+Definition at line 33 of file kernelparser\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacekernelparser__mod_aa496170e0f7be8f1d8b7f012c8a22ac2_cgraph}
+\end{center}
+\end{figure}
+
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacekernelparser__mod_aa496170e0f7be8f1d8b7f012c8a22ac2_icgraph}
+\end{center}
+\end{figure}
+
+
+
+
+\subsection{Variable Documentation}
+\index{kernelparser\+\_\+mod@{kernelparser\+\_\+mod}!dp@{dp}}
+\index{dp@{dp}!kernelparser\+\_\+mod@{kernelparser\+\_\+mod}}
+\subsubsection[{\texorpdfstring{dp}{dp}}]{\setlength{\rightskip}{0pt plus 5cm}integer, parameter kernelparser\+\_\+mod\+::dp = kind(1.\+0d0)\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{namespacekernelparser__mod_ab0eae7edcd1c82e240c1238555f934eb}{}\label{namespacekernelparser__mod_ab0eae7edcd1c82e240c1238555f934eb}
+
+
+Definition at line 16 of file kernelparser\+\_\+mod.\+F90.
+

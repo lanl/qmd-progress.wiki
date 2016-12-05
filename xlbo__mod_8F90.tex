@@ -1,0 +1,44 @@
+\hypertarget{xlbo__mod_8F90}{}\section{/home/christian/qmd-\/progress/src/xlbo\+\_\+mod.F90 File Reference}
+\label{xlbo__mod_8F90}\index{/home/christian/qmd-\/progress/src/xlbo\+\_\+mod.\+F90@{/home/christian/qmd-\/progress/src/xlbo\+\_\+mod.\+F90}}
+\subsection*{Data Types}
+\begin{DoxyCompactItemize}
+\item 
+type \hyperlink{structxlbo__mod_1_1xlbo__type}{xlbo\+\_\+mod\+::xlbo\+\_\+type}
+\begin{DoxyCompactList}\small\item\em General xlbo solver type. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\subsection*{Modules}
+\begin{DoxyCompactItemize}
+\item 
+module \hyperlink{namespacexlbo__mod}{xlbo\+\_\+mod}
+\begin{DoxyCompactList}\small\item\em A module to perform X\+L\+BO integration. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\subsection*{Functions/\+Subroutines}
+\begin{DoxyCompactItemize}
+\item 
+subroutine, public \hyperlink{namespacexlbo__mod_a6854e8601beefcc0a14c4d1cd3ffec23}{xlbo\+\_\+mod\+::parse\+\_\+xlbo} (xlbo, filename)
+\begin{DoxyCompactList}\small\item\em The parser for X\+L\+BO parser. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacexlbo__mod_ae8d7ae5503777b4c2714c158b51a1d0e}{xlbo\+\_\+mod\+::xlbo\+\_\+nint} (charges, n, n\+\_\+0, n\+\_\+1, n\+\_\+2, n\+\_\+3, n\+\_\+4, n\+\_\+5, mdstep, xl)
+\begin{DoxyCompactList}\small\item\em This routine integrates the dynamical variable \char`\"{}n\char`\"{}. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacexlbo__mod_ac5ee67f543052fc7bb1d9a3ceafc39aa}{xlbo\+\_\+mod\+::xlbo\+\_\+fcoulupdate} (fcoul, charges, n)
+\begin{DoxyCompactList}\small\item\em Adjust forces for the linearized X\+L\+B\+O\+MD functional. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\subsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+integer, parameter \hyperlink{namespacexlbo__mod_a95ada79d21c463f411deb3ecaa8d08a0}{xlbo\+\_\+mod\+::dp} = kind(1.\+0d0)
+\item 
+real(dp), parameter \hyperlink{namespacexlbo__mod_adae5c206a0c8cda6e38b48e6cedbbdd1}{xlbo\+\_\+mod\+::c0} = -\/6.\+0\+\_\+dp
+\begin{DoxyCompactList}\small\item\em Coefficients for modified Verlet integration. \end{DoxyCompactList}\item 
+real(dp), parameter \hyperlink{namespacexlbo__mod_a6f96c48980c6ee3b64fb020dbbf5c7d4}{xlbo\+\_\+mod\+::c1} = 14.\+0\+\_\+dp
+\item 
+real(dp), parameter \hyperlink{namespacexlbo__mod_a2d065fec431a119158502ed775e27959}{xlbo\+\_\+mod\+::c2} = -\/8.\+0\+\_\+dp
+\item 
+real(dp), parameter \hyperlink{namespacexlbo__mod_aefe2a12a8936e75042e2c3e3d74667e9}{xlbo\+\_\+mod\+::c3} = -\/3.\+0\+\_\+dp
+\item 
+real(dp), parameter \hyperlink{namespacexlbo__mod_a6e44b279f2ad4379b2975ebda60e8fe0}{xlbo\+\_\+mod\+::c4} = 4.\+0\+\_\+dp
+\item 
+real(dp), parameter \hyperlink{namespacexlbo__mod_a2d79bd3dc4822dd23e681db4870867b9}{xlbo\+\_\+mod\+::c5} = -\/1.\+0\+\_\+dp
+\item 
+real(dp), parameter \hyperlink{namespacexlbo__mod_a37f782d37464021f2fb0046e5ef1fe5f}{xlbo\+\_\+mod\+::kappa} = 1.\+82\+\_\+dp
+\begin{DoxyCompactList}\small\item\em Coefficients for modified Verlet integration. \end{DoxyCompactList}\item 
+real(dp), parameter \hyperlink{namespacexlbo__mod_a8e93d0058f9620250b7d764c1ecd981d}{xlbo\+\_\+mod\+::alpha} = 0.\+018\+\_\+dp
+\item 
+real(dp), parameter \hyperlink{namespacexlbo__mod_af0ae62e440668613b357b2c5bfcb8d57}{xlbo\+\_\+mod\+::cc} = 0.\+9\+\_\+dp
+\end{DoxyCompactItemize}

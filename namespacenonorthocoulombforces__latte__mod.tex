@@ -1,0 +1,84 @@
+\hypertarget{namespacenonorthocoulombforces__latte__mod}{}\section{nonorthocoulombforces\+\_\+latte\+\_\+mod Module Reference}
+\label{namespacenonorthocoulombforces__latte__mod}\index{nonorthocoulombforces\+\_\+latte\+\_\+mod@{nonorthocoulombforces\+\_\+latte\+\_\+mod}}
+\subsection*{Functions/\+Subroutines}
+\begin{DoxyCompactItemize}
+\item 
+subroutine, public \hyperlink{namespacenonorthocoulombforces__latte__mod_a55ffdbc2d1b1c615f5279b00276c736b}{get\+\_\+nonortho\+\_\+coul\+\_\+forces} (nats, norb, d\+Sx\+\_\+bml, d\+Sy\+\_\+bml, d\+Sz\+\_\+bml, hindex, spindex, rho\+\_\+bml, charges, Coulomb\+\_\+\+Pot\+\_\+r, Coulomb\+\_\+\+Pot\+\_\+k, hubbardu, F\+S\+C\+O\+UL, threshold)
+\begin{DoxyCompactList}\small\item\em Nonortho Coulombic Forces Coulomb force F\+S\+C\+O\+UL from nonorthogonality. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\subsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+integer, parameter \hyperlink{namespacenonorthocoulombforces__latte__mod_adef4a0d5dc3e88c2e5e678981c8510b0}{dp} = kind(1.\+0d0)
+\end{DoxyCompactItemize}
+
+
+\subsection{Function/\+Subroutine Documentation}
+\index{nonorthocoulombforces\+\_\+latte\+\_\+mod@{nonorthocoulombforces\+\_\+latte\+\_\+mod}!get\+\_\+nonortho\+\_\+coul\+\_\+forces@{get\+\_\+nonortho\+\_\+coul\+\_\+forces}}
+\index{get\+\_\+nonortho\+\_\+coul\+\_\+forces@{get\+\_\+nonortho\+\_\+coul\+\_\+forces}!nonorthocoulombforces\+\_\+latte\+\_\+mod@{nonorthocoulombforces\+\_\+latte\+\_\+mod}}
+\subsubsection[{\texorpdfstring{get\+\_\+nonortho\+\_\+coul\+\_\+forces(nats, norb, d\+Sx\+\_\+bml, d\+Sy\+\_\+bml, d\+Sz\+\_\+bml, hindex, spindex, rho\+\_\+bml, charges, Coulomb\+\_\+\+Pot\+\_\+r, Coulomb\+\_\+\+Pot\+\_\+k, hubbardu, F\+S\+C\+O\+U\+L, threshold)}{get_nonortho_coul_forces(nats, norb, dSx_bml, dSy_bml, dSz_bml, hindex, spindex, rho_bml, charges, Coulomb_Pot_r, Coulomb_Pot_k, hubbardu, FSCOUL, threshold)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public nonorthocoulombforces\+\_\+latte\+\_\+mod\+::get\+\_\+nonortho\+\_\+coul\+\_\+forces (
+\begin{DoxyParamCaption}
+\item[{integer, intent(in)}]{nats, }
+\item[{integer}]{norb, }
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(in)}]{d\+Sx\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(in)}]{d\+Sy\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(in)}]{d\+Sz\+\_\+bml, }
+\item[{integer, dimension(\+:,\+:), intent(in)}]{hindex, }
+\item[{integer, dimension(\+:), intent(in)}]{spindex, }
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(in)}]{rho\+\_\+bml, }
+\item[{real({\bf dp}), dimension(\+:), intent(in)}]{charges, }
+\item[{real({\bf dp}), dimension(\+:), intent(in)}]{Coulomb\+\_\+\+Pot\+\_\+r, }
+\item[{real({\bf dp}), dimension(\+:), intent(in)}]{Coulomb\+\_\+\+Pot\+\_\+k, }
+\item[{real({\bf dp}), dimension(\+:), intent(in)}]{hubbardu, }
+\item[{real({\bf dp}), dimension(\+:,\+:), intent(inout), allocatable}]{F\+S\+C\+O\+UL, }
+\item[{real({\bf dp}), intent(in)}]{threshold}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacenonorthocoulombforces__latte__mod_a55ffdbc2d1b1c615f5279b00276c736b}{}\label{namespacenonorthocoulombforces__latte__mod_a55ffdbc2d1b1c615f5279b00276c736b}
+
+
+Nonortho Coulombic Forces Coulomb force F\+S\+C\+O\+UL from nonorthogonality. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em nats} & Number of atoms. \\
+\hline
+{\em norb} & Number of orbitals. Its usually the dimension of the Hamiltonian. \\
+\hline
+{\em d\+Sx\+\_\+bml} & S derivative in the x direction. \\
+\hline
+{\em d\+Sy\+\_\+bml} & S derivative in the y direction. \\
+\hline
+{\em d\+Sz\+\_\+bml} & S derivative in the z direction. \\
+\hline
+{\em hindex} & Start and end index for every atom in the system. \\
+\hline
+{\em spindex} & Species index. It gives the species index of a particulat atom. See system\+\_\+type. \\
+\hline
+{\em rho\+\_\+bml} & Density matrix in bml format. \\
+\hline
+{\em charges} & Charges for every atom in the system. \\
+\hline
+{\em Coulomb\+\_\+\+Pot\+\_\+r} & Coulombic potential (real space contribution). \\
+\hline
+{\em Coulomb\+\_\+\+Pot\+\_\+k} & Coulombic potential (reciprocal space contribution). \\
+\hline
+{\em hubbardu} & Hubbard parameter U. This is the onsite e-\/e potential repulsion. it runs over the species list. \\
+\hline
+{\em F\+S\+C\+O\+UL} & Nonortho coulombinc contribution to the force. \\
+\hline
+{\em threshold} & Threshold value for sparse matrices. \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 38 of file nonorthocoulombforces\+\_\+latte\+\_\+mod.\+F90.
+
+
+
+\subsection{Variable Documentation}
+\index{nonorthocoulombforces\+\_\+latte\+\_\+mod@{nonorthocoulombforces\+\_\+latte\+\_\+mod}!dp@{dp}}
+\index{dp@{dp}!nonorthocoulombforces\+\_\+latte\+\_\+mod@{nonorthocoulombforces\+\_\+latte\+\_\+mod}}
+\subsubsection[{\texorpdfstring{dp}{dp}}]{\setlength{\rightskip}{0pt plus 5cm}integer, parameter nonorthocoulombforces\+\_\+latte\+\_\+mod\+::dp = kind(1.\+0d0)\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{namespacenonorthocoulombforces__latte__mod_adef4a0d5dc3e88c2e5e678981c8510b0}{}\label{namespacenonorthocoulombforces__latte__mod_adef4a0d5dc3e88c2e5e678981c8510b0}
+
+
+Definition at line 13 of file nonorthocoulombforces\+\_\+latte\+\_\+mod.\+F90.
+

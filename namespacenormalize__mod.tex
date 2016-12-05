@@ -1,0 +1,144 @@
+\hypertarget{namespacenormalize__mod}{}\section{normalize\+\_\+mod Module Reference}
+\label{namespacenormalize__mod}\index{normalize\+\_\+mod@{normalize\+\_\+mod}}
+
+
+The normalize module.  
+
+
+\subsection*{Functions/\+Subroutines}
+\begin{DoxyCompactItemize}
+\item 
+subroutine, public \hyperlink{namespacenormalize__mod_adc6d0ecb21e0b6092940c2e08a7cd401}{normalize} (h\+\_\+bml)
+\begin{DoxyCompactList}\small\item\em Normalize a Hamiltonian matrix prior to running the S\+P2 algorithm. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacenormalize__mod_a8941272eb6690e14b8e4135a484f8c01}{normalize\+\_\+fermi} (h\+\_\+bml, h1, hN, mu)
+\begin{DoxyCompactList}\small\item\em Normalize a Hamiltonian matrix prior to running the truncated S\+P2 algorithm. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacenormalize__mod_ab07a14991ea10a935af05f1c871ef072}{gershgorinreduction} (gp)
+\begin{DoxyCompactList}\small\item\em Determine gershgorin bounds across all parts, local and distributed. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\subsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+integer, parameter \hyperlink{namespacenormalize__mod_aae372b4472fb3dc7116cf6c54e7f933d}{dp} = kind(1.\+0d0)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+The normalize module. 
+
+\subsection{Function/\+Subroutine Documentation}
+\index{normalize\+\_\+mod@{normalize\+\_\+mod}!gershgorinreduction@{gershgorinreduction}}
+\index{gershgorinreduction@{gershgorinreduction}!normalize\+\_\+mod@{normalize\+\_\+mod}}
+\subsubsection[{\texorpdfstring{gershgorinreduction(gp)}{gershgorinreduction(gp)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public normalize\+\_\+mod\+::gershgorinreduction (
+\begin{DoxyParamCaption}
+\item[{type({\bf graph\+\_\+partitioning\+\_\+t}), intent(inout)}]{gp}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacenormalize__mod_ab07a14991ea10a935af05f1c871ef072}{}\label{namespacenormalize__mod_ab07a14991ea10a935af05f1c871ef072}
+
+
+Determine gershgorin bounds across all parts, local and distributed. 
+
+
+
+Definition at line 76 of file normalize\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacenormalize__mod_ab07a14991ea10a935af05f1c871ef072_cgraph}
+\end{center}
+\end{figure}
+
+
+\index{normalize\+\_\+mod@{normalize\+\_\+mod}!normalize@{normalize}}
+\index{normalize@{normalize}!normalize\+\_\+mod@{normalize\+\_\+mod}}
+\subsubsection[{\texorpdfstring{normalize(h\+\_\+bml)}{normalize(h_bml)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public normalize\+\_\+mod\+::normalize (
+\begin{DoxyParamCaption}
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(inout)}]{h\+\_\+bml}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacenormalize__mod_adc6d0ecb21e0b6092940c2e08a7cd401}{}\label{namespacenormalize__mod_adc6d0ecb21e0b6092940c2e08a7cd401}
+
+
+Normalize a Hamiltonian matrix prior to running the S\+P2 algorithm. 
+
+X0 = (e\+\_\+max $\ast$ I -\/ H) / (e\+\_\+max -\/ e\+\_\+min)
+
+where e\+\_\+max and e\+\_\+min are obtained sing the Gershgorin circle theorem.
+
+
+\begin{DoxyParams}{Parameters}
+{\em h\+\_\+bml} & Input/\+Output Hamiltonian matrix \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 31 of file normalize\+\_\+mod.\+F90.
+
+
+
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacenormalize__mod_adc6d0ecb21e0b6092940c2e08a7cd401_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{normalize\+\_\+mod@{normalize\+\_\+mod}!normalize\+\_\+fermi@{normalize\+\_\+fermi}}
+\index{normalize\+\_\+fermi@{normalize\+\_\+fermi}!normalize\+\_\+mod@{normalize\+\_\+mod}}
+\subsubsection[{\texorpdfstring{normalize\+\_\+fermi(h\+\_\+bml, h1, h\+N, mu)}{normalize_fermi(h_bml, h1, hN, mu)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public normalize\+\_\+mod\+::normalize\+\_\+fermi (
+\begin{DoxyParamCaption}
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(inout)}]{h\+\_\+bml, }
+\item[{real({\bf dp}), intent(in)}]{h1, }
+\item[{real({\bf dp}), intent(in)}]{hN, }
+\item[{real({\bf dp}), intent(in)}]{mu}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacenormalize__mod_a8941272eb6690e14b8e4135a484f8c01}{}\label{namespacenormalize__mod_a8941272eb6690e14b8e4135a484f8c01}
+
+
+Normalize a Hamiltonian matrix prior to running the truncated S\+P2 algorithm. 
+
+X0 = ((h\+N-\/mu) $\ast$ I -\/ H) / (hN -\/ h1)
+
+where h1 and hN are scaled Gershgorin bounds.
+
+
+\begin{DoxyParams}{Parameters}
+{\em H\+\_\+bml} & Hamiltonian matrix \\
+\hline
+{\em h1} & Scaled minimum Gershgorin bound. \\
+\hline
+{\em hN} & Scaled maximum Gershgorin bound. \\
+\hline
+{\em mu} & mu? \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 60 of file normalize\+\_\+mod.\+F90.
+
+
+
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacenormalize__mod_a8941272eb6690e14b8e4135a484f8c01_icgraph}
+\end{center}
+\end{figure}
+
+
+
+
+\subsection{Variable Documentation}
+\index{normalize\+\_\+mod@{normalize\+\_\+mod}!dp@{dp}}
+\index{dp@{dp}!normalize\+\_\+mod@{normalize\+\_\+mod}}
+\subsubsection[{\texorpdfstring{dp}{dp}}]{\setlength{\rightskip}{0pt plus 5cm}integer, parameter normalize\+\_\+mod\+::dp = kind(1.\+0d0)\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{namespacenormalize__mod_aae372b4472fb3dc7116cf6c54e7f933d}{}\label{namespacenormalize__mod_aae372b4472fb3dc7116cf6c54e7f933d}
+
+
+Definition at line 15 of file normalize\+\_\+mod.\+F90.
+

@@ -1,0 +1,235 @@
+\hypertarget{structsystem__mod_1_1estruct__type}{}\section{system\+\_\+mod\+:\+:estruct\+\_\+type Type Reference}
+\label{structsystem__mod_1_1estruct__type}\index{system\+\_\+mod\+::estruct\+\_\+type@{system\+\_\+mod\+::estruct\+\_\+type}}
+
+
+Electronic structure type.  
+
+
+\subsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+integer \hyperlink{structsystem__mod_1_1estruct__type_af65e5bb2444ac43e4254a9316a512699}{norbs}
+\begin{DoxyCompactList}\small\item\em Number of orbitals of the system. \end{DoxyCompactList}\item 
+integer \hyperlink{structsystem__mod_1_1estruct__type_a45307e579d00bebe09555a0f76365707}{nel}
+\begin{DoxyCompactList}\small\item\em Number of electrons. \end{DoxyCompactList}\item 
+integer, dimension(\+:,\+:), allocatable \hyperlink{structsystem__mod_1_1estruct__type_a6afe5d5d666389810f940750467f7c3b}{hindex}
+\begin{DoxyCompactList}\small\item\em Hindex. \end{DoxyCompactList}\item 
+type(bml\+\_\+matrix\+\_\+t) \hyperlink{structsystem__mod_1_1estruct__type_a70f51c39340fbf255113fcf6396a4b69}{ham}
+\begin{DoxyCompactList}\small\item\em S\+C\+C-\/\+Hamiltonian of the system. \end{DoxyCompactList}\item 
+type(bml\+\_\+matrix\+\_\+t) \hyperlink{structsystem__mod_1_1estruct__type_a4a2b5110d522f6a738e29beed20c23dd}{ham0}
+\begin{DoxyCompactList}\small\item\em Hamiltonian of the system. \end{DoxyCompactList}\item 
+type(bml\+\_\+matrix\+\_\+t) \hyperlink{structsystem__mod_1_1estruct__type_ac003574614de0810c761bf745b80ab89}{oham}
+\begin{DoxyCompactList}\small\item\em Orthogonalized Hamiltonian. \end{DoxyCompactList}\item 
+type(bml\+\_\+matrix\+\_\+t) \hyperlink{structsystem__mod_1_1estruct__type_a16cbfd875b3ee0c0c4348e7e425d2196}{over}
+\begin{DoxyCompactList}\small\item\em Overlap matrix of the system. \end{DoxyCompactList}\item 
+type(bml\+\_\+matrix\+\_\+t) \hyperlink{structsystem__mod_1_1estruct__type_aa66372273e4069ab9714b66dbb4814ea}{rho}
+\begin{DoxyCompactList}\small\item\em Density matrix of the system. \end{DoxyCompactList}\item 
+type(bml\+\_\+matrix\+\_\+t) \hyperlink{structsystem__mod_1_1estruct__type_a2e7f2c11af7320fb24a2c312c5f85594}{orho}
+\begin{DoxyCompactList}\small\item\em Orthogonalized density matrix. \end{DoxyCompactList}\item 
+type(bml\+\_\+matrix\+\_\+t) \hyperlink{structsystem__mod_1_1estruct__type_a6795c1b32dc3c76bc7eaf7549e20ad2d}{zmat}
+\begin{DoxyCompactList}\small\item\em Congruence transformation. \end{DoxyCompactList}\item 
+real(\hyperlink{namespacesystem__mod_a08ea80085bb224ad823f777203a8b2d2}{dp}), dimension(\+:), allocatable \hyperlink{structsystem__mod_1_1estruct__type_a4afdd0c6242413f1b8236e48daff4b2c}{coul\+\_\+pot\+\_\+r}
+\begin{DoxyCompactList}\small\item\em Real Coulombic contribution. \end{DoxyCompactList}\item 
+real(\hyperlink{namespacesystem__mod_a08ea80085bb224ad823f777203a8b2d2}{dp}), dimension(\+:), allocatable \hyperlink{structsystem__mod_1_1estruct__type_ac3a968879fc5848c6f54c5c8006f4fdf}{coul\+\_\+pot\+\_\+k}
+\begin{DoxyCompactList}\small\item\em Reciprocal Coulombic contribution. \end{DoxyCompactList}\item 
+real(\hyperlink{namespacesystem__mod_a08ea80085bb224ad823f777203a8b2d2}{dp}), dimension(\+:,\+:), allocatable \hyperlink{structsystem__mod_1_1estruct__type_a774e4b3c0be6441c8f076f6ea5a204cc}{skforce}
+\begin{DoxyCompactList}\small\item\em Slater Koster force. \end{DoxyCompactList}\item 
+real(\hyperlink{namespacesystem__mod_a08ea80085bb224ad823f777203a8b2d2}{dp}), dimension(\+:,\+:), allocatable \hyperlink{structsystem__mod_1_1estruct__type_a2cd79cc330309ee28a1f585597a707b5}{fpul}
+\begin{DoxyCompactList}\small\item\em Pulay force. \end{DoxyCompactList}\item 
+real(\hyperlink{namespacesystem__mod_a08ea80085bb224ad823f777203a8b2d2}{dp}), dimension(\+:,\+:), allocatable \hyperlink{structsystem__mod_1_1estruct__type_a8300abf88b2a6cdf785a3bc24b70ef7f}{fscoul}
+\begin{DoxyCompactList}\small\item\em Nonorthogonal Coulombic force. \end{DoxyCompactList}\item 
+real(\hyperlink{namespacesystem__mod_a08ea80085bb224ad823f777203a8b2d2}{dp}) \hyperlink{structsystem__mod_1_1estruct__type_ad206b363fb2fd40d6c48f4f709627598}{eband}
+\begin{DoxyCompactList}\small\item\em Band energy. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Electronic structure type. 
+
+The electronic structure type. 
+
+Definition at line 22 of file system\+\_\+mod.\+F90.
+
+
+
+\subsection{Member Data Documentation}
+\index{system\+\_\+mod\+::estruct\+\_\+type@{system\+\_\+mod\+::estruct\+\_\+type}!coul\+\_\+pot\+\_\+k@{coul\+\_\+pot\+\_\+k}}
+\index{coul\+\_\+pot\+\_\+k@{coul\+\_\+pot\+\_\+k}!system\+\_\+mod\+::estruct\+\_\+type@{system\+\_\+mod\+::estruct\+\_\+type}}
+\subsubsection[{\texorpdfstring{coul\+\_\+pot\+\_\+k}{coul_pot_k}}]{\setlength{\rightskip}{0pt plus 5cm}real({\bf dp}), dimension(\+:), allocatable system\+\_\+mod\+::estruct\+\_\+type\+::coul\+\_\+pot\+\_\+k}\hypertarget{structsystem__mod_1_1estruct__type_ac3a968879fc5848c6f54c5c8006f4fdf}{}\label{structsystem__mod_1_1estruct__type_ac3a968879fc5848c6f54c5c8006f4fdf}
+
+
+Reciprocal Coulombic contribution. 
+
+
+
+Definition at line 58 of file system\+\_\+mod.\+F90.
+
+\index{system\+\_\+mod\+::estruct\+\_\+type@{system\+\_\+mod\+::estruct\+\_\+type}!coul\+\_\+pot\+\_\+r@{coul\+\_\+pot\+\_\+r}}
+\index{coul\+\_\+pot\+\_\+r@{coul\+\_\+pot\+\_\+r}!system\+\_\+mod\+::estruct\+\_\+type@{system\+\_\+mod\+::estruct\+\_\+type}}
+\subsubsection[{\texorpdfstring{coul\+\_\+pot\+\_\+r}{coul_pot_r}}]{\setlength{\rightskip}{0pt plus 5cm}real({\bf dp}), dimension(\+:), allocatable system\+\_\+mod\+::estruct\+\_\+type\+::coul\+\_\+pot\+\_\+r}\hypertarget{structsystem__mod_1_1estruct__type_a4afdd0c6242413f1b8236e48daff4b2c}{}\label{structsystem__mod_1_1estruct__type_a4afdd0c6242413f1b8236e48daff4b2c}
+
+
+Real Coulombic contribution. 
+
+
+
+Definition at line 55 of file system\+\_\+mod.\+F90.
+
+\index{system\+\_\+mod\+::estruct\+\_\+type@{system\+\_\+mod\+::estruct\+\_\+type}!eband@{eband}}
+\index{eband@{eband}!system\+\_\+mod\+::estruct\+\_\+type@{system\+\_\+mod\+::estruct\+\_\+type}}
+\subsubsection[{\texorpdfstring{eband}{eband}}]{\setlength{\rightskip}{0pt plus 5cm}real({\bf dp}) system\+\_\+mod\+::estruct\+\_\+type\+::eband}\hypertarget{structsystem__mod_1_1estruct__type_ad206b363fb2fd40d6c48f4f709627598}{}\label{structsystem__mod_1_1estruct__type_ad206b363fb2fd40d6c48f4f709627598}
+
+
+Band energy. 
+
+
+
+Definition at line 70 of file system\+\_\+mod.\+F90.
+
+\index{system\+\_\+mod\+::estruct\+\_\+type@{system\+\_\+mod\+::estruct\+\_\+type}!fpul@{fpul}}
+\index{fpul@{fpul}!system\+\_\+mod\+::estruct\+\_\+type@{system\+\_\+mod\+::estruct\+\_\+type}}
+\subsubsection[{\texorpdfstring{fpul}{fpul}}]{\setlength{\rightskip}{0pt plus 5cm}real({\bf dp}), dimension(\+:,\+:), allocatable system\+\_\+mod\+::estruct\+\_\+type\+::fpul}\hypertarget{structsystem__mod_1_1estruct__type_a2cd79cc330309ee28a1f585597a707b5}{}\label{structsystem__mod_1_1estruct__type_a2cd79cc330309ee28a1f585597a707b5}
+
+
+Pulay force. 
+
+
+
+Definition at line 64 of file system\+\_\+mod.\+F90.
+
+\index{system\+\_\+mod\+::estruct\+\_\+type@{system\+\_\+mod\+::estruct\+\_\+type}!fscoul@{fscoul}}
+\index{fscoul@{fscoul}!system\+\_\+mod\+::estruct\+\_\+type@{system\+\_\+mod\+::estruct\+\_\+type}}
+\subsubsection[{\texorpdfstring{fscoul}{fscoul}}]{\setlength{\rightskip}{0pt plus 5cm}real({\bf dp}), dimension(\+:,\+:), allocatable system\+\_\+mod\+::estruct\+\_\+type\+::fscoul}\hypertarget{structsystem__mod_1_1estruct__type_a8300abf88b2a6cdf785a3bc24b70ef7f}{}\label{structsystem__mod_1_1estruct__type_a8300abf88b2a6cdf785a3bc24b70ef7f}
+
+
+Nonorthogonal Coulombic force. 
+
+
+
+Definition at line 67 of file system\+\_\+mod.\+F90.
+
+\index{system\+\_\+mod\+::estruct\+\_\+type@{system\+\_\+mod\+::estruct\+\_\+type}!ham@{ham}}
+\index{ham@{ham}!system\+\_\+mod\+::estruct\+\_\+type@{system\+\_\+mod\+::estruct\+\_\+type}}
+\subsubsection[{\texorpdfstring{ham}{ham}}]{\setlength{\rightskip}{0pt plus 5cm}type(bml\+\_\+matrix\+\_\+t) system\+\_\+mod\+::estruct\+\_\+type\+::ham}\hypertarget{structsystem__mod_1_1estruct__type_a70f51c39340fbf255113fcf6396a4b69}{}\label{structsystem__mod_1_1estruct__type_a70f51c39340fbf255113fcf6396a4b69}
+
+
+S\+C\+C-\/\+Hamiltonian of the system. 
+
+
+
+Definition at line 34 of file system\+\_\+mod.\+F90.
+
+\index{system\+\_\+mod\+::estruct\+\_\+type@{system\+\_\+mod\+::estruct\+\_\+type}!ham0@{ham0}}
+\index{ham0@{ham0}!system\+\_\+mod\+::estruct\+\_\+type@{system\+\_\+mod\+::estruct\+\_\+type}}
+\subsubsection[{\texorpdfstring{ham0}{ham0}}]{\setlength{\rightskip}{0pt plus 5cm}type(bml\+\_\+matrix\+\_\+t) system\+\_\+mod\+::estruct\+\_\+type\+::ham0}\hypertarget{structsystem__mod_1_1estruct__type_a4a2b5110d522f6a738e29beed20c23dd}{}\label{structsystem__mod_1_1estruct__type_a4a2b5110d522f6a738e29beed20c23dd}
+
+
+Hamiltonian of the system. 
+
+
+
+Definition at line 37 of file system\+\_\+mod.\+F90.
+
+\index{system\+\_\+mod\+::estruct\+\_\+type@{system\+\_\+mod\+::estruct\+\_\+type}!hindex@{hindex}}
+\index{hindex@{hindex}!system\+\_\+mod\+::estruct\+\_\+type@{system\+\_\+mod\+::estruct\+\_\+type}}
+\subsubsection[{\texorpdfstring{hindex}{hindex}}]{\setlength{\rightskip}{0pt plus 5cm}integer, dimension(\+:,\+:), allocatable system\+\_\+mod\+::estruct\+\_\+type\+::hindex}\hypertarget{structsystem__mod_1_1estruct__type_a6afe5d5d666389810f940750467f7c3b}{}\label{structsystem__mod_1_1estruct__type_a6afe5d5d666389810f940750467f7c3b}
+
+
+Hindex. 
+
+
+
+Definition at line 31 of file system\+\_\+mod.\+F90.
+
+\index{system\+\_\+mod\+::estruct\+\_\+type@{system\+\_\+mod\+::estruct\+\_\+type}!nel@{nel}}
+\index{nel@{nel}!system\+\_\+mod\+::estruct\+\_\+type@{system\+\_\+mod\+::estruct\+\_\+type}}
+\subsubsection[{\texorpdfstring{nel}{nel}}]{\setlength{\rightskip}{0pt plus 5cm}integer system\+\_\+mod\+::estruct\+\_\+type\+::nel}\hypertarget{structsystem__mod_1_1estruct__type_a45307e579d00bebe09555a0f76365707}{}\label{structsystem__mod_1_1estruct__type_a45307e579d00bebe09555a0f76365707}
+
+
+Number of electrons. 
+
+
+
+Definition at line 28 of file system\+\_\+mod.\+F90.
+
+\index{system\+\_\+mod\+::estruct\+\_\+type@{system\+\_\+mod\+::estruct\+\_\+type}!norbs@{norbs}}
+\index{norbs@{norbs}!system\+\_\+mod\+::estruct\+\_\+type@{system\+\_\+mod\+::estruct\+\_\+type}}
+\subsubsection[{\texorpdfstring{norbs}{norbs}}]{\setlength{\rightskip}{0pt plus 5cm}integer system\+\_\+mod\+::estruct\+\_\+type\+::norbs}\hypertarget{structsystem__mod_1_1estruct__type_af65e5bb2444ac43e4254a9316a512699}{}\label{structsystem__mod_1_1estruct__type_af65e5bb2444ac43e4254a9316a512699}
+
+
+Number of orbitals of the system. 
+
+
+
+Definition at line 25 of file system\+\_\+mod.\+F90.
+
+\index{system\+\_\+mod\+::estruct\+\_\+type@{system\+\_\+mod\+::estruct\+\_\+type}!oham@{oham}}
+\index{oham@{oham}!system\+\_\+mod\+::estruct\+\_\+type@{system\+\_\+mod\+::estruct\+\_\+type}}
+\subsubsection[{\texorpdfstring{oham}{oham}}]{\setlength{\rightskip}{0pt plus 5cm}type(bml\+\_\+matrix\+\_\+t) system\+\_\+mod\+::estruct\+\_\+type\+::oham}\hypertarget{structsystem__mod_1_1estruct__type_ac003574614de0810c761bf745b80ab89}{}\label{structsystem__mod_1_1estruct__type_ac003574614de0810c761bf745b80ab89}
+
+
+Orthogonalized Hamiltonian. 
+
+
+
+Definition at line 40 of file system\+\_\+mod.\+F90.
+
+\index{system\+\_\+mod\+::estruct\+\_\+type@{system\+\_\+mod\+::estruct\+\_\+type}!orho@{orho}}
+\index{orho@{orho}!system\+\_\+mod\+::estruct\+\_\+type@{system\+\_\+mod\+::estruct\+\_\+type}}
+\subsubsection[{\texorpdfstring{orho}{orho}}]{\setlength{\rightskip}{0pt plus 5cm}type(bml\+\_\+matrix\+\_\+t) system\+\_\+mod\+::estruct\+\_\+type\+::orho}\hypertarget{structsystem__mod_1_1estruct__type_a2e7f2c11af7320fb24a2c312c5f85594}{}\label{structsystem__mod_1_1estruct__type_a2e7f2c11af7320fb24a2c312c5f85594}
+
+
+Orthogonalized density matrix. 
+
+
+
+Definition at line 49 of file system\+\_\+mod.\+F90.
+
+\index{system\+\_\+mod\+::estruct\+\_\+type@{system\+\_\+mod\+::estruct\+\_\+type}!over@{over}}
+\index{over@{over}!system\+\_\+mod\+::estruct\+\_\+type@{system\+\_\+mod\+::estruct\+\_\+type}}
+\subsubsection[{\texorpdfstring{over}{over}}]{\setlength{\rightskip}{0pt plus 5cm}type(bml\+\_\+matrix\+\_\+t) system\+\_\+mod\+::estruct\+\_\+type\+::over}\hypertarget{structsystem__mod_1_1estruct__type_a16cbfd875b3ee0c0c4348e7e425d2196}{}\label{structsystem__mod_1_1estruct__type_a16cbfd875b3ee0c0c4348e7e425d2196}
+
+
+Overlap matrix of the system. 
+
+
+
+Definition at line 43 of file system\+\_\+mod.\+F90.
+
+\index{system\+\_\+mod\+::estruct\+\_\+type@{system\+\_\+mod\+::estruct\+\_\+type}!rho@{rho}}
+\index{rho@{rho}!system\+\_\+mod\+::estruct\+\_\+type@{system\+\_\+mod\+::estruct\+\_\+type}}
+\subsubsection[{\texorpdfstring{rho}{rho}}]{\setlength{\rightskip}{0pt plus 5cm}type(bml\+\_\+matrix\+\_\+t) system\+\_\+mod\+::estruct\+\_\+type\+::rho}\hypertarget{structsystem__mod_1_1estruct__type_aa66372273e4069ab9714b66dbb4814ea}{}\label{structsystem__mod_1_1estruct__type_aa66372273e4069ab9714b66dbb4814ea}
+
+
+Density matrix of the system. 
+
+
+
+Definition at line 46 of file system\+\_\+mod.\+F90.
+
+\index{system\+\_\+mod\+::estruct\+\_\+type@{system\+\_\+mod\+::estruct\+\_\+type}!skforce@{skforce}}
+\index{skforce@{skforce}!system\+\_\+mod\+::estruct\+\_\+type@{system\+\_\+mod\+::estruct\+\_\+type}}
+\subsubsection[{\texorpdfstring{skforce}{skforce}}]{\setlength{\rightskip}{0pt plus 5cm}real({\bf dp}), dimension(\+:,\+:), allocatable system\+\_\+mod\+::estruct\+\_\+type\+::skforce}\hypertarget{structsystem__mod_1_1estruct__type_a774e4b3c0be6441c8f076f6ea5a204cc}{}\label{structsystem__mod_1_1estruct__type_a774e4b3c0be6441c8f076f6ea5a204cc}
+
+
+Slater Koster force. 
+
+
+
+Definition at line 61 of file system\+\_\+mod.\+F90.
+
+\index{system\+\_\+mod\+::estruct\+\_\+type@{system\+\_\+mod\+::estruct\+\_\+type}!zmat@{zmat}}
+\index{zmat@{zmat}!system\+\_\+mod\+::estruct\+\_\+type@{system\+\_\+mod\+::estruct\+\_\+type}}
+\subsubsection[{\texorpdfstring{zmat}{zmat}}]{\setlength{\rightskip}{0pt plus 5cm}type(bml\+\_\+matrix\+\_\+t) system\+\_\+mod\+::estruct\+\_\+type\+::zmat}\hypertarget{structsystem__mod_1_1estruct__type_a6795c1b32dc3c76bc7eaf7549e20ad2d}{}\label{structsystem__mod_1_1estruct__type_a6795c1b32dc3c76bc7eaf7549e20ad2d}
+
+
+Congruence transformation. 
+
+
+
+Definition at line 52 of file system\+\_\+mod.\+F90.
+
+
+
+The documentation for this type was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+/home/christian/qmd-\/progress/src/\hyperlink{system__mod_8F90}{system\+\_\+mod.\+F90}\end{DoxyCompactItemize}

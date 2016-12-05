@@ -1,0 +1,21 @@
+\hypertarget{nonortho__mod_8F90}{}\section{/home/christian/qmd-\/progress/src/nonortho\+\_\+mod.F90 File Reference}
+\label{nonortho__mod_8F90}\index{/home/christian/qmd-\/progress/src/nonortho\+\_\+mod.\+F90@{/home/christian/qmd-\/progress/src/nonortho\+\_\+mod.\+F90}}
+\subsection*{Modules}
+\begin{DoxyCompactItemize}
+\item 
+module \hyperlink{namespacenonortho__mod}{nonortho\+\_\+mod}
+\begin{DoxyCompactList}\small\item\em Module to orthogonalize and deorthogonalize any operator.
+
+Typically the Hamiltonin needs to be orthogonalized\+: $ H_{\mathrm{ortho}} = Z^{\dagger} H Z $. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\subsection*{Functions/\+Subroutines}
+\begin{DoxyCompactItemize}
+\item 
+subroutine, public \hyperlink{namespacenonortho__mod_a07ca92bee44a365e88f18a415cd17fe5}{nonortho\+\_\+mod\+::orthogonalize} (A\+\_\+bml, zmat\+\_\+bml, ortho\+A\+\_\+bml, threshold, bml\+\_\+type, verbose)
+\begin{DoxyCompactList}\small\item\em This routine performs\+: $ A_{ortho} = Z^{\dagger} A Z $. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacenonortho__mod_aaad4aa0c36f4358d18b4ef096c5098fe}{nonortho\+\_\+mod\+::deorthogonalize} (ortho\+A\+\_\+bml, zmat\+\_\+bml, a\+\_\+bml, threshold, bml\+\_\+type, verbose)
+\begin{DoxyCompactList}\small\item\em This routine performs\+: $ A = Z A_{ortho} Z^{\dagger} $. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\subsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+integer, parameter \hyperlink{namespacenonortho__mod_a53026834bd54ff904cd14309537ff99f}{nonortho\+\_\+mod\+::dp} = kind(1.\+0d0)
+\end{DoxyCompactItemize}

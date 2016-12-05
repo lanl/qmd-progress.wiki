@@ -1,0 +1,488 @@
+\hypertarget{namespacegenz__mod}{}\section{genz\+\_\+mod Module Reference}
+\label{namespacegenz__mod}\index{genz\+\_\+mod@{genz\+\_\+mod}}
+
+
+To produce a matrix $Z$ which is needed to orthogonalize $H$.
+
+$ H_{orth} = Z^{\dagger}HZ $ See Negre 2016 \cite{Negre2016}.  
+
+
+\subsection*{Data Types}
+\begin{DoxyCompactItemize}
+\item 
+type \hyperlink{structgenz__mod_1_1genzspdata}{genzspdata}
+\begin{DoxyCompactList}\small\item\em contains the data for the genZ driver. \end{DoxyCompactList}\item 
+type \hyperlink{structgenz__mod_1_1genzspinp}{genzspinp}
+\begin{DoxyCompactList}\small\item\em Input for the genz driver. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\subsection*{Functions/\+Subroutines}
+\begin{DoxyCompactItemize}
+\item 
+subroutine, public \hyperlink{namespacegenz__mod_a9dbc7993506e2ccc24a0f938d0f9f270}{parse\+\_\+zsp} (input, filename)
+\begin{DoxyCompactList}\small\item\em The parser for md solver. \end{DoxyCompactList}\item 
+subroutine \hyperlink{namespacegenz__mod_ac5e9979d9b10fd21b32e32363f954877}{init} (self, input)
+\begin{DoxyCompactList}\small\item\em Initializes the genz input variables. \end{DoxyCompactList}\item 
+subroutine \hyperlink{namespacegenz__mod_a6bbec410826d98f2506250bb912000b3}{allocatezspmat} (self, zk1\+\_\+bml, zk2\+\_\+bml, zk3\+\_\+bml, zk4\+\_\+bml, zk5\+\_\+bml, zk6\+\_\+bml, norb, bml\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Allocates the matrices for the Xl integration of Z. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacegenz__mod_a88ad12761c98d5ea8ab5558dc39c4179}{init\+\_\+zspmat} (igenz, zk1\+\_\+bml, zk2\+\_\+bml, zk3\+\_\+bml, zk4\+\_\+bml, zk5\+\_\+bml, zk6\+\_\+bml, norb, bml\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Initiates the matrices for the Xl integration of Z. \end{DoxyCompactList}\item 
+subroutine \hyperlink{namespacegenz__mod_ab3024bb28d8ea6245b87da1ec3de1546}{generate} (self, over\+\_\+bml, zmat\+\_\+bml, igenz, mdim, bml\+\_\+type, zk1\+\_\+bml, zk2\+\_\+bml, zk3\+\_\+bml, zk4\+\_\+bml, zk5\+\_\+bml, zk6\+\_\+bml)
+\begin{DoxyCompactList}\small\item\em Generates the Z matrix. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacegenz__mod_a5b1718954efae8a117ca96670cf912d3}{buildzdiag} (smat\+\_\+bml, zmat\+\_\+bml, threshold, mdimin, bml\+\_\+type, verbose)
+\begin{DoxyCompactList}\small\item\em Usual subroutine involving diagonalization. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacegenz__mod_aac61a92bdc2090dddfe0c67a15200d9d}{buildzsparse} (smat\+\_\+bml, zmat\+\_\+bml, igenz, mdim, bml\+\_\+type, zk1\+\_\+bml, zk2\+\_\+bml, zk3\+\_\+bml, zk4\+\_\+bml, zk5\+\_\+bml, zk6\+\_\+bml, nfirst, nrefi, nreff, thresholdi, thresholdf, integration, verbose)
+\begin{DoxyCompactList}\small\item\em Inverse factorization using niklasson\textquotesingle{}s algorithm. \end{DoxyCompactList}\item 
+subroutine \hyperlink{namespacegenz__mod_aa3a1020652d67240dfa0a1870e6ca8b6}{genz\+\_\+sp\+\_\+initialz0} (smat\+\_\+bml, zmat\+\_\+bml, norb, mdim, bml\+\_\+type\+\_\+f, threshold)
+\item 
+subroutine, public \hyperlink{namespacegenz__mod_a5c5b4eb85435ac4da0a44508b301fcfe}{genz\+\_\+sp\+\_\+initial\+\_\+zmat} (smat\+\_\+bml, zmat\+\_\+bml, norb, mdim, bml\+\_\+type\+\_\+f, threshold)
+\begin{DoxyCompactList}\small\item\em Estimate Z matrix. \end{DoxyCompactList}\item 
+subroutine \hyperlink{namespacegenz__mod_a10475574d19bc0429b2ff8448bfc4cab}{genz\+\_\+sp\+\_\+int} (zmat\+\_\+bml, zk1\+\_\+bml, zk2\+\_\+bml, zk3\+\_\+bml, zk4\+\_\+bml, zk5\+\_\+bml, zk6\+\_\+bml, igenz, norb, bml\+\_\+type, threshold)
+\item 
+subroutine, public \hyperlink{namespacegenz__mod_ad4d4d15915b3258129f0f2a59f377c0b}{genz\+\_\+sp\+\_\+ref} (smat\+\_\+bml, zmat\+\_\+bml, nref, norb, bml\+\_\+type, threshold)
+\end{DoxyCompactItemize}
+\subsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+integer, parameter \hyperlink{namespacegenz__mod_a222cbcf2144edfe0681b1c4157b499a0}{dp} = kind(1.\+0d0)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+To produce a matrix $Z$ which is needed to orthogonalize $H$.
+
+$ H_{orth} = Z^{\dagger}HZ $ See Negre 2016 \cite{Negre2016}. 
+
+\begin{DoxyAuthor}{Author}
+C. F. A. Negre (\href{mailto:cnegre@lanl.gov}{\tt cnegre@lanl.\+gov}) 
+\end{DoxyAuthor}
+
+
+\subsection{Function/\+Subroutine Documentation}
+\index{genz\+\_\+mod@{genz\+\_\+mod}!allocatezspmat@{allocatezspmat}}
+\index{allocatezspmat@{allocatezspmat}!genz\+\_\+mod@{genz\+\_\+mod}}
+\subsubsection[{\texorpdfstring{allocatezspmat(self, zk1\+\_\+bml, zk2\+\_\+bml, zk3\+\_\+bml, zk4\+\_\+bml, zk5\+\_\+bml, zk6\+\_\+bml, norb, bml\+\_\+type)}{allocatezspmat(self, zk1_bml, zk2_bml, zk3_bml, zk4_bml, zk5_bml, zk6_bml, norb, bml_type)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine genz\+\_\+mod\+::allocatezspmat (
+\begin{DoxyParamCaption}
+\item[{class({\bf genzspdata}), intent(in)}]{self, }
+\item[{type(bml\+\_\+matrix\+\_\+t)}]{zk1\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t)}]{zk2\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t)}]{zk3\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t)}]{zk4\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t)}]{zk5\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t)}]{zk6\+\_\+bml, }
+\item[{integer}]{norb, }
+\item[{character(20)}]{bml\+\_\+type}
+\end{DoxyParamCaption}
+)\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{namespacegenz__mod_a6bbec410826d98f2506250bb912000b3}{}\label{namespacegenz__mod_a6bbec410826d98f2506250bb912000b3}
+
+
+Allocates the matrices for the Xl integration of Z. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em self} & input zsp variables \\
+\hline
+{\em zk1\+\_\+bml-\/zk6\+\_\+bml} & history record of the previous Z matrices. \\
+\hline
+{\em norb} & number of orbitals. \\
+\hline
+{\em bml\+\_\+type} & the bml format we are passing. \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 165 of file genz\+\_\+mod.\+F90.
+
+\index{genz\+\_\+mod@{genz\+\_\+mod}!buildzdiag@{buildzdiag}}
+\index{buildzdiag@{buildzdiag}!genz\+\_\+mod@{genz\+\_\+mod}}
+\subsubsection[{\texorpdfstring{buildzdiag(smat\+\_\+bml, zmat\+\_\+bml, threshold, mdimin, bml\+\_\+type, verbose)}{buildzdiag(smat_bml, zmat_bml, threshold, mdimin, bml_type, verbose)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public genz\+\_\+mod\+::buildzdiag (
+\begin{DoxyParamCaption}
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(inout)}]{smat\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t)}]{zmat\+\_\+bml, }
+\item[{real({\bf dp})}]{threshold, }
+\item[{integer, intent(in)}]{mdimin, }
+\item[{character(len=$\ast$)}]{bml\+\_\+type, }
+\item[{integer, intent(in), optional}]{verbose}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacegenz__mod_a5b1718954efae8a117ca96670cf912d3}{}\label{namespacegenz__mod_a5b1718954efae8a117ca96670cf912d3}
+
+
+Usual subroutine involving diagonalization. 
+
+$ Z=U\sqrt{s}U^{\dagger} $, where $ U $ = eigenvectors and $ s $ = eigenvalues. The purpose of this subroutine is to have an exact way of computing z for comparing with the sparse approach.
+
+
+\begin{DoxyParams}{Parameters}
+{\em smat\+\_\+bml} & Overlap matrix in bml format. \\
+\hline
+{\em zmat\+\_\+bml} & Congruence transform in bml format. \\
+\hline
+{\em threshold} & Threshold value to use, in this case, only in the backtranformation to ellpack format. \\
+\hline
+{\em mdim} & Maximun nonzero to use, in this case, only in the backtranformation to ellpack format. \\
+\hline
+{\em bml\+\_\+type} & the bml type we are passing. \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 272 of file genz\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=316pt]{namespacegenz__mod_a5b1718954efae8a117ca96670cf912d3_cgraph}
+\end{center}
+\end{figure}
+
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=265pt]{namespacegenz__mod_a5b1718954efae8a117ca96670cf912d3_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{genz\+\_\+mod@{genz\+\_\+mod}!buildzsparse@{buildzsparse}}
+\index{buildzsparse@{buildzsparse}!genz\+\_\+mod@{genz\+\_\+mod}}
+\subsubsection[{\texorpdfstring{buildzsparse(smat\+\_\+bml, zmat\+\_\+bml, igenz, mdim, bml\+\_\+type, zk1\+\_\+bml, zk2\+\_\+bml, zk3\+\_\+bml, zk4\+\_\+bml, zk5\+\_\+bml, zk6\+\_\+bml, nfirst, nrefi, nreff, thresholdi, thresholdf, integration, verbose)}{buildzsparse(smat_bml, zmat_bml, igenz, mdim, bml_type, zk1_bml, zk2_bml, zk3_bml, zk4_bml, zk5_bml, zk6_bml, nfirst, nrefi, nreff, thresholdi, thresholdf, integration, verbose)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public genz\+\_\+mod\+::buildzsparse (
+\begin{DoxyParamCaption}
+\item[{type(bml\+\_\+matrix\+\_\+t)}]{smat\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t)}]{zmat\+\_\+bml, }
+\item[{integer}]{igenz, }
+\item[{integer}]{mdim, }
+\item[{character(20)}]{bml\+\_\+type, }
+\item[{type(bml\+\_\+matrix\+\_\+t)}]{zk1\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t)}]{zk2\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t)}]{zk3\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t)}]{zk4\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t)}]{zk5\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t)}]{zk6\+\_\+bml, }
+\item[{integer}]{nfirst, }
+\item[{integer}]{nrefi, }
+\item[{integer}]{nreff, }
+\item[{real({\bf dp})}]{thresholdi, }
+\item[{real({\bf dp})}]{thresholdf, }
+\item[{logical}]{integration, }
+\item[{integer}]{verbose}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacegenz__mod_aac61a92bdc2090dddfe0c67a15200d9d}{}\label{namespacegenz__mod_aac61a92bdc2090dddfe0c67a15200d9d}
+
+
+Inverse factorization using niklasson\textquotesingle{}s algorithm. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em smat\+\_\+bml} & overlap matrix \\
+\hline
+{\em zmat\+\_\+bml} & congruence transform to be updated or computed. (bml format) \\
+\hline
+{\em igenz} & counter to keep track of the calls to this subroutine. \\
+\hline
+{\em mdim} & dimension of the maxnonzero per row. \\
+\hline
+{\em zk1\+\_\+bml-\/zk6\+\_\+bml} & history of the past congruence transforms. \\
+\hline
+{\em nfirst} & first pre septs with nrefi and thresholdi. \\
+\hline
+{\em nrefi} & number of refinement iterations for the firsts \char`\"{}nfirst\char`\"{} steps. \\
+\hline
+{\em nreff} & number of refinement iterations for the rest of the steps. \\
+\hline
+{\em integration} & if we want to apply xl integration scheme for z (default is always .true.) \\
+\hline
+{\em verbose} & to print extra information. \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 412 of file genz\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacegenz__mod_aac61a92bdc2090dddfe0c67a15200d9d_cgraph}
+\end{center}
+\end{figure}
+
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=343pt]{namespacegenz__mod_aac61a92bdc2090dddfe0c67a15200d9d_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{genz\+\_\+mod@{genz\+\_\+mod}!generate@{generate}}
+\index{generate@{generate}!genz\+\_\+mod@{genz\+\_\+mod}}
+\subsubsection[{\texorpdfstring{generate(self, over\+\_\+bml, zmat\+\_\+bml, igenz, mdim, bml\+\_\+type, zk1\+\_\+bml, zk2\+\_\+bml, zk3\+\_\+bml, zk4\+\_\+bml, zk5\+\_\+bml, zk6\+\_\+bml)}{generate(self, over_bml, zmat_bml, igenz, mdim, bml_type, zk1_bml, zk2_bml, zk3_bml, zk4_bml, zk5_bml, zk6_bml)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine genz\+\_\+mod\+::generate (
+\begin{DoxyParamCaption}
+\item[{class({\bf genzspdata}), intent(in)}]{self, }
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(in)}]{over\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(inout)}]{zmat\+\_\+bml, }
+\item[{integer}]{igenz, }
+\item[{integer}]{mdim, }
+\item[{character(20)}]{bml\+\_\+type, }
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(inout)}]{zk1\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(inout)}]{zk2\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(inout)}]{zk3\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(inout)}]{zk4\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(inout)}]{zk5\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(inout)}]{zk6\+\_\+bml}
+\end{DoxyParamCaption}
+)\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{namespacegenz__mod_ab3024bb28d8ea6245b87da1ec3de1546}{}\label{namespacegenz__mod_ab3024bb28d8ea6245b87da1ec3de1546}
+
+
+Generates the Z matrix. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em over\+\_\+bml} & Overlap matrix. \\
+\hline
+{\em zmat\+\_\+bml} & Congruence transform to be computed. (bml format) \\
+\hline
+{\em igenz} & Counter to keep track of the calls to this subroutine. \\
+\hline
+{\em mdim} & dimension of the maxnonzero per row. \\
+\hline
+{\em zk1\+\_\+bml-\/zk6\+\_\+bml} & history of the past congruence transforms. \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 233 of file genz\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacegenz__mod_ab3024bb28d8ea6245b87da1ec3de1546_cgraph}
+\end{center}
+\end{figure}
+
+
+\index{genz\+\_\+mod@{genz\+\_\+mod}!genz\+\_\+sp\+\_\+initial\+\_\+zmat@{genz\+\_\+sp\+\_\+initial\+\_\+zmat}}
+\index{genz\+\_\+sp\+\_\+initial\+\_\+zmat@{genz\+\_\+sp\+\_\+initial\+\_\+zmat}!genz\+\_\+mod@{genz\+\_\+mod}}
+\subsubsection[{\texorpdfstring{genz\+\_\+sp\+\_\+initial\+\_\+zmat(smat\+\_\+bml, zmat\+\_\+bml, norb, mdim, bml\+\_\+type\+\_\+f, threshold)}{genz_sp_initial_zmat(smat_bml, zmat_bml, norb, mdim, bml_type_f, threshold)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public genz\+\_\+mod\+::genz\+\_\+sp\+\_\+initial\+\_\+zmat (
+\begin{DoxyParamCaption}
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(in)}]{smat\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t)}]{zmat\+\_\+bml, }
+\item[{integer}]{norb, }
+\item[{integer}]{mdim, }
+\item[{character(20)}]{bml\+\_\+type\+\_\+f, }
+\item[{real({\bf dp}), intent(in)}]{threshold}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacegenz__mod_a5c5b4eb85435ac4da0a44508b301fcfe}{}\label{namespacegenz__mod_a5c5b4eb85435ac4da0a44508b301fcfe}
+
+
+Estimate Z matrix. 
+
+
+
+Definition at line 588 of file genz\+\_\+mod.\+F90.
+
+\index{genz\+\_\+mod@{genz\+\_\+mod}!genz\+\_\+sp\+\_\+initialz0@{genz\+\_\+sp\+\_\+initialz0}}
+\index{genz\+\_\+sp\+\_\+initialz0@{genz\+\_\+sp\+\_\+initialz0}!genz\+\_\+mod@{genz\+\_\+mod}}
+\subsubsection[{\texorpdfstring{genz\+\_\+sp\+\_\+initialz0(smat\+\_\+bml, zmat\+\_\+bml, norb, mdim, bml\+\_\+type\+\_\+f, threshold)}{genz_sp_initialz0(smat_bml, zmat_bml, norb, mdim, bml_type_f, threshold)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine genz\+\_\+mod\+::genz\+\_\+sp\+\_\+initialz0 (
+\begin{DoxyParamCaption}
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(in)}]{smat\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t)}]{zmat\+\_\+bml, }
+\item[{integer}]{norb, }
+\item[{integer}]{mdim, }
+\item[{character(20)}]{bml\+\_\+type\+\_\+f, }
+\item[{real({\bf dp})}]{threshold}
+\end{DoxyParamCaption}
+)\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{namespacegenz__mod_aa3a1020652d67240dfa0a1870e6ca8b6}{}\label{namespacegenz__mod_aa3a1020652d67240dfa0a1870e6ca8b6}
+
+
+Definition at line 467 of file genz\+\_\+mod.\+F90.
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacegenz__mod_aa3a1020652d67240dfa0a1870e6ca8b6_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{genz\+\_\+mod@{genz\+\_\+mod}!genz\+\_\+sp\+\_\+int@{genz\+\_\+sp\+\_\+int}}
+\index{genz\+\_\+sp\+\_\+int@{genz\+\_\+sp\+\_\+int}!genz\+\_\+mod@{genz\+\_\+mod}}
+\subsubsection[{\texorpdfstring{genz\+\_\+sp\+\_\+int(zmat\+\_\+bml, zk1\+\_\+bml, zk2\+\_\+bml, zk3\+\_\+bml, zk4\+\_\+bml, zk5\+\_\+bml, zk6\+\_\+bml, igenz, norb, bml\+\_\+type, threshold)}{genz_sp_int(zmat_bml, zk1_bml, zk2_bml, zk3_bml, zk4_bml, zk5_bml, zk6_bml, igenz, norb, bml_type, threshold)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine genz\+\_\+mod\+::genz\+\_\+sp\+\_\+int (
+\begin{DoxyParamCaption}
+\item[{type(bml\+\_\+matrix\+\_\+t)}]{zmat\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t)}]{zk1\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t)}]{zk2\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t)}]{zk3\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t)}]{zk4\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t)}]{zk5\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t)}]{zk6\+\_\+bml, }
+\item[{integer}]{igenz, }
+\item[{integer}]{norb, }
+\item[{character(20)}]{bml\+\_\+type, }
+\item[{real({\bf dp})}]{threshold}
+\end{DoxyParamCaption}
+)\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{namespacegenz__mod_a10475574d19bc0429b2ff8448bfc4cab}{}\label{namespacegenz__mod_a10475574d19bc0429b2ff8448bfc4cab}
+
+
+Definition at line 727 of file genz\+\_\+mod.\+F90.
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacegenz__mod_a10475574d19bc0429b2ff8448bfc4cab_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{genz\+\_\+mod@{genz\+\_\+mod}!genz\+\_\+sp\+\_\+ref@{genz\+\_\+sp\+\_\+ref}}
+\index{genz\+\_\+sp\+\_\+ref@{genz\+\_\+sp\+\_\+ref}!genz\+\_\+mod@{genz\+\_\+mod}}
+\subsubsection[{\texorpdfstring{genz\+\_\+sp\+\_\+ref(smat\+\_\+bml, zmat\+\_\+bml, nref, norb, bml\+\_\+type, threshold)}{genz_sp_ref(smat_bml, zmat_bml, nref, norb, bml_type, threshold)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public genz\+\_\+mod\+::genz\+\_\+sp\+\_\+ref (
+\begin{DoxyParamCaption}
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(in)}]{smat\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(inout)}]{zmat\+\_\+bml, }
+\item[{integer, intent(in)}]{nref, }
+\item[{integer, intent(inout)}]{norb, }
+\item[{character(20), intent(in)}]{bml\+\_\+type, }
+\item[{real({\bf dp}), intent(in)}]{threshold}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacegenz__mod_ad4d4d15915b3258129f0f2a59f377c0b}{}\label{namespacegenz__mod_ad4d4d15915b3258129f0f2a59f377c0b}
+
+
+Definition at line 794 of file genz\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=326pt]{namespacegenz__mod_ad4d4d15915b3258129f0f2a59f377c0b_cgraph}
+\end{center}
+\end{figure}
+
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacegenz__mod_ad4d4d15915b3258129f0f2a59f377c0b_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{genz\+\_\+mod@{genz\+\_\+mod}!init@{init}}
+\index{init@{init}!genz\+\_\+mod@{genz\+\_\+mod}}
+\subsubsection[{\texorpdfstring{init(self, input)}{init(self, input)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine genz\+\_\+mod\+::init (
+\begin{DoxyParamCaption}
+\item[{class({\bf genzspdata}), intent(out)}]{self, }
+\item[{type({\bf genzspinp}), intent(in)}]{input}
+\end{DoxyParamCaption}
+)\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{namespacegenz__mod_ac5e9979d9b10fd21b32e32363f954877}{}\label{namespacegenz__mod_ac5e9979d9b10fd21b32e32363f954877}
+
+
+Initializes the genz input variables. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em self} & basic input parameters. \\
+\hline
+{\em input} & basic input parameters from the parser. \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 143 of file genz\+\_\+mod.\+F90.
+
+\index{genz\+\_\+mod@{genz\+\_\+mod}!init\+\_\+zspmat@{init\+\_\+zspmat}}
+\index{init\+\_\+zspmat@{init\+\_\+zspmat}!genz\+\_\+mod@{genz\+\_\+mod}}
+\subsubsection[{\texorpdfstring{init\+\_\+zspmat(igenz, zk1\+\_\+bml, zk2\+\_\+bml, zk3\+\_\+bml, zk4\+\_\+bml, zk5\+\_\+bml, zk6\+\_\+bml, norb, bml\+\_\+type)}{init_zspmat(igenz, zk1_bml, zk2_bml, zk3_bml, zk4_bml, zk5_bml, zk6_bml, norb, bml_type)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public genz\+\_\+mod\+::init\+\_\+zspmat (
+\begin{DoxyParamCaption}
+\item[{integer}]{igenz, }
+\item[{type(bml\+\_\+matrix\+\_\+t)}]{zk1\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t)}]{zk2\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t)}]{zk3\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t)}]{zk4\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t)}]{zk5\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t)}]{zk6\+\_\+bml, }
+\item[{integer}]{norb, }
+\item[{character(20)}]{bml\+\_\+type}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacegenz__mod_a88ad12761c98d5ea8ab5558dc39c4179}{}\label{namespacegenz__mod_a88ad12761c98d5ea8ab5558dc39c4179}
+
+
+Initiates the matrices for the Xl integration of Z. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em self} & input zsp variables \\
+\hline
+{\em zk1\+\_\+bml-\/zk6\+\_\+bml} & history record of the previous Z matrices. \\
+\hline
+{\em norb} & number of orbitals. \\
+\hline
+{\em bml\+\_\+type} & the bml format we are passing. \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 198 of file genz\+\_\+mod.\+F90.
+
+\index{genz\+\_\+mod@{genz\+\_\+mod}!parse\+\_\+zsp@{parse\+\_\+zsp}}
+\index{parse\+\_\+zsp@{parse\+\_\+zsp}!genz\+\_\+mod@{genz\+\_\+mod}}
+\subsubsection[{\texorpdfstring{parse\+\_\+zsp(input, filename)}{parse_zsp(input, filename)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public genz\+\_\+mod\+::parse\+\_\+zsp (
+\begin{DoxyParamCaption}
+\item[{type({\bf genzspinp}), intent(inout)}]{input, }
+\item[{character(len=$\ast$)}]{filename}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacegenz__mod_a9dbc7993506e2ccc24a0f938d0f9f270}{}\label{namespacegenz__mod_a9dbc7993506e2ccc24a0f938d0f9f270}
+
+
+The parser for md solver. 
+
+
+
+Definition at line 85 of file genz\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacegenz__mod_a9dbc7993506e2ccc24a0f938d0f9f270_cgraph}
+\end{center}
+\end{figure}
+
+
+
+
+\subsection{Variable Documentation}
+\index{genz\+\_\+mod@{genz\+\_\+mod}!dp@{dp}}
+\index{dp@{dp}!genz\+\_\+mod@{genz\+\_\+mod}}
+\subsubsection[{\texorpdfstring{dp}{dp}}]{\setlength{\rightskip}{0pt plus 5cm}integer, parameter genz\+\_\+mod\+::dp = kind(1.\+0d0)\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{namespacegenz__mod_a222cbcf2144edfe0681b1c4157b499a0}{}\label{namespacegenz__mod_a222cbcf2144edfe0681b1c4157b499a0}
+
+
+Definition at line 24 of file genz\+\_\+mod.\+F90.
+

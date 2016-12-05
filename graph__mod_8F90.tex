@@ -1,0 +1,42 @@
+\hypertarget{graph__mod_8F90}{}\section{/home/christian/qmd-\/progress/src/graph\+\_\+mod.F90 File Reference}
+\label{graph__mod_8F90}\index{/home/christian/qmd-\/progress/src/graph\+\_\+mod.\+F90@{/home/christian/qmd-\/progress/src/graph\+\_\+mod.\+F90}}
+\subsection*{Data Types}
+\begin{DoxyCompactItemize}
+\item 
+type \hyperlink{structgraph__mod_1_1subgraph__t}{graph\+\_\+mod\+::subgraph\+\_\+t}
+\begin{DoxyCompactList}\small\item\em Subgraph type. \end{DoxyCompactList}\item 
+type \hyperlink{structgraph__mod_1_1graph__partitioning__t}{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}
+\begin{DoxyCompactList}\small\item\em Trace per iteration. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\subsection*{Modules}
+\begin{DoxyCompactItemize}
+\item 
+module \hyperlink{namespacegraph__mod}{graph\+\_\+mod}
+\begin{DoxyCompactList}\small\item\em The graph module. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\subsection*{Functions/\+Subroutines}
+\begin{DoxyCompactItemize}
+\item 
+subroutine, public \hyperlink{namespacegraph__mod_a3e7d7d2180512e4d7ca50b9718eaf755}{graph\+\_\+mod\+::initsubgraph} (sg, pnum, hsize)
+\begin{DoxyCompactList}\small\item\em Initialize subgraph. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacegraph__mod_a686d7864b9a1709c4c61073d16880a1a}{graph\+\_\+mod\+::destroysubgraph} (sg)
+\begin{DoxyCompactList}\small\item\em Destroy subgraph. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacegraph__mod_a1b8a91139e129c60b3e56db19875aa17}{graph\+\_\+mod\+::initgraphpartitioning} (gp, pname, np, nnodes, nnodes2)
+\begin{DoxyCompactList}\small\item\em Initialize graph partitioning. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacegraph__mod_af5d4e96e8f3dc646d985edf40639b854}{graph\+\_\+mod\+::destroygraphpartitioning} (gp)
+\begin{DoxyCompactList}\small\item\em Destroy graph partitioning. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacegraph__mod_a5b3b1d5194ad86b7d2cb399bbbb7c96f}{graph\+\_\+mod\+::printgraphpartitioning} (gp)
+\begin{DoxyCompactList}\small\item\em Print graph partitioning structure data. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacegraph__mod_a11067999855c0e0124901d6af354a6ec}{graph\+\_\+mod\+::equalpartition} (gp, nodes\+Per\+Part, nnodes)
+\begin{DoxyCompactList}\small\item\em Create equal graph partitions, based on number of rows/orbitals. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacegraph__mod_a8f28804fad059b4faf4515ecd9d6e8fb}{graph\+\_\+mod\+::equalgrouppartition} (gp, hindex, ngroup, nodes\+Per\+Part, nnodes)
+\begin{DoxyCompactList}\small\item\em Create equal group graph partitions, based on number of atoms/groups. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacegraph__mod_ad8923a3ded574143c4bceee4c7f39294}{graph\+\_\+mod\+::filepartition} (gp, part\+File)
+\begin{DoxyCompactList}\small\item\em Read graph partitions from a file, based on number of rows/orbitals. \end{DoxyCompactList}\item 
+subroutine \hyperlink{namespacegraph__mod_af5942ac223c0dd24e9b0a69d87f6e6e3}{graph\+\_\+mod\+::readpart} (gp, part\+File)
+\begin{DoxyCompactList}\small\item\em Read parts (core) from part file. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacegraph__mod_a7df49df0128eadff196c1824f5dd55ed}{graph\+\_\+mod\+::fnormgraph} (gp)
+\begin{DoxyCompactList}\small\item\em Accumulate trace norm across all subgraphs. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\subsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+integer, parameter \hyperlink{namespacegraph__mod_a38e701fb9dec951ca5186030e5231086}{graph\+\_\+mod\+::dp} = kind(1.\+0d0)
+\end{DoxyCompactItemize}

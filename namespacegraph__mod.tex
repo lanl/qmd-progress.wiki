@@ -1,0 +1,476 @@
+\hypertarget{namespacegraph__mod}{}\section{graph\+\_\+mod Module Reference}
+\label{namespacegraph__mod}\index{graph\+\_\+mod@{graph\+\_\+mod}}
+
+
+The graph module.  
+
+
+\subsection*{Data Types}
+\begin{DoxyCompactItemize}
+\item 
+type \hyperlink{structgraph__mod_1_1graph__partitioning__t}{graph\+\_\+partitioning\+\_\+t}
+\begin{DoxyCompactList}\small\item\em Trace per iteration. \end{DoxyCompactList}\item 
+type \hyperlink{structgraph__mod_1_1subgraph__t}{subgraph\+\_\+t}
+\begin{DoxyCompactList}\small\item\em Subgraph type. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\subsection*{Functions/\+Subroutines}
+\begin{DoxyCompactItemize}
+\item 
+subroutine, public \hyperlink{namespacegraph__mod_a3e7d7d2180512e4d7ca50b9718eaf755}{initsubgraph} (sg, pnum, hsize)
+\begin{DoxyCompactList}\small\item\em Initialize subgraph. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacegraph__mod_a686d7864b9a1709c4c61073d16880a1a}{destroysubgraph} (sg)
+\begin{DoxyCompactList}\small\item\em Destroy subgraph. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacegraph__mod_a1b8a91139e129c60b3e56db19875aa17}{initgraphpartitioning} (gp, pname, np, nnodes, nnodes2)
+\begin{DoxyCompactList}\small\item\em Initialize graph partitioning. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacegraph__mod_af5d4e96e8f3dc646d985edf40639b854}{destroygraphpartitioning} (gp)
+\begin{DoxyCompactList}\small\item\em Destroy graph partitioning. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacegraph__mod_a5b3b1d5194ad86b7d2cb399bbbb7c96f}{printgraphpartitioning} (gp)
+\begin{DoxyCompactList}\small\item\em Print graph partitioning structure data. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacegraph__mod_a11067999855c0e0124901d6af354a6ec}{equalpartition} (gp, nodes\+Per\+Part, nnodes)
+\begin{DoxyCompactList}\small\item\em Create equal graph partitions, based on number of rows/orbitals. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacegraph__mod_a8f28804fad059b4faf4515ecd9d6e8fb}{equalgrouppartition} (gp, hindex, ngroup, nodes\+Per\+Part, nnodes)
+\begin{DoxyCompactList}\small\item\em Create equal group graph partitions, based on number of atoms/groups. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacegraph__mod_ad8923a3ded574143c4bceee4c7f39294}{filepartition} (gp, part\+File)
+\begin{DoxyCompactList}\small\item\em Read graph partitions from a file, based on number of rows/orbitals. \end{DoxyCompactList}\item 
+subroutine \hyperlink{namespacegraph__mod_af5942ac223c0dd24e9b0a69d87f6e6e3}{readpart} (gp, part\+File)
+\begin{DoxyCompactList}\small\item\em Read parts (core) from part file. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacegraph__mod_a7df49df0128eadff196c1824f5dd55ed}{fnormgraph} (gp)
+\begin{DoxyCompactList}\small\item\em Accumulate trace norm across all subgraphs. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\subsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+integer, parameter \hyperlink{namespacegraph__mod_a38e701fb9dec951ca5186030e5231086}{dp} = kind(1.\+0d0)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+The graph module. 
+
+\subsection{Function/\+Subroutine Documentation}
+\index{graph\+\_\+mod@{graph\+\_\+mod}!destroygraphpartitioning@{destroygraphpartitioning}}
+\index{destroygraphpartitioning@{destroygraphpartitioning}!graph\+\_\+mod@{graph\+\_\+mod}}
+\subsubsection[{\texorpdfstring{destroygraphpartitioning(gp)}{destroygraphpartitioning(gp)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public graph\+\_\+mod\+::destroygraphpartitioning (
+\begin{DoxyParamCaption}
+\item[{type ({\bf graph\+\_\+partitioning\+\_\+t}), intent(inout)}]{gp}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacegraph__mod_af5d4e96e8f3dc646d985edf40639b854}{}\label{namespacegraph__mod_af5d4e96e8f3dc646d985edf40639b854}
+
+
+Destroy graph partitioning. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em sg} & Subgraph \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 263 of file graph\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacegraph__mod_af5d4e96e8f3dc646d985edf40639b854_cgraph}
+\end{center}
+\end{figure}
+
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacegraph__mod_af5d4e96e8f3dc646d985edf40639b854_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{graph\+\_\+mod@{graph\+\_\+mod}!destroysubgraph@{destroysubgraph}}
+\index{destroysubgraph@{destroysubgraph}!graph\+\_\+mod@{graph\+\_\+mod}}
+\subsubsection[{\texorpdfstring{destroysubgraph(sg)}{destroysubgraph(sg)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public graph\+\_\+mod\+::destroysubgraph (
+\begin{DoxyParamCaption}
+\item[{type ({\bf subgraph\+\_\+t}), intent(inout)}]{sg}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacegraph__mod_a686d7864b9a1709c4c61073d16880a1a}{}\label{namespacegraph__mod_a686d7864b9a1709c4c61073d16880a1a}
+
+
+Destroy subgraph. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em sg} & Subgraph \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 159 of file graph\+\_\+mod.\+F90.
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacegraph__mod_a686d7864b9a1709c4c61073d16880a1a_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{graph\+\_\+mod@{graph\+\_\+mod}!equalgrouppartition@{equalgrouppartition}}
+\index{equalgrouppartition@{equalgrouppartition}!graph\+\_\+mod@{graph\+\_\+mod}}
+\subsubsection[{\texorpdfstring{equalgrouppartition(gp, hindex, ngroup, nodes\+Per\+Part, nnodes)}{equalgrouppartition(gp, hindex, ngroup, nodesPerPart, nnodes)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public graph\+\_\+mod\+::equalgrouppartition (
+\begin{DoxyParamCaption}
+\item[{type ({\bf graph\+\_\+partitioning\+\_\+t}), intent(inout)}]{gp, }
+\item[{integer, dimension(2,ngroup), intent(in)}]{hindex, }
+\item[{integer, intent(in)}]{ngroup, }
+\item[{integer, intent(in)}]{nodes\+Per\+Part, }
+\item[{integer, intent(in)}]{nnodes}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacegraph__mod_a8f28804fad059b4faf4515ecd9d6e8fb}{}\label{namespacegraph__mod_a8f28804fad059b4faf4515ecd9d6e8fb}
+
+
+Create equal group graph partitions, based on number of atoms/groups. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em gp} & Graph partitioning \\
+\hline
+{\em hindex} & Node indeces that represent ranges of atoms/groups \\
+\hline
+{\em ngroup} & Number of group nodes \\
+\hline
+{\em nodes\+Per\+Part} & Number of core nodes per partition \\
+\hline
+{\em nnodes} & Total nodes in Hamiltonian matrix \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 402 of file graph\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacegraph__mod_a8f28804fad059b4faf4515ecd9d6e8fb_cgraph}
+\end{center}
+\end{figure}
+
+
+\index{graph\+\_\+mod@{graph\+\_\+mod}!equalpartition@{equalpartition}}
+\index{equalpartition@{equalpartition}!graph\+\_\+mod@{graph\+\_\+mod}}
+\subsubsection[{\texorpdfstring{equalpartition(gp, nodes\+Per\+Part, nnodes)}{equalpartition(gp, nodesPerPart, nnodes)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public graph\+\_\+mod\+::equalpartition (
+\begin{DoxyParamCaption}
+\item[{type ({\bf graph\+\_\+partitioning\+\_\+t}), intent(inout)}]{gp, }
+\item[{integer, intent(in)}]{nodes\+Per\+Part, }
+\item[{integer, intent(in)}]{nnodes}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacegraph__mod_a11067999855c0e0124901d6af354a6ec}{}\label{namespacegraph__mod_a11067999855c0e0124901d6af354a6ec}
+
+
+Create equal graph partitions, based on number of rows/orbitals. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em gp} & Graph partitioning` \\
+\hline
+{\em nodes\+Per\+Part} & Number of core nodes per partition \\
+\hline
+{\em nnodes} & Total nodes in Hamiltonian matrix \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 355 of file graph\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacegraph__mod_a11067999855c0e0124901d6af354a6ec_cgraph}
+\end{center}
+\end{figure}
+
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacegraph__mod_a11067999855c0e0124901d6af354a6ec_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{graph\+\_\+mod@{graph\+\_\+mod}!filepartition@{filepartition}}
+\index{filepartition@{filepartition}!graph\+\_\+mod@{graph\+\_\+mod}}
+\subsubsection[{\texorpdfstring{filepartition(gp, part\+File)}{filepartition(gp, partFile)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public graph\+\_\+mod\+::filepartition (
+\begin{DoxyParamCaption}
+\item[{type ({\bf graph\+\_\+partitioning\+\_\+t}), intent(inout)}]{gp, }
+\item[{character(len=$\ast$), intent(in)}]{part\+File}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacegraph__mod_ad8923a3ded574143c4bceee4c7f39294}{}\label{namespacegraph__mod_ad8923a3ded574143c4bceee4c7f39294}
+
+
+Read graph partitions from a file, based on number of rows/orbitals. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em part\+File} & File containing core nodes for each partition \\
+\hline
+{\em gp} & Graph partitioning \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 463 of file graph\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacegraph__mod_ad8923a3ded574143c4bceee4c7f39294_cgraph}
+\end{center}
+\end{figure}
+
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=272pt]{namespacegraph__mod_ad8923a3ded574143c4bceee4c7f39294_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{graph\+\_\+mod@{graph\+\_\+mod}!fnormgraph@{fnormgraph}}
+\index{fnormgraph@{fnormgraph}!graph\+\_\+mod@{graph\+\_\+mod}}
+\subsubsection[{\texorpdfstring{fnormgraph(gp)}{fnormgraph(gp)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public graph\+\_\+mod\+::fnormgraph (
+\begin{DoxyParamCaption}
+\item[{type({\bf graph\+\_\+partitioning\+\_\+t}), intent(inout)}]{gp}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacegraph__mod_a7df49df0128eadff196c1824f5dd55ed}{}\label{namespacegraph__mod_a7df49df0128eadff196c1824f5dd55ed}
+
+
+Accumulate trace norm across all subgraphs. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em gp} & Graph partitioning \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 516 of file graph\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacegraph__mod_a7df49df0128eadff196c1824f5dd55ed_cgraph}
+\end{center}
+\end{figure}
+
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacegraph__mod_a7df49df0128eadff196c1824f5dd55ed_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{graph\+\_\+mod@{graph\+\_\+mod}!initgraphpartitioning@{initgraphpartitioning}}
+\index{initgraphpartitioning@{initgraphpartitioning}!graph\+\_\+mod@{graph\+\_\+mod}}
+\subsubsection[{\texorpdfstring{initgraphpartitioning(gp, pname, np, nnodes, nnodes2)}{initgraphpartitioning(gp, pname, np, nnodes, nnodes2)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public graph\+\_\+mod\+::initgraphpartitioning (
+\begin{DoxyParamCaption}
+\item[{type ({\bf graph\+\_\+partitioning\+\_\+t}), intent(inout)}]{gp, }
+\item[{character(len=$\ast$), intent(in)}]{pname, }
+\item[{integer, intent(in)}]{np, }
+\item[{integer, intent(in)}]{nnodes, }
+\item[{integer, intent(in)}]{nnodes2}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacegraph__mod_a1b8a91139e129c60b3e56db19875aa17}{}\label{namespacegraph__mod_a1b8a91139e129c60b3e56db19875aa17}
+
+
+Initialize graph partitioning. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em gp} & Graph partitioning \\
+\hline
+{\em pname} & Partitioning name \\
+\hline
+{\em np} & Number of partitions \\
+\hline
+{\em nnodes} & Number of groups/nodes \\
+\hline
+{\em nnodes2} & Number of nodes \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 175 of file graph\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacegraph__mod_a1b8a91139e129c60b3e56db19875aa17_cgraph}
+\end{center}
+\end{figure}
+
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacegraph__mod_a1b8a91139e129c60b3e56db19875aa17_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{graph\+\_\+mod@{graph\+\_\+mod}!initsubgraph@{initsubgraph}}
+\index{initsubgraph@{initsubgraph}!graph\+\_\+mod@{graph\+\_\+mod}}
+\subsubsection[{\texorpdfstring{initsubgraph(sg, pnum, hsize)}{initsubgraph(sg, pnum, hsize)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public graph\+\_\+mod\+::initsubgraph (
+\begin{DoxyParamCaption}
+\item[{type ({\bf subgraph\+\_\+t}), intent(inout)}]{sg, }
+\item[{integer, intent(in)}]{pnum, }
+\item[{integer, intent(in)}]{hsize}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacegraph__mod_a3e7d7d2180512e4d7ca50b9718eaf755}{}\label{namespacegraph__mod_a3e7d7d2180512e4d7ca50b9718eaf755}
+
+
+Initialize subgraph. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em sg} & Subgraph \\
+\hline
+{\em pnum} & Part number \\
+\hline
+{\em hsize} & Size of full matrix \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 143 of file graph\+\_\+mod.\+F90.
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacegraph__mod_a3e7d7d2180512e4d7ca50b9718eaf755_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{graph\+\_\+mod@{graph\+\_\+mod}!printgraphpartitioning@{printgraphpartitioning}}
+\index{printgraphpartitioning@{printgraphpartitioning}!graph\+\_\+mod@{graph\+\_\+mod}}
+\subsubsection[{\texorpdfstring{printgraphpartitioning(gp)}{printgraphpartitioning(gp)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public graph\+\_\+mod\+::printgraphpartitioning (
+\begin{DoxyParamCaption}
+\item[{type ({\bf graph\+\_\+partitioning\+\_\+t}), intent(in)}]{gp}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacegraph__mod_a5b3b1d5194ad86b7d2cb399bbbb7c96f}{}\label{namespacegraph__mod_a5b3b1d5194ad86b7d2cb399bbbb7c96f}
+
+
+Print graph partitioning structure data. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em gp} & Graph partitioning \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 292 of file graph\+\_\+mod.\+F90.
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=315pt]{namespacegraph__mod_a5b3b1d5194ad86b7d2cb399bbbb7c96f_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{graph\+\_\+mod@{graph\+\_\+mod}!readpart@{readpart}}
+\index{readpart@{readpart}!graph\+\_\+mod@{graph\+\_\+mod}}
+\subsubsection[{\texorpdfstring{readpart(gp, part\+File)}{readpart(gp, partFile)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine graph\+\_\+mod\+::readpart (
+\begin{DoxyParamCaption}
+\item[{type ({\bf graph\+\_\+partitioning\+\_\+t}), intent(inout)}]{gp, }
+\item[{character(len=$\ast$), intent(in)}]{part\+File}
+\end{DoxyParamCaption}
+)\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{namespacegraph__mod_af5942ac223c0dd24e9b0a69d87f6e6e3}{}\label{namespacegraph__mod_af5942ac223c0dd24e9b0a69d87f6e6e3}
+
+
+Read parts (core) from part file. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em gp} & Graph partitioning \\
+\hline
+{\em part\+File} & Partition file \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 475 of file graph\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacegraph__mod_af5942ac223c0dd24e9b0a69d87f6e6e3_cgraph}
+\end{center}
+\end{figure}
+
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacegraph__mod_af5942ac223c0dd24e9b0a69d87f6e6e3_icgraph}
+\end{center}
+\end{figure}
+
+
+
+
+\subsection{Variable Documentation}
+\index{graph\+\_\+mod@{graph\+\_\+mod}!dp@{dp}}
+\index{dp@{dp}!graph\+\_\+mod@{graph\+\_\+mod}}
+\subsubsection[{\texorpdfstring{dp}{dp}}]{\setlength{\rightskip}{0pt plus 5cm}integer, parameter graph\+\_\+mod\+::dp = kind(1.\+0d0)\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{namespacegraph__mod_a38e701fb9dec951ca5186030e5231086}{}\label{namespacegraph__mod_a38e701fb9dec951ca5186030e5231086}
+
+
+Definition at line 16 of file graph\+\_\+mod.\+F90.
+

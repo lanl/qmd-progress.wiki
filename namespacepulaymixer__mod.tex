@@ -1,0 +1,119 @@
+\hypertarget{namespacepulaymixer__mod}{}\section{pulaymixer\+\_\+mod Module Reference}
+\label{namespacepulaymixer__mod}\index{pulaymixer\+\_\+mod@{pulaymixer\+\_\+mod}}
+
+
+Pulay mixer mode.
+
+Gets the best coefficient for mixing the charges during scf.  
+
+
+\subsection*{Functions/\+Subroutines}
+\begin{DoxyCompactItemize}
+\item 
+subroutine, public \hyperlink{namespacepulaymixer__mod_a167a682bc0a7f89f01ca7f156ff9720a}{qmixer} (charges, oldcharges, dqin, dqout, scferror, piter, pulaycoef, mpulay, verbose)
+\begin{DoxyCompactList}\small\item\em Mixing the charges to acelerate scf convergence. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacepulaymixer__mod_abcf9f9a21ff40332a0f3977ac5c9f717}{linearmixer} (charges, oldcharges, scferror, linmixcoef, verbose)
+\begin{DoxyCompactList}\small\item\em Routine to perform linear mixing. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\subsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+integer, parameter \hyperlink{namespacepulaymixer__mod_a3749de7d48d0b0964ff500d7a295a9dd}{dp} = kind(1.\+0d0)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Pulay mixer mode.
+
+Gets the best coefficient for mixing the charges during scf. 
+
+\begin{DoxyRefDesc}{Todo}
+\item[\hyperlink{todo__todo000004}{Todo}]add the density matrix mixer. \end{DoxyRefDesc}
+
+
+\subsection{Function/\+Subroutine Documentation}
+\index{pulaymixer\+\_\+mod@{pulaymixer\+\_\+mod}!linearmixer@{linearmixer}}
+\index{linearmixer@{linearmixer}!pulaymixer\+\_\+mod@{pulaymixer\+\_\+mod}}
+\subsubsection[{\texorpdfstring{linearmixer(charges, oldcharges, scferror, linmixcoef, verbose)}{linearmixer(charges, oldcharges, scferror, linmixcoef, verbose)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public pulaymixer\+\_\+mod\+::linearmixer (
+\begin{DoxyParamCaption}
+\item[{real({\bf dp}), dimension(\+:), intent(inout), allocatable}]{charges, }
+\item[{real({\bf dp}), dimension(\+:), intent(inout), allocatable}]{oldcharges, }
+\item[{real({\bf dp}), intent(inout)}]{scferror, }
+\item[{real({\bf dp}), intent(in)}]{linmixcoef, }
+\item[{integer, intent(in)}]{verbose}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacepulaymixer__mod_abcf9f9a21ff40332a0f3977ac5c9f717}{}\label{namespacepulaymixer__mod_abcf9f9a21ff40332a0f3977ac5c9f717}
+
+
+Routine to perform linear mixing. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em charges} & Actual charges of the system. \\
+\hline
+{\em oldcharges} & Previous scf charges. \\
+\hline
+{\em scferror} & S\+CF error. \\
+\hline
+{\em linmixcoef} & Mixing coefficient. \\
+\hline
+{\em verbose} & Verbosity level. \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 164 of file pulaymixer\+\_\+mod.\+F90.
+
+\index{pulaymixer\+\_\+mod@{pulaymixer\+\_\+mod}!qmixer@{qmixer}}
+\index{qmixer@{qmixer}!pulaymixer\+\_\+mod@{pulaymixer\+\_\+mod}}
+\subsubsection[{\texorpdfstring{qmixer(charges, oldcharges, dqin, dqout, scferror, piter, pulaycoef, mpulay, verbose)}{qmixer(charges, oldcharges, dqin, dqout, scferror, piter, pulaycoef, mpulay, verbose)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public pulaymixer\+\_\+mod\+::qmixer (
+\begin{DoxyParamCaption}
+\item[{real({\bf dp}), dimension(\+:), intent(inout)}]{charges, }
+\item[{real({\bf dp}), dimension(\+:), intent(inout), allocatable}]{oldcharges, }
+\item[{real({\bf dp}), dimension(\+:,\+:), intent(inout), allocatable}]{dqin, }
+\item[{real({\bf dp}), dimension(\+:,\+:), intent(inout), allocatable}]{dqout, }
+\item[{real({\bf dp}), intent(inout)}]{scferror, }
+\item[{integer}]{piter, }
+\item[{real({\bf dp}), intent(in)}]{pulaycoef, }
+\item[{integer, intent(in)}]{mpulay, }
+\item[{integer, intent(in)}]{verbose}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacepulaymixer__mod_a167a682bc0a7f89f01ca7f156ff9720a}{}\label{namespacepulaymixer__mod_a167a682bc0a7f89f01ca7f156ff9720a}
+
+
+Mixing the charges to acelerate scf convergence. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em charges} & System charges. \\
+\hline
+{\em oldcharges} & Old charges of the system. \\
+\hline
+{\em dqin} & Matrix for charges history in. \\
+\hline
+{\em dqout} & Matrix for charges history out. \\
+\hline
+{\em scferror} & S\+CF error. \\
+\hline
+{\em piter} & scf iteration number. \\
+\hline
+{\em pulaycoef} & Coefficient for pulay mixing (generally between 0.\+01 and 0.\+1). \\
+\hline
+{\em mpulay} & Number of matrices stored (generally 3-\/5). \\
+\hline
+{\em verbose} & Different levels of verbosity. \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 30 of file pulaymixer\+\_\+mod.\+F90.
+
+
+
+\subsection{Variable Documentation}
+\index{pulaymixer\+\_\+mod@{pulaymixer\+\_\+mod}!dp@{dp}}
+\index{dp@{dp}!pulaymixer\+\_\+mod@{pulaymixer\+\_\+mod}}
+\subsubsection[{\texorpdfstring{dp}{dp}}]{\setlength{\rightskip}{0pt plus 5cm}integer, parameter pulaymixer\+\_\+mod\+::dp = kind(1.\+0d0)\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{namespacepulaymixer__mod_a3749de7d48d0b0964ff500d7a295a9dd}{}\label{namespacepulaymixer__mod_a3749de7d48d0b0964ff500d7a295a9dd}
+
+
+Definition at line 13 of file pulaymixer\+\_\+mod.\+F90.
+

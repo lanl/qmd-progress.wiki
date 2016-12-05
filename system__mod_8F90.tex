@@ -1,0 +1,72 @@
+\hypertarget{system__mod_8F90}{}\section{/home/christian/qmd-\/progress/src/system\+\_\+mod.F90 File Reference}
+\label{system__mod_8F90}\index{/home/christian/qmd-\/progress/src/system\+\_\+mod.\+F90@{/home/christian/qmd-\/progress/src/system\+\_\+mod.\+F90}}
+\subsection*{Data Types}
+\begin{DoxyCompactItemize}
+\item 
+type \hyperlink{structsystem__mod_1_1estruct__type}{system\+\_\+mod\+::estruct\+\_\+type}
+\begin{DoxyCompactList}\small\item\em Electronic structure type. \end{DoxyCompactList}\item 
+type \hyperlink{structsystem__mod_1_1system__type}{system\+\_\+mod\+::system\+\_\+type}
+\begin{DoxyCompactList}\small\item\em System type. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\subsection*{Modules}
+\begin{DoxyCompactItemize}
+\item 
+module \hyperlink{namespacesystem__mod}{system\+\_\+mod}
+\begin{DoxyCompactList}\small\item\em A module to read and handle chemical systems. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\subsection*{Functions/\+Subroutines}
+\begin{DoxyCompactItemize}
+\item 
+subroutine, public \hyperlink{namespacesystem__mod_a991acd2ca7e07eb32de841170aea3c32}{system\+\_\+mod\+::get\+\_\+nameandext} (fullfilename, filename, ext)
+\begin{DoxyCompactList}\small\item\em Get the name and extension of a file. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacesystem__mod_adac43bc891a0f7496863edd638556b60}{system\+\_\+mod\+::parse\+\_\+system} (system, filename, extin)
+\begin{DoxyCompactList}\small\item\em The parser for the chemical system. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacesystem__mod_a64567b28499eec81ca98128e59ca117d}{system\+\_\+mod\+::write\+\_\+system} (system, filename, extension)
+\begin{DoxyCompactList}\small\item\em Write system in .xyz, .dat or pdb file. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacesystem__mod_a623b30bf28d958832d345e5b1624fca7}{system\+\_\+mod\+::write\+\_\+trajectory} (system, iter, each, deltat, filename, extension)
+\begin{DoxyCompactList}\small\item\em Write trajectory in .xyz, .dat or pdb file. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacesystem__mod_a2b6669cdfa93f6c21a56c127cf4233b9}{system\+\_\+mod\+::make\+\_\+random\+\_\+system} (system, nats, seed, lx, ly, lz)
+\begin{DoxyCompactList}\small\item\em Make random Xx system. \end{DoxyCompactList}\item 
+subroutine \hyperlink{namespacesystem__mod_a787314c994faa13e04765c7c509e5e73}{system\+\_\+mod\+::parameters\+\_\+to\+\_\+vectors} (abc\+\_\+angles, lattice\+\_\+vector)
+\begin{DoxyCompactList}\small\item\em Transforms the lattice parameters into lattice vectors. \end{DoxyCompactList}\item 
+subroutine \hyperlink{namespacesystem__mod_acd1d290ee99b6e9fba63b803b439d957}{system\+\_\+mod\+::vectors\+\_\+to\+\_\+parameters} (lattice\+\_\+vector, abc\+\_\+angles)
+\begin{DoxyCompactList}\small\item\em Transforms the lattice vectors into lattice parameters. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacesystem__mod_a645c6296afe1a78b6eea5c204eba1b47}{system\+\_\+mod\+::get\+\_\+origin} (coords, origin)
+\begin{DoxyCompactList}\small\item\em Get the origin of the coordinates. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacesystem__mod_a7cac83740427e2a53d5f0215bc0b858d}{system\+\_\+mod\+::translateandfoldtobox} (coords, lattice\+\_\+vectors, origin)
+\begin{DoxyCompactList}\small\item\em Translate and fold to box. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacesystem__mod_a63b8e5b034a83351af41f39fc69f2f25}{system\+\_\+mod\+::get\+\_\+recip\+\_\+vects} (lattice\+\_\+vectors, recip\+\_\+vectors, volr, volk)
+\begin{DoxyCompactList}\small\item\em Get the volume of the cell and the reciprocal vectors\+: This soubroutine computes\+: \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacesystem__mod_a1edd88920817b436427d7c6ecf1a19ef}{system\+\_\+mod\+::get\+\_\+covgraph} (sy, nn\+Struct\+Mindist, nn\+Struct, nrnnstruct, bml\+\_\+type, factor, gcov\+\_\+bml, mdimin, verbose)
+\begin{DoxyCompactList}\small\item\em Get the covalency graph in bml format. \end{DoxyCompactList}\item 
+subroutine \hyperlink{namespacesystem__mod_a440ce0e4870d8639f6e59d2da815ad32}{system\+\_\+mod\+::get\+\_\+covgraph\+\_\+int} (sy, nn\+Struct\+Mindist, nn\+Struct, nrnnstruct, bml\+\_\+type, factor, gcov\+\_\+bml, mdimin, verbose)
+\item 
+subroutine, public \hyperlink{namespacesystem__mod_aaf43ac544c64fc24192b2aa96780453d}{system\+\_\+mod\+::get\+\_\+covgraph\+\_\+h} (sy, nn\+Struct\+Mindist, nn\+Struct, nrnnstruct, rcut, graph\+\_\+h, mdimin, verbose)
+\begin{DoxyCompactList}\small\item\em Get the covanlency graph. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacesystem__mod_a39772b1cbc0b9129b0e700fd3b91c125}{system\+\_\+mod\+::get\+\_\+subsystem} (sy, lsize, indices, sbsy, verbose)
+\begin{DoxyCompactList}\small\item\em Get a subsystem out of the total system. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacesystem__mod_ade07803cb43e8b035eda9be954e66a3e}{system\+\_\+mod\+::destroy\+\_\+subsystems} (sbsy, verbose)
+\begin{DoxyCompactList}\small\item\em Destroy allocated subsystem. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacesystem__mod_ad9a04f323a860e5575652fec4cacf7b0}{system\+\_\+mod\+::molpartition} (sy, npart, nn\+Struct\+Mindist, nn\+Struct, nrnnstruct, hetatm, gp, verbose)
+\begin{DoxyCompactList}\small\item\em Partition by molecule. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacesystem__mod_ac45a376e77dbcbc270ee76a48b76fc2a}{system\+\_\+mod\+::get\+\_\+partial\+\_\+atomgraph} (rho\+\_\+bml, hindex, gch\+\_\+bml, threshold, verbose)
+\begin{DoxyCompactList}\small\item\em Get partial subgraph based on the Density matrix. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacesystem__mod_a45a1dde30eb2a3daeccae4e695472685}{system\+\_\+mod\+::collect\+\_\+graph\+\_\+p} (rho\+\_\+bml, nc, nats, hindex, chindex, graph\+\_\+p, threshold, mdimin, verbose)
+\begin{DoxyCompactList}\small\item\em Collect the small graph to build the full graph. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacesystem__mod_a4939c10b008138f01bd9641bc923a7bf}{system\+\_\+mod\+::merge\+\_\+graph} (graph\+\_\+p, graph\+\_\+h)
+\begin{DoxyCompactList}\small\item\em Get partial subgraph based on the Density matrix. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacesystem__mod_a3a154724416b5db4c03ba82c08c13b4f}{system\+\_\+mod\+::merge\+\_\+graph\+\_\+adj} (graph\+\_\+p, graph\+\_\+h, xadj, adjncy)
+\begin{DoxyCompactList}\small\item\em Get partial subgraph based on the Density matrix. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacesystem__mod_ae26fa2439bf9d84cc0e15dcd7610ca9d}{system\+\_\+mod\+::adj2bml} (xadj, adjncy, bml\+\_\+type, g\+\_\+bml)
+\begin{DoxyCompactList}\small\item\em adj2bml \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacesystem__mod_a0fca0b70175b88ae40e6dfe358ab8d08}{system\+\_\+mod\+::graph2bml} (graph, bml\+\_\+type, g\+\_\+bml)
+\begin{DoxyCompactList}\small\item\em Graph2bml. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacesystem__mod_a0ac06ce0fb283504003cc3d4b15b1845}{system\+\_\+mod\+::graph2vector} (graph, vector, maxnz)
+\begin{DoxyCompactList}\small\item\em Vectorize graph. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacesystem__mod_aa851da6ecf4c45833c208e1fb0fa2b96}{system\+\_\+mod\+::vector2graph} (vector, graph, maxnz)
+\begin{DoxyCompactList}\small\item\em Back to graph. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacesystem__mod_ad7db1f19a47922fa950aacb176e355ad}{system\+\_\+mod\+::sortadj} (xadj, adjncy)
+\begin{DoxyCompactList}\small\item\em Sort adj N\+O\+TE\+: this might not be needed anymre since the bml\+\_\+get\+\_\+adj routine is sorting the values. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\subsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+integer, parameter \hyperlink{namespacesystem__mod_a08ea80085bb224ad823f777203a8b2d2}{system\+\_\+mod\+::dp} = kind(1.\+0d0)
+\end{DoxyCompactItemize}

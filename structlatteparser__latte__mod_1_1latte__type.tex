@@ -1,0 +1,311 @@
+\hypertarget{structlatteparser__latte__mod_1_1latte__type}{}\section{latteparser\+\_\+latte\+\_\+mod\+:\+:latte\+\_\+type Type Reference}
+\label{structlatteparser__latte__mod_1_1latte__type}\index{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type@{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type}}
+
+
+General latte input variables type.  
+
+
+\subsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+character(20) \hyperlink{structlatteparser__latte__mod_1_1latte__type_a5ef0790dd9bb14b82250246832327199}{jobname}
+\begin{DoxyCompactList}\small\item\em Name of the current job. \end{DoxyCompactList}\item 
+integer \hyperlink{structlatteparser__latte__mod_1_1latte__type_aeec045458664f1135a791c52e5c92920}{verbose}
+\begin{DoxyCompactList}\small\item\em Verbosity level. \end{DoxyCompactList}\item 
+real(\hyperlink{namespacelatteparser__latte__mod_a95a59aa5d30e401d5f87b480ade62cce}{dp}) \hyperlink{structlatteparser__latte__mod_1_1latte__type_a88e197814395a15aacbb4a422d5247b7}{threshold}
+\begin{DoxyCompactList}\small\item\em Threshold values for matrix elements. \end{DoxyCompactList}\item 
+integer \hyperlink{structlatteparser__latte__mod_1_1latte__type_a508826e0483f2c40b5f7a9e663d79464}{mdim}
+\begin{DoxyCompactList}\small\item\em Max nonzero elements per row for every row see \cite{Mniszewski2015} . \end{DoxyCompactList}\item 
+character(20) \hyperlink{structlatteparser__latte__mod_1_1latte__type_a46272d1085e10dc32862b2ec24e04307}{bml\+\_\+type}
+\begin{DoxyCompactList}\small\item\em Matrix format (Dense or Ellpack). \end{DoxyCompactList}\item 
+character(20) \hyperlink{structlatteparser__latte__mod_1_1latte__type_a76c8ad4882f7235b8e105783ed8465dc}{bml\+\_\+dmode}
+\begin{DoxyCompactList}\small\item\em Distribution mode (sequential, distributed, or graph\+\_\+distributed). \end{DoxyCompactList}\item 
+real(\hyperlink{namespacelatteparser__latte__mod_a95a59aa5d30e401d5f87b480ade62cce}{dp}) \hyperlink{structlatteparser__latte__mod_1_1latte__type_add1a570760d4ac40da15e8dd9e4b4014}{coul\+\_\+acc}
+\begin{DoxyCompactList}\small\item\em Coulomb Accuracy. \end{DoxyCompactList}\item 
+real(\hyperlink{namespacelatteparser__latte__mod_a95a59aa5d30e401d5f87b480ade62cce}{dp}) \hyperlink{structlatteparser__latte__mod_1_1latte__type_a2de82904f0ff4cb81bdb110e6087068a}{pulaycoeff}
+\begin{DoxyCompactList}\small\item\em Pulay mixing coefficient. \end{DoxyCompactList}\item 
+real(\hyperlink{namespacelatteparser__latte__mod_a95a59aa5d30e401d5f87b480ade62cce}{dp}) \hyperlink{structlatteparser__latte__mod_1_1latte__type_a519e3e562a6a0f9cdddcd27390de041a}{mixcoeff}
+\begin{DoxyCompactList}\small\item\em Linear mixing coefficient. \end{DoxyCompactList}\item 
+integer \hyperlink{structlatteparser__latte__mod_1_1latte__type_ab0cd1a478adc67cadb51620e03e73204}{mpulay}
+\begin{DoxyCompactList}\small\item\em Coulomb Accuracy. \end{DoxyCompactList}\item 
+integer \hyperlink{structlatteparser__latte__mod_1_1latte__type_a598baad995c5b9a6c8ed56dbd0794dff}{maxscf}
+\begin{DoxyCompactList}\small\item\em Maximum S\+CF iterations. \end{DoxyCompactList}\item 
+real(\hyperlink{namespacelatteparser__latte__mod_a95a59aa5d30e401d5f87b480ade62cce}{dp}) \hyperlink{structlatteparser__latte__mod_1_1latte__type_acfbe38fb58107e4e0a0d808cd32f63ad}{scftol}
+\begin{DoxyCompactList}\small\item\em S\+CF tolerance. \end{DoxyCompactList}\item 
+character(20) \hyperlink{structlatteparser__latte__mod_1_1latte__type_ac2e33980e4b118672ba6ae595ba7f568}{zmat}
+\begin{DoxyCompactList}\small\item\em Z Matrix calculation type. \end{DoxyCompactList}\item 
+character(20) \hyperlink{structlatteparser__latte__mod_1_1latte__type_a7efc88e9cd9f503d54eb119f8d7537af}{method}
+\begin{DoxyCompactList}\small\item\em Solver method. \end{DoxyCompactList}\item 
+real(\hyperlink{namespacelatteparser__latte__mod_a95a59aa5d30e401d5f87b480ade62cce}{dp}) \hyperlink{structlatteparser__latte__mod_1_1latte__type_ab2a1b261dc7ad32262dc8740311adaeb}{timeratio}
+\begin{DoxyCompactList}\small\item\em Estimated ration between real \& k space time efficiency. \end{DoxyCompactList}\item 
+integer \hyperlink{structlatteparser__latte__mod_1_1latte__type_aa75aec15fc7062d372d441bf4730e83b}{mdsteps}
+\begin{DoxyCompactList}\small\item\em Total number of steps for MD simulation. \end{DoxyCompactList}\item 
+real(\hyperlink{namespacelatteparser__latte__mod_a95a59aa5d30e401d5f87b480ade62cce}{dp}) \hyperlink{structlatteparser__latte__mod_1_1latte__type_aec6505af48b2146f850fb0d5d49735fe}{timestep}
+\begin{DoxyCompactList}\small\item\em Total number of steps for MD simulation. \end{DoxyCompactList}\item 
+character(100) \hyperlink{structlatteparser__latte__mod_1_1latte__type_a8494a564462fa66ead36da7dc492a43d}{parampath}
+\begin{DoxyCompactList}\small\item\em Total number of steps for MD simulation. \end{DoxyCompactList}\item 
+character(100) \hyperlink{structlatteparser__latte__mod_1_1latte__type_ae13c5e331f9e9e707f88f2d3fc184486}{coordsfile}
+\begin{DoxyCompactList}\small\item\em File containing coordinates. \end{DoxyCompactList}\item 
+integer \hyperlink{structlatteparser__latte__mod_1_1latte__type_ae8579208bb6a67d895c5ab2a8571798e}{nlisteach}
+\begin{DoxyCompactList}\small\item\em File containing coordinates. \end{DoxyCompactList}\item 
+logical \hyperlink{structlatteparser__latte__mod_1_1latte__type_ad8db246835e35475d4e57d977eb3fdfc}{restart}
+\begin{DoxyCompactList}\small\item\em Restart calculation. \end{DoxyCompactList}\item 
+real(\hyperlink{namespacelatteparser__latte__mod_a95a59aa5d30e401d5f87b480ade62cce}{dp}) \hyperlink{structlatteparser__latte__mod_1_1latte__type_af6c405f8d83e96157c8e52d3cadf0a6b}{efermi}
+\begin{DoxyCompactList}\small\item\em Restart calculation. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+General latte input variables type. 
+
+Definition at line 25 of file latteparser\+\_\+latte\+\_\+mod.\+F90.
+
+
+
+\subsection{Member Data Documentation}
+\index{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type@{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type}!bml\+\_\+dmode@{bml\+\_\+dmode}}
+\index{bml\+\_\+dmode@{bml\+\_\+dmode}!latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type@{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type}}
+\subsubsection[{\texorpdfstring{bml\+\_\+dmode}{bml_dmode}}]{\setlength{\rightskip}{0pt plus 5cm}character(20) latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type\+::bml\+\_\+dmode}\hypertarget{structlatteparser__latte__mod_1_1latte__type_a76c8ad4882f7235b8e105783ed8465dc}{}\label{structlatteparser__latte__mod_1_1latte__type_a76c8ad4882f7235b8e105783ed8465dc}
+
+
+Distribution mode (sequential, distributed, or graph\+\_\+distributed). 
+
+
+
+Definition at line 43 of file latteparser\+\_\+latte\+\_\+mod.\+F90.
+
+\index{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type@{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type}!bml\+\_\+type@{bml\+\_\+type}}
+\index{bml\+\_\+type@{bml\+\_\+type}!latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type@{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type}}
+\subsubsection[{\texorpdfstring{bml\+\_\+type}{bml_type}}]{\setlength{\rightskip}{0pt plus 5cm}character(20) latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type\+::bml\+\_\+type}\hypertarget{structlatteparser__latte__mod_1_1latte__type_a46272d1085e10dc32862b2ec24e04307}{}\label{structlatteparser__latte__mod_1_1latte__type_a46272d1085e10dc32862b2ec24e04307}
+
+
+Matrix format (Dense or Ellpack). 
+
+
+
+Definition at line 40 of file latteparser\+\_\+latte\+\_\+mod.\+F90.
+
+\index{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type@{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type}!coordsfile@{coordsfile}}
+\index{coordsfile@{coordsfile}!latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type@{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type}}
+\subsubsection[{\texorpdfstring{coordsfile}{coordsfile}}]{\setlength{\rightskip}{0pt plus 5cm}character(100) latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type\+::coordsfile}\hypertarget{structlatteparser__latte__mod_1_1latte__type_ae13c5e331f9e9e707f88f2d3fc184486}{}\label{structlatteparser__latte__mod_1_1latte__type_ae13c5e331f9e9e707f88f2d3fc184486}
+
+
+File containing coordinates. 
+
+
+
+Definition at line 82 of file latteparser\+\_\+latte\+\_\+mod.\+F90.
+
+\index{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type@{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type}!coul\+\_\+acc@{coul\+\_\+acc}}
+\index{coul\+\_\+acc@{coul\+\_\+acc}!latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type@{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type}}
+\subsubsection[{\texorpdfstring{coul\+\_\+acc}{coul_acc}}]{\setlength{\rightskip}{0pt plus 5cm}real({\bf dp}) latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type\+::coul\+\_\+acc}\hypertarget{structlatteparser__latte__mod_1_1latte__type_add1a570760d4ac40da15e8dd9e4b4014}{}\label{structlatteparser__latte__mod_1_1latte__type_add1a570760d4ac40da15e8dd9e4b4014}
+
+
+Coulomb Accuracy. 
+
+
+
+Definition at line 46 of file latteparser\+\_\+latte\+\_\+mod.\+F90.
+
+\index{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type@{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type}!efermi@{efermi}}
+\index{efermi@{efermi}!latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type@{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type}}
+\subsubsection[{\texorpdfstring{efermi}{efermi}}]{\setlength{\rightskip}{0pt plus 5cm}real({\bf dp}) latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type\+::efermi}\hypertarget{structlatteparser__latte__mod_1_1latte__type_af6c405f8d83e96157c8e52d3cadf0a6b}{}\label{structlatteparser__latte__mod_1_1latte__type_af6c405f8d83e96157c8e52d3cadf0a6b}
+
+
+Restart calculation. 
+
+
+
+Definition at line 91 of file latteparser\+\_\+latte\+\_\+mod.\+F90.
+
+\index{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type@{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type}!jobname@{jobname}}
+\index{jobname@{jobname}!latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type@{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type}}
+\subsubsection[{\texorpdfstring{jobname}{jobname}}]{\setlength{\rightskip}{0pt plus 5cm}character(20) latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type\+::jobname}\hypertarget{structlatteparser__latte__mod_1_1latte__type_a5ef0790dd9bb14b82250246832327199}{}\label{structlatteparser__latte__mod_1_1latte__type_a5ef0790dd9bb14b82250246832327199}
+
+
+Name of the current job. 
+
+
+
+Definition at line 28 of file latteparser\+\_\+latte\+\_\+mod.\+F90.
+
+\index{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type@{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type}!maxscf@{maxscf}}
+\index{maxscf@{maxscf}!latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type@{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type}}
+\subsubsection[{\texorpdfstring{maxscf}{maxscf}}]{\setlength{\rightskip}{0pt plus 5cm}integer latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type\+::maxscf}\hypertarget{structlatteparser__latte__mod_1_1latte__type_a598baad995c5b9a6c8ed56dbd0794dff}{}\label{structlatteparser__latte__mod_1_1latte__type_a598baad995c5b9a6c8ed56dbd0794dff}
+
+
+Maximum S\+CF iterations. 
+
+
+
+Definition at line 58 of file latteparser\+\_\+latte\+\_\+mod.\+F90.
+
+\index{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type@{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type}!mdim@{mdim}}
+\index{mdim@{mdim}!latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type@{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type}}
+\subsubsection[{\texorpdfstring{mdim}{mdim}}]{\setlength{\rightskip}{0pt plus 5cm}integer latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type\+::mdim}\hypertarget{structlatteparser__latte__mod_1_1latte__type_a508826e0483f2c40b5f7a9e663d79464}{}\label{structlatteparser__latte__mod_1_1latte__type_a508826e0483f2c40b5f7a9e663d79464}
+
+
+Max nonzero elements per row for every row see \cite{Mniszewski2015} . 
+
+
+
+Definition at line 37 of file latteparser\+\_\+latte\+\_\+mod.\+F90.
+
+\index{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type@{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type}!mdsteps@{mdsteps}}
+\index{mdsteps@{mdsteps}!latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type@{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type}}
+\subsubsection[{\texorpdfstring{mdsteps}{mdsteps}}]{\setlength{\rightskip}{0pt plus 5cm}integer latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type\+::mdsteps}\hypertarget{structlatteparser__latte__mod_1_1latte__type_aa75aec15fc7062d372d441bf4730e83b}{}\label{structlatteparser__latte__mod_1_1latte__type_aa75aec15fc7062d372d441bf4730e83b}
+
+
+Total number of steps for MD simulation. 
+
+
+
+Definition at line 73 of file latteparser\+\_\+latte\+\_\+mod.\+F90.
+
+\index{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type@{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type}!method@{method}}
+\index{method@{method}!latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type@{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type}}
+\subsubsection[{\texorpdfstring{method}{method}}]{\setlength{\rightskip}{0pt plus 5cm}character(20) latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type\+::method}\hypertarget{structlatteparser__latte__mod_1_1latte__type_a7efc88e9cd9f503d54eb119f8d7537af}{}\label{structlatteparser__latte__mod_1_1latte__type_a7efc88e9cd9f503d54eb119f8d7537af}
+
+
+Solver method. 
+
+
+
+Definition at line 67 of file latteparser\+\_\+latte\+\_\+mod.\+F90.
+
+\index{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type@{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type}!mixcoeff@{mixcoeff}}
+\index{mixcoeff@{mixcoeff}!latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type@{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type}}
+\subsubsection[{\texorpdfstring{mixcoeff}{mixcoeff}}]{\setlength{\rightskip}{0pt plus 5cm}real({\bf dp}) latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type\+::mixcoeff}\hypertarget{structlatteparser__latte__mod_1_1latte__type_a519e3e562a6a0f9cdddcd27390de041a}{}\label{structlatteparser__latte__mod_1_1latte__type_a519e3e562a6a0f9cdddcd27390de041a}
+
+
+Linear mixing coefficient. 
+
+
+
+Definition at line 52 of file latteparser\+\_\+latte\+\_\+mod.\+F90.
+
+\index{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type@{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type}!mpulay@{mpulay}}
+\index{mpulay@{mpulay}!latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type@{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type}}
+\subsubsection[{\texorpdfstring{mpulay}{mpulay}}]{\setlength{\rightskip}{0pt plus 5cm}integer latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type\+::mpulay}\hypertarget{structlatteparser__latte__mod_1_1latte__type_ab0cd1a478adc67cadb51620e03e73204}{}\label{structlatteparser__latte__mod_1_1latte__type_ab0cd1a478adc67cadb51620e03e73204}
+
+
+Coulomb Accuracy. 
+
+
+
+Definition at line 55 of file latteparser\+\_\+latte\+\_\+mod.\+F90.
+
+\index{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type@{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type}!nlisteach@{nlisteach}}
+\index{nlisteach@{nlisteach}!latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type@{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type}}
+\subsubsection[{\texorpdfstring{nlisteach}{nlisteach}}]{\setlength{\rightskip}{0pt plus 5cm}integer latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type\+::nlisteach}\hypertarget{structlatteparser__latte__mod_1_1latte__type_ae8579208bb6a67d895c5ab2a8571798e}{}\label{structlatteparser__latte__mod_1_1latte__type_ae8579208bb6a67d895c5ab2a8571798e}
+
+
+File containing coordinates. 
+
+
+
+Definition at line 85 of file latteparser\+\_\+latte\+\_\+mod.\+F90.
+
+\index{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type@{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type}!parampath@{parampath}}
+\index{parampath@{parampath}!latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type@{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type}}
+\subsubsection[{\texorpdfstring{parampath}{parampath}}]{\setlength{\rightskip}{0pt plus 5cm}character(100) latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type\+::parampath}\hypertarget{structlatteparser__latte__mod_1_1latte__type_a8494a564462fa66ead36da7dc492a43d}{}\label{structlatteparser__latte__mod_1_1latte__type_a8494a564462fa66ead36da7dc492a43d}
+
+
+Total number of steps for MD simulation. 
+
+
+
+Definition at line 79 of file latteparser\+\_\+latte\+\_\+mod.\+F90.
+
+\index{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type@{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type}!pulaycoeff@{pulaycoeff}}
+\index{pulaycoeff@{pulaycoeff}!latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type@{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type}}
+\subsubsection[{\texorpdfstring{pulaycoeff}{pulaycoeff}}]{\setlength{\rightskip}{0pt plus 5cm}real({\bf dp}) latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type\+::pulaycoeff}\hypertarget{structlatteparser__latte__mod_1_1latte__type_a2de82904f0ff4cb81bdb110e6087068a}{}\label{structlatteparser__latte__mod_1_1latte__type_a2de82904f0ff4cb81bdb110e6087068a}
+
+
+Pulay mixing coefficient. 
+
+
+
+Definition at line 49 of file latteparser\+\_\+latte\+\_\+mod.\+F90.
+
+\index{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type@{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type}!restart@{restart}}
+\index{restart@{restart}!latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type@{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type}}
+\subsubsection[{\texorpdfstring{restart}{restart}}]{\setlength{\rightskip}{0pt plus 5cm}logical latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type\+::restart}\hypertarget{structlatteparser__latte__mod_1_1latte__type_ad8db246835e35475d4e57d977eb3fdfc}{}\label{structlatteparser__latte__mod_1_1latte__type_ad8db246835e35475d4e57d977eb3fdfc}
+
+
+Restart calculation. 
+
+
+
+Definition at line 88 of file latteparser\+\_\+latte\+\_\+mod.\+F90.
+
+\index{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type@{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type}!scftol@{scftol}}
+\index{scftol@{scftol}!latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type@{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type}}
+\subsubsection[{\texorpdfstring{scftol}{scftol}}]{\setlength{\rightskip}{0pt plus 5cm}real({\bf dp}) latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type\+::scftol}\hypertarget{structlatteparser__latte__mod_1_1latte__type_acfbe38fb58107e4e0a0d808cd32f63ad}{}\label{structlatteparser__latte__mod_1_1latte__type_acfbe38fb58107e4e0a0d808cd32f63ad}
+
+
+S\+CF tolerance. 
+
+
+
+Definition at line 61 of file latteparser\+\_\+latte\+\_\+mod.\+F90.
+
+\index{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type@{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type}!threshold@{threshold}}
+\index{threshold@{threshold}!latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type@{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type}}
+\subsubsection[{\texorpdfstring{threshold}{threshold}}]{\setlength{\rightskip}{0pt plus 5cm}real({\bf dp}) latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type\+::threshold}\hypertarget{structlatteparser__latte__mod_1_1latte__type_a88e197814395a15aacbb4a422d5247b7}{}\label{structlatteparser__latte__mod_1_1latte__type_a88e197814395a15aacbb4a422d5247b7}
+
+
+Threshold values for matrix elements. 
+
+
+
+Definition at line 34 of file latteparser\+\_\+latte\+\_\+mod.\+F90.
+
+\index{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type@{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type}!timeratio@{timeratio}}
+\index{timeratio@{timeratio}!latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type@{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type}}
+\subsubsection[{\texorpdfstring{timeratio}{timeratio}}]{\setlength{\rightskip}{0pt plus 5cm}real({\bf dp}) latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type\+::timeratio}\hypertarget{structlatteparser__latte__mod_1_1latte__type_ab2a1b261dc7ad32262dc8740311adaeb}{}\label{structlatteparser__latte__mod_1_1latte__type_ab2a1b261dc7ad32262dc8740311adaeb}
+
+
+Estimated ration between real \& k space time efficiency. 
+
+
+
+Definition at line 70 of file latteparser\+\_\+latte\+\_\+mod.\+F90.
+
+\index{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type@{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type}!timestep@{timestep}}
+\index{timestep@{timestep}!latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type@{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type}}
+\subsubsection[{\texorpdfstring{timestep}{timestep}}]{\setlength{\rightskip}{0pt plus 5cm}real({\bf dp}) latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type\+::timestep}\hypertarget{structlatteparser__latte__mod_1_1latte__type_aec6505af48b2146f850fb0d5d49735fe}{}\label{structlatteparser__latte__mod_1_1latte__type_aec6505af48b2146f850fb0d5d49735fe}
+
+
+Total number of steps for MD simulation. 
+
+
+
+Definition at line 76 of file latteparser\+\_\+latte\+\_\+mod.\+F90.
+
+\index{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type@{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type}!verbose@{verbose}}
+\index{verbose@{verbose}!latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type@{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type}}
+\subsubsection[{\texorpdfstring{verbose}{verbose}}]{\setlength{\rightskip}{0pt plus 5cm}integer latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type\+::verbose}\hypertarget{structlatteparser__latte__mod_1_1latte__type_aeec045458664f1135a791c52e5c92920}{}\label{structlatteparser__latte__mod_1_1latte__type_aeec045458664f1135a791c52e5c92920}
+
+
+Verbosity level. 
+
+
+
+Definition at line 31 of file latteparser\+\_\+latte\+\_\+mod.\+F90.
+
+\index{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type@{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type}!zmat@{zmat}}
+\index{zmat@{zmat}!latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type@{latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type}}
+\subsubsection[{\texorpdfstring{zmat}{zmat}}]{\setlength{\rightskip}{0pt plus 5cm}character(20) latteparser\+\_\+latte\+\_\+mod\+::latte\+\_\+type\+::zmat}\hypertarget{structlatteparser__latte__mod_1_1latte__type_ac2e33980e4b118672ba6ae595ba7f568}{}\label{structlatteparser__latte__mod_1_1latte__type_ac2e33980e4b118672ba6ae595ba7f568}
+
+
+Z Matrix calculation type. 
+
+
+
+Definition at line 64 of file latteparser\+\_\+latte\+\_\+mod.\+F90.
+
+
+
+The documentation for this type was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+/home/christian/qmd-\/progress/src/latte\+\_\+mods/\hyperlink{latteparser__latte__mod_8F90}{latteparser\+\_\+latte\+\_\+mod.\+F90}\end{DoxyCompactItemize}

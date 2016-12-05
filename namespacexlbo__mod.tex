@@ -1,0 +1,211 @@
+\hypertarget{namespacexlbo__mod}{}\section{xlbo\+\_\+mod Module Reference}
+\label{namespacexlbo__mod}\index{xlbo\+\_\+mod@{xlbo\+\_\+mod}}
+
+
+A module to perform X\+L\+BO integration.  
+
+
+\subsection*{Data Types}
+\begin{DoxyCompactItemize}
+\item 
+type \hyperlink{structxlbo__mod_1_1xlbo__type}{xlbo\+\_\+type}
+\begin{DoxyCompactList}\small\item\em General xlbo solver type. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\subsection*{Functions/\+Subroutines}
+\begin{DoxyCompactItemize}
+\item 
+subroutine, public \hyperlink{namespacexlbo__mod_a6854e8601beefcc0a14c4d1cd3ffec23}{parse\+\_\+xlbo} (xlbo, filename)
+\begin{DoxyCompactList}\small\item\em The parser for X\+L\+BO parser. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacexlbo__mod_ae8d7ae5503777b4c2714c158b51a1d0e}{xlbo\+\_\+nint} (charges, n, n\+\_\+0, n\+\_\+1, n\+\_\+2, n\+\_\+3, n\+\_\+4, n\+\_\+5, mdstep, xl)
+\begin{DoxyCompactList}\small\item\em This routine integrates the dynamical variable \char`\"{}n\char`\"{}. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacexlbo__mod_ac5ee67f543052fc7bb1d9a3ceafc39aa}{xlbo\+\_\+fcoulupdate} (fcoul, charges, n)
+\begin{DoxyCompactList}\small\item\em Adjust forces for the linearized X\+L\+B\+O\+MD functional. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\subsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+integer, parameter \hyperlink{namespacexlbo__mod_a95ada79d21c463f411deb3ecaa8d08a0}{dp} = kind(1.\+0d0)
+\item 
+real(\hyperlink{namespacexlbo__mod_a95ada79d21c463f411deb3ecaa8d08a0}{dp}), parameter \hyperlink{namespacexlbo__mod_adae5c206a0c8cda6e38b48e6cedbbdd1}{c0} = -\/6.\+0\+\_\+dp
+\begin{DoxyCompactList}\small\item\em Coefficients for modified Verlet integration. \end{DoxyCompactList}\item 
+real(\hyperlink{namespacexlbo__mod_a95ada79d21c463f411deb3ecaa8d08a0}{dp}), parameter \hyperlink{namespacexlbo__mod_a6f96c48980c6ee3b64fb020dbbf5c7d4}{c1} = 14.\+0\+\_\+dp
+\item 
+real(\hyperlink{namespacexlbo__mod_a95ada79d21c463f411deb3ecaa8d08a0}{dp}), parameter \hyperlink{namespacexlbo__mod_a2d065fec431a119158502ed775e27959}{c2} = -\/8.\+0\+\_\+dp
+\item 
+real(\hyperlink{namespacexlbo__mod_a95ada79d21c463f411deb3ecaa8d08a0}{dp}), parameter \hyperlink{namespacexlbo__mod_aefe2a12a8936e75042e2c3e3d74667e9}{c3} = -\/3.\+0\+\_\+dp
+\item 
+real(\hyperlink{namespacexlbo__mod_a95ada79d21c463f411deb3ecaa8d08a0}{dp}), parameter \hyperlink{namespacexlbo__mod_a6e44b279f2ad4379b2975ebda60e8fe0}{c4} = 4.\+0\+\_\+dp
+\item 
+real(\hyperlink{namespacexlbo__mod_a95ada79d21c463f411deb3ecaa8d08a0}{dp}), parameter \hyperlink{namespacexlbo__mod_a2d79bd3dc4822dd23e681db4870867b9}{c5} = -\/1.\+0\+\_\+dp
+\item 
+real(\hyperlink{namespacexlbo__mod_a95ada79d21c463f411deb3ecaa8d08a0}{dp}), parameter \hyperlink{namespacexlbo__mod_a37f782d37464021f2fb0046e5ef1fe5f}{kappa} = 1.\+82\+\_\+dp
+\begin{DoxyCompactList}\small\item\em Coefficients for modified Verlet integration. \end{DoxyCompactList}\item 
+real(\hyperlink{namespacexlbo__mod_a95ada79d21c463f411deb3ecaa8d08a0}{dp}), parameter \hyperlink{namespacexlbo__mod_a8e93d0058f9620250b7d764c1ecd981d}{alpha} = 0.\+018\+\_\+dp
+\item 
+real(\hyperlink{namespacexlbo__mod_a95ada79d21c463f411deb3ecaa8d08a0}{dp}), parameter \hyperlink{namespacexlbo__mod_af0ae62e440668613b357b2c5bfcb8d57}{cc} = 0.\+9\+\_\+dp
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+A module to perform X\+L\+BO integration. 
+
+This module will be used to compute integrate the dynamical variable \char`\"{}n\char`\"{} in xlbo. 
+
+\subsection{Function/\+Subroutine Documentation}
+\index{xlbo\+\_\+mod@{xlbo\+\_\+mod}!parse\+\_\+xlbo@{parse\+\_\+xlbo}}
+\index{parse\+\_\+xlbo@{parse\+\_\+xlbo}!xlbo\+\_\+mod@{xlbo\+\_\+mod}}
+\subsubsection[{\texorpdfstring{parse\+\_\+xlbo(xlbo, filename)}{parse_xlbo(xlbo, filename)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public xlbo\+\_\+mod\+::parse\+\_\+xlbo (
+\begin{DoxyParamCaption}
+\item[{type({\bf xlbo\+\_\+type}), intent(inout)}]{xlbo, }
+\item[{character(len=$\ast$)}]{filename}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacexlbo__mod_a6854e8601beefcc0a14c4d1cd3ffec23}{}\label{namespacexlbo__mod_a6854e8601beefcc0a14c4d1cd3ffec23}
+
+
+The parser for X\+L\+BO parser. 
+
+
+
+Definition at line 62 of file xlbo\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacexlbo__mod_a6854e8601beefcc0a14c4d1cd3ffec23_cgraph}
+\end{center}
+\end{figure}
+
+
+\index{xlbo\+\_\+mod@{xlbo\+\_\+mod}!xlbo\+\_\+fcoulupdate@{xlbo\+\_\+fcoulupdate}}
+\index{xlbo\+\_\+fcoulupdate@{xlbo\+\_\+fcoulupdate}!xlbo\+\_\+mod@{xlbo\+\_\+mod}}
+\subsubsection[{\texorpdfstring{xlbo\+\_\+fcoulupdate(fcoul, charges, n)}{xlbo_fcoulupdate(fcoul, charges, n)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public xlbo\+\_\+mod\+::xlbo\+\_\+fcoulupdate (
+\begin{DoxyParamCaption}
+\item[{real({\bf dp}), dimension(\+:,\+:), intent(inout)}]{fcoul, }
+\item[{real({\bf dp}), dimension(\+:), intent(inout)}]{charges, }
+\item[{real({\bf dp}), dimension(\+:), intent(inout)}]{n}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacexlbo__mod_ac5ee67f543052fc7bb1d9a3ceafc39aa}{}\label{namespacexlbo__mod_ac5ee67f543052fc7bb1d9a3ceafc39aa}
+
+
+Adjust forces for the linearized X\+L\+B\+O\+MD functional. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em charges} & \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 158 of file xlbo\+\_\+mod.\+F90.
+
+\index{xlbo\+\_\+mod@{xlbo\+\_\+mod}!xlbo\+\_\+nint@{xlbo\+\_\+nint}}
+\index{xlbo\+\_\+nint@{xlbo\+\_\+nint}!xlbo\+\_\+mod@{xlbo\+\_\+mod}}
+\subsubsection[{\texorpdfstring{xlbo\+\_\+nint(charges, n, n\+\_\+0, n\+\_\+1, n\+\_\+2, n\+\_\+3, n\+\_\+4, n\+\_\+5, mdstep, xl)}{xlbo_nint(charges, n, n_0, n_1, n_2, n_3, n_4, n_5, mdstep, xl)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public xlbo\+\_\+mod\+::xlbo\+\_\+nint (
+\begin{DoxyParamCaption}
+\item[{real({\bf dp}), dimension(\+:), intent(in), allocatable}]{charges, }
+\item[{real({\bf dp}), dimension(\+:), intent(inout), allocatable}]{n, }
+\item[{real({\bf dp}), dimension(\+:), intent(inout), allocatable}]{n\+\_\+0, }
+\item[{real({\bf dp}), dimension(\+:), intent(inout), allocatable}]{n\+\_\+1, }
+\item[{real({\bf dp}), dimension(\+:), intent(inout), allocatable}]{n\+\_\+2, }
+\item[{real({\bf dp}), dimension(\+:), intent(inout), allocatable}]{n\+\_\+3, }
+\item[{real({\bf dp}), dimension(\+:), intent(inout), allocatable}]{n\+\_\+4, }
+\item[{real({\bf dp}), dimension(\+:), intent(inout), allocatable}]{n\+\_\+5, }
+\item[{integer, intent(in)}]{mdstep, }
+\item[{type({\bf xlbo\+\_\+type}), intent(in)}]{xl}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacexlbo__mod_ae8d7ae5503777b4c2714c158b51a1d0e}{}\label{namespacexlbo__mod_ae8d7ae5503777b4c2714c158b51a1d0e}
+
+
+This routine integrates the dynamical variable \char`\"{}n\char`\"{}. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em charges} & \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 118 of file xlbo\+\_\+mod.\+F90.
+
+
+
+\subsection{Variable Documentation}
+\index{xlbo\+\_\+mod@{xlbo\+\_\+mod}!alpha@{alpha}}
+\index{alpha@{alpha}!xlbo\+\_\+mod@{xlbo\+\_\+mod}}
+\subsubsection[{\texorpdfstring{alpha}{alpha}}]{\setlength{\rightskip}{0pt plus 5cm}real({\bf dp}), parameter xlbo\+\_\+mod\+::alpha = 0.\+018\+\_\+dp\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{namespacexlbo__mod_a8e93d0058f9620250b7d764c1ecd981d}{}\label{namespacexlbo__mod_a8e93d0058f9620250b7d764c1ecd981d}
+
+
+Definition at line 28 of file xlbo\+\_\+mod.\+F90.
+
+\index{xlbo\+\_\+mod@{xlbo\+\_\+mod}!c0@{c0}}
+\index{c0@{c0}!xlbo\+\_\+mod@{xlbo\+\_\+mod}}
+\subsubsection[{\texorpdfstring{c0}{c0}}]{\setlength{\rightskip}{0pt plus 5cm}real({\bf dp}), parameter xlbo\+\_\+mod\+::c0 = -\/6.\+0\+\_\+dp\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{namespacexlbo__mod_adae5c206a0c8cda6e38b48e6cedbbdd1}{}\label{namespacexlbo__mod_adae5c206a0c8cda6e38b48e6cedbbdd1}
+
+
+Coefficients for modified Verlet integration. 
+
+
+
+Definition at line 19 of file xlbo\+\_\+mod.\+F90.
+
+\index{xlbo\+\_\+mod@{xlbo\+\_\+mod}!c1@{c1}}
+\index{c1@{c1}!xlbo\+\_\+mod@{xlbo\+\_\+mod}}
+\subsubsection[{\texorpdfstring{c1}{c1}}]{\setlength{\rightskip}{0pt plus 5cm}real({\bf dp}), parameter xlbo\+\_\+mod\+::c1 = 14.\+0\+\_\+dp\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{namespacexlbo__mod_a6f96c48980c6ee3b64fb020dbbf5c7d4}{}\label{namespacexlbo__mod_a6f96c48980c6ee3b64fb020dbbf5c7d4}
+
+
+Definition at line 20 of file xlbo\+\_\+mod.\+F90.
+
+\index{xlbo\+\_\+mod@{xlbo\+\_\+mod}!c2@{c2}}
+\index{c2@{c2}!xlbo\+\_\+mod@{xlbo\+\_\+mod}}
+\subsubsection[{\texorpdfstring{c2}{c2}}]{\setlength{\rightskip}{0pt plus 5cm}real({\bf dp}), parameter xlbo\+\_\+mod\+::c2 = -\/8.\+0\+\_\+dp\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{namespacexlbo__mod_a2d065fec431a119158502ed775e27959}{}\label{namespacexlbo__mod_a2d065fec431a119158502ed775e27959}
+
+
+Definition at line 21 of file xlbo\+\_\+mod.\+F90.
+
+\index{xlbo\+\_\+mod@{xlbo\+\_\+mod}!c3@{c3}}
+\index{c3@{c3}!xlbo\+\_\+mod@{xlbo\+\_\+mod}}
+\subsubsection[{\texorpdfstring{c3}{c3}}]{\setlength{\rightskip}{0pt plus 5cm}real({\bf dp}), parameter xlbo\+\_\+mod\+::c3 = -\/3.\+0\+\_\+dp\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{namespacexlbo__mod_aefe2a12a8936e75042e2c3e3d74667e9}{}\label{namespacexlbo__mod_aefe2a12a8936e75042e2c3e3d74667e9}
+
+
+Definition at line 22 of file xlbo\+\_\+mod.\+F90.
+
+\index{xlbo\+\_\+mod@{xlbo\+\_\+mod}!c4@{c4}}
+\index{c4@{c4}!xlbo\+\_\+mod@{xlbo\+\_\+mod}}
+\subsubsection[{\texorpdfstring{c4}{c4}}]{\setlength{\rightskip}{0pt plus 5cm}real({\bf dp}), parameter xlbo\+\_\+mod\+::c4 = 4.\+0\+\_\+dp\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{namespacexlbo__mod_a6e44b279f2ad4379b2975ebda60e8fe0}{}\label{namespacexlbo__mod_a6e44b279f2ad4379b2975ebda60e8fe0}
+
+
+Definition at line 23 of file xlbo\+\_\+mod.\+F90.
+
+\index{xlbo\+\_\+mod@{xlbo\+\_\+mod}!c5@{c5}}
+\index{c5@{c5}!xlbo\+\_\+mod@{xlbo\+\_\+mod}}
+\subsubsection[{\texorpdfstring{c5}{c5}}]{\setlength{\rightskip}{0pt plus 5cm}real({\bf dp}), parameter xlbo\+\_\+mod\+::c5 = -\/1.\+0\+\_\+dp\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{namespacexlbo__mod_a2d79bd3dc4822dd23e681db4870867b9}{}\label{namespacexlbo__mod_a2d79bd3dc4822dd23e681db4870867b9}
+
+
+Definition at line 24 of file xlbo\+\_\+mod.\+F90.
+
+\index{xlbo\+\_\+mod@{xlbo\+\_\+mod}!cc@{cc}}
+\index{cc@{cc}!xlbo\+\_\+mod@{xlbo\+\_\+mod}}
+\subsubsection[{\texorpdfstring{cc}{cc}}]{\setlength{\rightskip}{0pt plus 5cm}real({\bf dp}), parameter xlbo\+\_\+mod\+::cc = 0.\+9\+\_\+dp\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{namespacexlbo__mod_af0ae62e440668613b357b2c5bfcb8d57}{}\label{namespacexlbo__mod_af0ae62e440668613b357b2c5bfcb8d57}
+
+
+Definition at line 29 of file xlbo\+\_\+mod.\+F90.
+
+\index{xlbo\+\_\+mod@{xlbo\+\_\+mod}!dp@{dp}}
+\index{dp@{dp}!xlbo\+\_\+mod@{xlbo\+\_\+mod}}
+\subsubsection[{\texorpdfstring{dp}{dp}}]{\setlength{\rightskip}{0pt plus 5cm}integer, parameter xlbo\+\_\+mod\+::dp = kind(1.\+0d0)\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{namespacexlbo__mod_a95ada79d21c463f411deb3ecaa8d08a0}{}\label{namespacexlbo__mod_a95ada79d21c463f411deb3ecaa8d08a0}
+
+
+Definition at line 16 of file xlbo\+\_\+mod.\+F90.
+
+\index{xlbo\+\_\+mod@{xlbo\+\_\+mod}!kappa@{kappa}}
+\index{kappa@{kappa}!xlbo\+\_\+mod@{xlbo\+\_\+mod}}
+\subsubsection[{\texorpdfstring{kappa}{kappa}}]{\setlength{\rightskip}{0pt plus 5cm}real({\bf dp}), parameter xlbo\+\_\+mod\+::kappa = 1.\+82\+\_\+dp\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{namespacexlbo__mod_a37f782d37464021f2fb0046e5ef1fe5f}{}\label{namespacexlbo__mod_a37f782d37464021f2fb0046e5ef1fe5f}
+
+
+Coefficients for modified Verlet integration. 
+
+
+
+Definition at line 27 of file xlbo\+\_\+mod.\+F90.
+

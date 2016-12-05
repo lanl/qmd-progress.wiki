@@ -1,0 +1,37 @@
+\hypertarget{sp2__mod_8F90}{}\section{/home/christian/qmd-\/progress/src/sp2\+\_\+mod.F90 File Reference}
+\label{sp2__mod_8F90}\index{/home/christian/qmd-\/progress/src/sp2\+\_\+mod.\+F90@{/home/christian/qmd-\/progress/src/sp2\+\_\+mod.\+F90}}
+\subsection*{Modules}
+\begin{DoxyCompactItemize}
+\item 
+module \hyperlink{namespacesp2__mod}{sp2\+\_\+mod}
+\begin{DoxyCompactList}\small\item\em The S\+P2 module. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\subsection*{Functions/\+Subroutines}
+\begin{DoxyCompactItemize}
+\item 
+subroutine, public \hyperlink{namespacesp2__mod_aabe1daa498127fd0a9315724f3a53114}{sp2\+\_\+mod\+::sp2\+\_\+basic} (h\+\_\+bml, rho\+\_\+bml, threshold, bndfil, minsp2iter, maxsp2iter, sp2conv, idemtol, verbose)
+\begin{DoxyCompactList}\small\item\em Calculates the density matrix from a Hamiltonian matrix by purification. The method implemented here is the very first verion of the S\+P2 method. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacesp2__mod_ae73d9e4b71bdd4b43f24fc368e46b5ae}{sp2\+\_\+mod\+::sp2\+\_\+alg2} (h\+\_\+bml, rho\+\_\+bml, threshold, bndfil, minsp2iter, maxsp2iter, sp2conv, idemtol, verbose)
+\item 
+subroutine, public \hyperlink{namespacesp2__mod_a9ccefe76fd79cf1ce6ad6abf5e213db6}{sp2\+\_\+mod\+::sp2\+\_\+alg2\+\_\+genseq} (h\+\_\+bml, rho\+\_\+bml, threshold, bndfil, minsp2iter, maxsp2iter, sp2conv, idemtol, pp, icount, vv, verbose)
+\item 
+subroutine, public \hyperlink{namespacesp2__mod_a153225d8f56a362b8ddb3563d9947832}{sp2\+\_\+mod\+::sp2\+\_\+alg2\+\_\+seq} (h\+\_\+bml, rho\+\_\+bml, threshold, pp, icount, vv, verbose)
+\item 
+subroutine, public \hyperlink{namespacesp2__mod_a7edf335322f968501729c30a1916dd78}{sp2\+\_\+mod\+::sp2\+\_\+alg2\+\_\+seq\+\_\+inplace} (rho\+\_\+bml, threshold, pp, icount, vv, mineval, maxeval, verbose)
+\item 
+subroutine, public \hyperlink{namespacesp2__mod_a7867ea45bbc8c0792cf818784d6fab70}{sp2\+\_\+mod\+::sp2\+\_\+alg1} (h\+\_\+bml, rho\+\_\+bml, threshold, bndfil, minsp2iter, maxsp2iter, sp2conv, idemtol, verbose)
+\item 
+subroutine, public \hyperlink{namespacesp2__mod_a16a280baf4c5ece54cabbc60c8fae9c6}{sp2\+\_\+mod\+::sp2\+\_\+alg1\+\_\+genseq} (h\+\_\+bml, rho\+\_\+bml, threshold, bndfil, minsp2iter, maxsp2iter, sp2conv, idemtol, pp, icount, vv)
+\item 
+subroutine, public \hyperlink{namespacesp2__mod_a875790d96f3d80730b014f86c302120c}{sp2\+\_\+mod\+::sp2\+\_\+alg1\+\_\+seq} (h\+\_\+bml, rho\+\_\+bml, threshold, pp, icount, vv)
+\item 
+subroutine, public \hyperlink{namespacesp2__mod_a34524c7311d08ae95b73494743fb2f8b}{sp2\+\_\+mod\+::sp2\+\_\+alg1\+\_\+seq\+\_\+inplace} (rho\+\_\+bml, threshold, pp, icount, vv, mineval, maxeval)
+\item 
+subroutine, public \hyperlink{namespacesp2__mod_aa3ff6680bb4ddc66f19ab4b846bfa409}{sp2\+\_\+mod\+::sp2\+\_\+submatrix} (ham\+\_\+bml, rho\+\_\+bml, threshold, pp, icount, vv, mineval, maxeval, core\+\_\+size)
+\begin{DoxyCompactList}\small\item\em Perform S\+P2 algorithm using sequence and calculate norm for a submatrix. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacesp2__mod_af710ad6ea6b5be6c31c275d122f31c20}{sp2\+\_\+mod\+::sp2\+\_\+submatrix\+\_\+inplace} (rho\+\_\+bml, threshold, pp, icount, vv, mineval, maxeval, core\+\_\+size)
+\end{DoxyCompactItemize}
+\subsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+integer, parameter \hyperlink{namespacesp2__mod_aa6d72c1bff1f1df8dd2c67d04709a3ff}{sp2\+\_\+mod\+::dp} = kind(1.\+0d0)
+\end{DoxyCompactItemize}

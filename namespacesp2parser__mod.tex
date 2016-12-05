@@ -1,0 +1,77 @@
+\hypertarget{namespacesp2parser__mod}{}\section{sp2parser\+\_\+mod Module Reference}
+\label{namespacesp2parser__mod}\index{sp2parser\+\_\+mod@{sp2parser\+\_\+mod}}
+
+
+S\+P2 parser.
+
+This module is used to parse all the neccesary input variables for and S\+P2 electronic structure solver. Adding a new input keyword to the parser\+:  
+
+
+\subsection*{Data Types}
+\begin{DoxyCompactItemize}
+\item 
+type \hyperlink{structsp2parser__mod_1_1sp2data__type}{sp2data\+\_\+type}
+\begin{DoxyCompactList}\small\item\em General S\+P2 solver type. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\subsection*{Functions/\+Subroutines}
+\begin{DoxyCompactItemize}
+\item 
+subroutine, public \hyperlink{namespacesp2parser__mod_a860ace266e27708e276aa91299e3f13a}{parse\+\_\+sp2} (sp2data, filename)
+\begin{DoxyCompactList}\small\item\em The parser for S\+P2 solver. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\subsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+integer, parameter \hyperlink{namespacesp2parser__mod_a1d18a266440e927a2d8d2f7bf4dec967}{dp} = kind(1.\+0d0)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+S\+P2 parser.
+
+This module is used to parse all the neccesary input variables for and S\+P2 electronic structure solver. Adding a new input keyword to the parser\+: 
+
+
+\begin{DoxyItemize}
+\item If the variable is real, we have to increase nkey\+\_\+re.
+\item Add the keyword (character type) in the keyvector\+\_\+re vector.
+\item Add a default value (real type) in the valvector\+\_\+re.
+\item Define a new variable and pass the value through valvector\+\_\+re(num) where num is the position of the new keyword in the vector. 
+\end{DoxyItemize}
+
+\subsection{Function/\+Subroutine Documentation}
+\index{sp2parser\+\_\+mod@{sp2parser\+\_\+mod}!parse\+\_\+sp2@{parse\+\_\+sp2}}
+\index{parse\+\_\+sp2@{parse\+\_\+sp2}!sp2parser\+\_\+mod@{sp2parser\+\_\+mod}}
+\subsubsection[{\texorpdfstring{parse\+\_\+sp2(sp2data, filename)}{parse_sp2(sp2data, filename)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public sp2parser\+\_\+mod\+::parse\+\_\+sp2 (
+\begin{DoxyParamCaption}
+\item[{type({\bf sp2data\+\_\+type}), intent(inout)}]{sp2data, }
+\item[{character(len=$\ast$)}]{filename}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacesp2parser__mod_a860ace266e27708e276aa91299e3f13a}{}\label{namespacesp2parser__mod_a860ace266e27708e276aa91299e3f13a}
+
+
+The parser for S\+P2 solver. 
+
+
+
+Definition at line 50 of file sp2parser\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacesp2parser__mod_a860ace266e27708e276aa91299e3f13a_cgraph}
+\end{center}
+\end{figure}
+
+
+
+
+\subsection{Variable Documentation}
+\index{sp2parser\+\_\+mod@{sp2parser\+\_\+mod}!dp@{dp}}
+\index{dp@{dp}!sp2parser\+\_\+mod@{sp2parser\+\_\+mod}}
+\subsubsection[{\texorpdfstring{dp}{dp}}]{\setlength{\rightskip}{0pt plus 5cm}integer, parameter sp2parser\+\_\+mod\+::dp = kind(1.\+0d0)\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{namespacesp2parser__mod_a1d18a266440e927a2d8d2f7bf4dec967}{}\label{namespacesp2parser__mod_a1d18a266440e927a2d8d2f7bf4dec967}
+
+
+Definition at line 22 of file sp2parser\+\_\+mod.\+F90.
+

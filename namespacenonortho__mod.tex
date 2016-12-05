@@ -1,0 +1,145 @@
+\hypertarget{namespacenonortho__mod}{}\section{nonortho\+\_\+mod Module Reference}
+\label{namespacenonortho__mod}\index{nonortho\+\_\+mod@{nonortho\+\_\+mod}}
+
+
+Module to orthogonalize and deorthogonalize any operator.
+
+Typically the Hamiltonin needs to be orthogonalized\+: $ H_{\mathrm{ortho}} = Z^{\dagger} H Z $.  
+
+
+\subsection*{Functions/\+Subroutines}
+\begin{DoxyCompactItemize}
+\item 
+subroutine, public \hyperlink{namespacenonortho__mod_a07ca92bee44a365e88f18a415cd17fe5}{orthogonalize} (A\+\_\+bml, zmat\+\_\+bml, ortho\+A\+\_\+bml, threshold, bml\+\_\+type, verbose)
+\begin{DoxyCompactList}\small\item\em This routine performs\+: $ A_{ortho} = Z^{\dagger} A Z $. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacenonortho__mod_aaad4aa0c36f4358d18b4ef096c5098fe}{deorthogonalize} (ortho\+A\+\_\+bml, zmat\+\_\+bml, a\+\_\+bml, threshold, bml\+\_\+type, verbose)
+\begin{DoxyCompactList}\small\item\em This routine performs\+: $ A = Z A_{ortho} Z^{\dagger} $. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\subsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+integer, parameter \hyperlink{namespacenonortho__mod_a53026834bd54ff904cd14309537ff99f}{dp} = kind(1.\+0d0)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Module to orthogonalize and deorthogonalize any operator.
+
+Typically the Hamiltonin needs to be orthogonalized\+: $ H_{\mathrm{ortho}} = Z^{\dagger} H Z $. 
+
+Also, if the density matrix was obtained from the orthogonalized Hamiltonian, it can be deorthogonalized as\+: $ \rho = Z \rho_{\mathrm{ortho}} Z^{\dagger} $ 
+
+\subsection{Function/\+Subroutine Documentation}
+\index{nonortho\+\_\+mod@{nonortho\+\_\+mod}!deorthogonalize@{deorthogonalize}}
+\index{deorthogonalize@{deorthogonalize}!nonortho\+\_\+mod@{nonortho\+\_\+mod}}
+\subsubsection[{\texorpdfstring{deorthogonalize(ortho\+A\+\_\+bml, zmat\+\_\+bml, a\+\_\+bml, threshold, bml\+\_\+type, verbose)}{deorthogonalize(orthoA_bml, zmat_bml, a_bml, threshold, bml_type, verbose)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public nonortho\+\_\+mod\+::deorthogonalize (
+\begin{DoxyParamCaption}
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(in)}]{ortho\+A\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(in)}]{zmat\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(inout)}]{a\+\_\+bml, }
+\item[{real({\bf dp})}]{threshold, }
+\item[{character(len=$\ast$)}]{bml\+\_\+type, }
+\item[{integer}]{verbose}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacenonortho__mod_aaad4aa0c36f4358d18b4ef096c5098fe}{}\label{namespacenonortho__mod_aaad4aa0c36f4358d18b4ef096c5098fe}
+
+
+This routine performs\+: $ A = Z A_{ortho} Z^{\dagger} $. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em ortho\+A\+\_\+bml} & Matrix to be deorthogonalized. \\
+\hline
+{\em zmat\+\_\+bml} & Congruence transform to be used. \\
+\hline
+{\em A\+\_\+bml} & Matrix resulting from the deorthogonalized in bml format. \\
+\hline
+{\em threshold} & Threshold value to be used in the matrix-\/matrix operations. \\
+\hline
+{\em bml\+\_\+type} & bml format to be used. \\
+\hline
+{\em verbose} & Verbosity level. \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 81 of file nonortho\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacenonortho__mod_aaad4aa0c36f4358d18b4ef096c5098fe_cgraph}
+\end{center}
+\end{figure}
+
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=306pt]{namespacenonortho__mod_aaad4aa0c36f4358d18b4ef096c5098fe_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{nonortho\+\_\+mod@{nonortho\+\_\+mod}!orthogonalize@{orthogonalize}}
+\index{orthogonalize@{orthogonalize}!nonortho\+\_\+mod@{nonortho\+\_\+mod}}
+\subsubsection[{\texorpdfstring{orthogonalize(\+A\+\_\+bml, zmat\+\_\+bml, ortho\+A\+\_\+bml, threshold, bml\+\_\+type, verbose)}{orthogonalize(A_bml, zmat_bml, orthoA_bml, threshold, bml_type, verbose)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public nonortho\+\_\+mod\+::orthogonalize (
+\begin{DoxyParamCaption}
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(inout)}]{A\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(inout)}]{zmat\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(inout)}]{ortho\+A\+\_\+bml, }
+\item[{real({\bf dp}), intent(in)}]{threshold, }
+\item[{character(len=$\ast$), intent(in)}]{bml\+\_\+type, }
+\item[{integer, intent(in)}]{verbose}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacenonortho__mod_a07ca92bee44a365e88f18a415cd17fe5}{}\label{namespacenonortho__mod_a07ca92bee44a365e88f18a415cd17fe5}
+
+
+This routine performs\+: $ A_{ortho} = Z^{\dagger} A Z $. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em A\+\_\+bml} & Matrix to be orthogonalized in bml format. \\
+\hline
+{\em zmat\+\_\+bml} & Congruence transform to be used. \\
+\hline
+{\em ortho\+A\+\_\+bml} & Matrix resulting from the orthogonalization. \\
+\hline
+{\em threshold} & Threshold value to be used in the matrix-\/matrix operations. \\
+\hline
+{\em bml\+\_\+type} & bml format to be used. \\
+\hline
+{\em verbose} & Verbosity level. \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 36 of file nonortho\+\_\+mod.\+F90.
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=296pt]{namespacenonortho__mod_a07ca92bee44a365e88f18a415cd17fe5_icgraph}
+\end{center}
+\end{figure}
+
+
+
+
+\subsection{Variable Documentation}
+\index{nonortho\+\_\+mod@{nonortho\+\_\+mod}!dp@{dp}}
+\index{dp@{dp}!nonortho\+\_\+mod@{nonortho\+\_\+mod}}
+\subsubsection[{\texorpdfstring{dp}{dp}}]{\setlength{\rightskip}{0pt plus 5cm}integer, parameter nonortho\+\_\+mod\+::dp = kind(1.\+0d0)\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{namespacenonortho__mod_a53026834bd54ff904cd14309537ff99f}{}\label{namespacenonortho__mod_a53026834bd54ff904cd14309537ff99f}
+
+
+Definition at line 19 of file nonortho\+\_\+mod.\+F90.
+

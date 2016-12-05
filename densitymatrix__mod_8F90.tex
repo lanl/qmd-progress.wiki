@@ -1,0 +1,31 @@
+\hypertarget{densitymatrix__mod_8F90}{}\section{/home/christian/qmd-\/progress/src/densitymatrix\+\_\+mod.F90 File Reference}
+\label{densitymatrix__mod_8F90}\index{/home/christian/qmd-\/progress/src/densitymatrix\+\_\+mod.\+F90@{/home/christian/qmd-\/progress/src/densitymatrix\+\_\+mod.\+F90}}
+\subsection*{Modules}
+\begin{DoxyCompactItemize}
+\item 
+module \hyperlink{namespacedensitymatrix__mod}{densitymatrix\+\_\+mod}
+\begin{DoxyCompactList}\small\item\em Module to obtain the density matrix by diagonalizing an orthogonalized Hamiltonian. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\subsection*{Functions/\+Subroutines}
+\begin{DoxyCompactItemize}
+\item 
+subroutine, public \hyperlink{namespacedensitymatrix__mod_a1582f86c6090ac4b6ee8e0f0515e8b83}{densitymatrix\+\_\+mod\+::build\+\_\+density\+\_\+t0} (ham\+\_\+bml, rho\+\_\+bml, threshold, bndfil)
+\begin{DoxyCompactList}\small\item\em Builds the density matrix from $ H_0 $ for zero electronic temperature. $ \rho = C \Theta(\mu I - \epsilon) C^{\dagger} $ Where, $ C $ is the matrix eigenvector and $ \epsilon $ is the matrix eigenvalue. $ \Theta() $ is the Heaviside function. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacedensitymatrix__mod_ac2a12b6b2180d06adffb9d8d8a616167}{densitymatrix\+\_\+mod\+::build\+\_\+density\+\_\+t} (ham\+\_\+bml, rho\+\_\+bml, threshold, bndfil, kbt, ef)
+\begin{DoxyCompactList}\small\item\em Builds the density matrix from $ H_0 $ for electronic temperature T. $ \rho = C f(\mu I - \epsilon) C^{\dagger} $ Where, $ C $ is the matrix eigenvector and $ \epsilon $ is the matrix eigenvalue. $ f $ is the Fermi function. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacedensitymatrix__mod_a276479c0e656e597b7f1eb07bdc0d48a}{densitymatrix\+\_\+mod\+::build\+\_\+density\+\_\+t\+\_\+fermi} (ham\+\_\+bml, rho\+\_\+bml, threshold, kbt, ef, verbose)
+\begin{DoxyCompactList}\small\item\em Builds the density matrix from $ H_0 $ for electronic temperature T. $ \rho = C f(\mu I - \epsilon) C^{\dagger} $ Where, $ C $ is the matrix eigenvector and $ \epsilon $ is the matrix eigenvalue. $ f $ is the Fermi function. In this routine the Fermi level is passed as an argument. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacedensitymatrix__mod_a63f92b7984f98ba40c5e3f089860c5a3}{densitymatrix\+\_\+mod\+::build\+\_\+atomic\+\_\+density} (rhoat\+\_\+bml, numel, hindex, spindex, norb, bml\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Builds the atomic density matrix. $ \rho_{ii} = mathcal{Z}_{ii} $ Where, $ mathcal{Z}_{ii} $ is the number of electrons for orbital i. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacedensitymatrix__mod_ab292dacbb408137824920a404f48a56c}{densitymatrix\+\_\+mod\+::get\+\_\+flevel} (eigenvalues, kbt, bndfil, tol, Ef)
+\begin{DoxyCompactList}\small\item\em Routine to compute the Fermi level given a set of eigenvalues and a temperature. It applies the Bisection method over the function\+: $ g(\mu) = \sum_k 2 f(\epsilon_k - \mu) - N = 0 $ Where $ f(\epsilon_k - \mu) = \frac{1}{1+\exp{(\epsilon_k - \mu)/(k_bT)}}$. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacedensitymatrix__mod_a8c4356d4fcca14dc1d79b06137094cca}{densitymatrix\+\_\+mod\+::get\+\_\+eigenvalues} (ham\+\_\+bml, eigenvalues, verbose)
+\begin{DoxyCompactList}\small\item\em Gets the eigenvalues of the Orthogonalized Hamiltonian. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacedensitymatrix__mod_a80d6f5177464d0a1422dee8373127ab0}{densitymatrix\+\_\+mod\+::check\+\_\+idempotency} (mat\+\_\+bml, threshold, idempotency)
+\begin{DoxyCompactList}\small\item\em To check the idempotency error of a matrix. This is calculated as the Frobenius norm of $ (A - A^2) $. \end{DoxyCompactList}\item 
+real(dp) function \hyperlink{namespacedensitymatrix__mod_a7034cb93dfd927fb5e05f579eaf1f222}{densitymatrix\+\_\+mod\+::fermi} (e, ef, kbt)
+\begin{DoxyCompactList}\small\item\em Gives the Fermi distribution value for energy e. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\subsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+integer, parameter \hyperlink{namespacedensitymatrix__mod_a62383706013de404fd2219fc03fd06ec}{densitymatrix\+\_\+mod\+::dp} = kind(1.\+0d0)
+\end{DoxyCompactItemize}

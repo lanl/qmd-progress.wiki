@@ -1,0 +1,850 @@
+\hypertarget{namespacepartition__mod}{}\section{partition\+\_\+mod Module Reference}
+\label{namespacepartition__mod}\index{partition\+\_\+mod@{partition\+\_\+mod}}
+
+
+The partition module.  
+
+
+\subsection*{Functions/\+Subroutines}
+\begin{DoxyCompactItemize}
+\item 
+subroutine, public \hyperlink{namespacepartition__mod_a126aa5af5d65bf89bbdd9e623693ea37}{metispartition} (gp, ngroups, nnodes, xadj, adjncy, nparts, part, core\+\_\+count, C\+H\+\_\+count, Halo\+\_\+count, sum\+Cubes, max\+CH, smooth\+\_\+max\+CH, pnorm)
+\begin{DoxyCompactList}\small\item\em Create graph partitions minizing number of cut edges. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacepartition__mod_aa0e61fdb8d09235821f908ec6e102825}{costpartition} (gp, xadj, adjncy, part\+Number, core\+\_\+count, C\+H\+\_\+count, Halo\+\_\+count, sum\+Cubes, max\+CH, smooth\+\_\+max\+CH, pnorm)
+\begin{DoxyCompactList}\small\item\em Compute cost of a partition. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacepartition__mod_a65b962094a376245c4ab791a031c4822}{update\+\_\+costpartition} (gp, xadj, adjncy, part\+Number, core\+\_\+count, C\+H\+\_\+count, Halo\+\_\+count, sum\+Cubes, max\+CH, smooth\+\_\+max\+CH, pnorm, node, new\+\_\+part)
+\begin{DoxyCompactList}\small\item\em Update cost of partition and the different parameters node is moves into new\+\_\+part For each neighbor of node, the following cases hold\+: Case 1\+: neighbor is in old\+\_\+part Case 2\+: neighbor is in new\+\_\+part Case 3\+: neighbor is neither in old\+\_\+ or new\+\_\+part. \end{DoxyCompactList}\item 
+subroutine \hyperlink{namespacepartition__mod_af282e5d279a7379ddad1bd53f23799e6}{accept\+\_\+prob} (it, delta, r)
+\begin{DoxyCompactList}\small\item\em Compute acceptance probability for simulated annealing. \end{DoxyCompactList}\item 
+subroutine \hyperlink{namespacepartition__mod_a7685223a6d72a7692cc04e2982819a12}{costindex} (cost, sum\+Cubes, max\+CH, smooth\+\_\+max\+CH, obj\+\_\+fun)
+\begin{DoxyCompactList}\small\item\em Choose objective function to work with. \end{DoxyCompactList}\item 
+subroutine \hyperlink{namespacepartition__mod_a1c4be14eeec8d758cc4c857334da993c}{rand\+\_\+node} (gp, node, seed)
+\begin{DoxyCompactList}\small\item\em Pick a random node. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacepartition__mod_a0557525fb0e88981259b23136a231266}{simannealing} (gp, xadj, adjncy, part\+Number, core\+\_\+count, C\+H\+\_\+count, Halo\+\_\+count, sum\+Cubes, max\+CH, smooth\+\_\+max\+CH, pnorm, niter, seed)
+\begin{DoxyCompactList}\small\item\em Graph partitioning based on Simulated Annealing. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacepartition__mod_accf15e052f2dffbd1cff91a9c938f07f}{kernlin} (gp, xadj, adjncy, part\+Number, core\+\_\+count, C\+H\+\_\+count, Halo\+\_\+count, sum\+Cubes, max\+CH, smooth\+\_\+max\+CH, pnorm, nconverg, seed)
+\begin{DoxyCompactList}\small\item\em Graph partitioning based on inspired by Kernighan-\/\+Lin Review M\+E\+TiS manual for description of k-\/way implementation of KL Pick a core together with its halos Place free vertices on a priority queue with (key, value) =(delta, best\+\_\+part),with delta = change in obj\+\_\+value Dequeue and allow hill climbing. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacepartition__mod_affb7b321f0234f649749566f2fe95f6f}{update\+\_\+gp} (gp, part\+Number, core\+\_\+count)
+\item 
+subroutine \hyperlink{namespacepartition__mod_aecb50573daa543bf998423a8e0b1561b}{rand\+\_\+shuffle} (array, seed)
+\begin{DoxyCompactList}\small\item\em Randomly shuffle array. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacepartition__mod_a1a931accbe7d08f1458498e724006eee}{check\+\_\+arrays} (gp, core\+\_\+count, C\+H\+\_\+count, Halo\+\_\+count)
+\begin{DoxyCompactList}\small\item\em Error checking Checking that core\+\_\+count, C\+H\+\_\+count, Halo\+\_\+count match. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacepartition__mod_a184252e4557c539ca12a8fffa0764d13}{kernlin\+\_\+queue} (gp, xadj, adjncy, part\+Number, core\+\_\+count, C\+H\+\_\+count, Halo\+\_\+count, sum\+Cubes, max\+CH, smooth\+\_\+max\+CH, pnorm)
+\begin{DoxyCompactList}\small\item\em Greedy algorithm. At each step it chooses the (vertex, new\+\_\+part) pair with highest gain Currently implementation is very slow. \end{DoxyCompactList}\item 
+subroutine \hyperlink{namespacepartition__mod_a6b508bbdb3d16011dafb3dc51966badc}{find\+\_\+best\+\_\+move} (gp, xadj, adjncy, part\+Number, core\+\_\+count, C\+H\+\_\+count, Halo\+\_\+count, sum\+Cubes, max\+CH, smooth\+\_\+max\+CH, pnorm, best\+\_\+node, best\+\_\+part)
+\begin{DoxyCompactList}\small\item\em For kerlin\+\_\+queue to find (vertex, new\+\_\+part) pair with highest gain. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacepartition__mod_a638f5a4b8b50e9a63fbe1d35de54b85e}{kernlin2} (gp, xadj, adjncy, part\+Number, core\+\_\+count, C\+H\+\_\+count, Halo\+\_\+count, sum\+Cubes, max\+CH, smooth\+\_\+max\+CH, pnorm)
+\item 
+subroutine \hyperlink{namespacepartition__mod_ad7dd56c18cfbceb0e1aac5c8f6270c42}{get\+\_\+largest\+\_\+hedge\+\_\+in\+\_\+part} (gp, xadj, adjncy, part\+Number, core\+\_\+count, C\+H\+\_\+count, Halo\+\_\+count, sum\+Cubes, max\+CH, smooth\+\_\+max\+CH, pnorm, search\+\_\+part, largest\+\_\+\+Hedge)
+\item 
+subroutine, public \hyperlink{namespacepartition__mod_a48293b3943882d14e17a643e5f8d906a}{simannealing\+\_\+old} (gp, xadj, adjncy, part\+Number, core\+\_\+count, C\+H\+\_\+count, Halo\+\_\+count, sum\+Cubes, max\+CH, smooth\+\_\+max\+CH, pnorm, niter, seed)
+\end{DoxyCompactItemize}
+\subsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+integer, parameter \hyperlink{namespacepartition__mod_aa172a778de4be04ab92e079b562eef37}{dp} = kind(1.\+0d0)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+The partition module. 
+
+Contains different partitioning algorihms such as Metis, Simulated Annealing etc. Also contains optimization routines to improve upon existing partitioning, such as simulated annealing, etc. 
+
+\subsection{Function/\+Subroutine Documentation}
+\index{partition\+\_\+mod@{partition\+\_\+mod}!accept\+\_\+prob@{accept\+\_\+prob}}
+\index{accept\+\_\+prob@{accept\+\_\+prob}!partition\+\_\+mod@{partition\+\_\+mod}}
+\subsubsection[{\texorpdfstring{accept\+\_\+prob(it, delta, r)}{accept_prob(it, delta, r)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine partition\+\_\+mod\+::accept\+\_\+prob (
+\begin{DoxyParamCaption}
+\item[{integer, intent(in)}]{it, }
+\item[{real({\bf dp}), intent(in)}]{delta, }
+\item[{real, intent(inout)}]{r}
+\end{DoxyParamCaption}
+)\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{namespacepartition__mod_af282e5d279a7379ddad1bd53f23799e6}{}\label{namespacepartition__mod_af282e5d279a7379ddad1bd53f23799e6}
+
+
+Compute acceptance probability for simulated annealing. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em it} & iteration \\
+\hline
+{\em delta} & (new\+\_\+obj\+\_\+value -\/ old\+\_\+obj\+\_\+value) \\
+\hline
+{\em r} & acceptance probability \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 308 of file partition\+\_\+mod.\+F90.
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacepartition__mod_af282e5d279a7379ddad1bd53f23799e6_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{partition\+\_\+mod@{partition\+\_\+mod}!check\+\_\+arrays@{check\+\_\+arrays}}
+\index{check\+\_\+arrays@{check\+\_\+arrays}!partition\+\_\+mod@{partition\+\_\+mod}}
+\subsubsection[{\texorpdfstring{check\+\_\+arrays(gp, core\+\_\+count, C\+H\+\_\+count, Halo\+\_\+count)}{check_arrays(gp, core_count, CH_count, Halo_count)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public partition\+\_\+mod\+::check\+\_\+arrays (
+\begin{DoxyParamCaption}
+\item[{type ({\bf graph\+\_\+partitioning\+\_\+t}), intent(inout)}]{gp, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{core\+\_\+count, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{C\+H\+\_\+count, }
+\item[{integer, dimension(\+:,\+:), intent(inout), allocatable}]{Halo\+\_\+count}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacepartition__mod_a1a931accbe7d08f1458498e724006eee}{}\label{namespacepartition__mod_a1a931accbe7d08f1458498e724006eee}
+
+
+Error checking Checking that core\+\_\+count, C\+H\+\_\+count, Halo\+\_\+count match. 
+
+
+
+Definition at line 964 of file partition\+\_\+mod.\+F90.
+
+\index{partition\+\_\+mod@{partition\+\_\+mod}!costindex@{costindex}}
+\index{costindex@{costindex}!partition\+\_\+mod@{partition\+\_\+mod}}
+\subsubsection[{\texorpdfstring{costindex(cost, sum\+Cubes, max\+C\+H, smooth\+\_\+max\+C\+H, obj\+\_\+fun)}{costindex(cost, sumCubes, maxCH, smooth_maxCH, obj_fun)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine partition\+\_\+mod\+::costindex (
+\begin{DoxyParamCaption}
+\item[{real({\bf dp}), intent(inout)}]{cost, }
+\item[{real({\bf dp}), intent(inout)}]{sum\+Cubes, }
+\item[{real({\bf dp}), intent(inout)}]{max\+CH, }
+\item[{real({\bf dp}), intent(inout)}]{smooth\+\_\+max\+CH, }
+\item[{integer, intent(inout)}]{obj\+\_\+fun}
+\end{DoxyParamCaption}
+)\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{namespacepartition__mod_a7685223a6d72a7692cc04e2982819a12}{}\label{namespacepartition__mod_a7685223a6d72a7692cc04e2982819a12}
+
+
+Choose objective function to work with. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em cost} & output according to chosen obj\+\_\+fun \\
+\hline
+{\em sum\+Cubes} & Sum of cubes obj value \\
+\hline
+{\em max\+CH} & maximum core-\/halo part size obective value \\
+\hline
+{\em obj\+\_\+fun} & 0=sumcubes, 1=max\+CH \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 326 of file partition\+\_\+mod.\+F90.
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacepartition__mod_a7685223a6d72a7692cc04e2982819a12_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{partition\+\_\+mod@{partition\+\_\+mod}!costpartition@{costpartition}}
+\index{costpartition@{costpartition}!partition\+\_\+mod@{partition\+\_\+mod}}
+\subsubsection[{\texorpdfstring{costpartition(gp, xadj, adjncy, part\+Number, core\+\_\+count, C\+H\+\_\+count, Halo\+\_\+count, sum\+Cubes, max\+C\+H, smooth\+\_\+max\+C\+H, pnorm)}{costpartition(gp, xadj, adjncy, partNumber, core_count, CH_count, Halo_count, sumCubes, maxCH, smooth_maxCH, pnorm)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public partition\+\_\+mod\+::costpartition (
+\begin{DoxyParamCaption}
+\item[{type ({\bf graph\+\_\+partitioning\+\_\+t}), intent(inout)}]{gp, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{xadj, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{adjncy, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{part\+Number, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{core\+\_\+count, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{C\+H\+\_\+count, }
+\item[{integer, dimension(\+:,\+:), intent(inout), allocatable}]{Halo\+\_\+count, }
+\item[{real({\bf dp}), intent(inout)}]{sum\+Cubes, }
+\item[{real({\bf dp}), intent(inout)}]{max\+CH, }
+\item[{real({\bf dp}), intent(inout)}]{smooth\+\_\+max\+CH, }
+\item[{real({\bf dp}), intent(inout)}]{pnorm}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacepartition__mod_aa0e61fdb8d09235821f908ec6e102825}{}\label{namespacepartition__mod_aa0e61fdb8d09235821f908ec6e102825}
+
+
+Compute cost of a partition. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em gp} & Graph partitioning \\
+\hline
+{\em xadj} & C\+SR array of graph nodes \\
+\hline
+{\em adjncy} & C\+SR array of graph neighbors \\
+\hline
+{\em nparts} & Number of Parts \\
+\hline
+{\em part\+Number} & Partition vector \\
+\hline
+{\em core\+\_\+count} & Array\+: number of core vertices in each part \\
+\hline
+{\em C\+H\+\_\+count} & Array\+: number of core+halo vertices in each part \\
+\hline
+{\em Halo\+\_\+count} & 2D Array of size nparts by total\+Nodes\+: Halo\+\_\+count(i,j) = k, node j is a halo of part i with k connections \\
+\hline
+{\em sum\+Cubes} & Sum of cubes objective value \\
+\hline
+{\em max\+Ch} & maximum core-\/halo part size obective value \\
+\hline
+\end{DoxyParams}
+initialize 
+
+Definition at line 152 of file partition\+\_\+mod.\+F90.
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacepartition__mod_aa0e61fdb8d09235821f908ec6e102825_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{partition\+\_\+mod@{partition\+\_\+mod}!find\+\_\+best\+\_\+move@{find\+\_\+best\+\_\+move}}
+\index{find\+\_\+best\+\_\+move@{find\+\_\+best\+\_\+move}!partition\+\_\+mod@{partition\+\_\+mod}}
+\subsubsection[{\texorpdfstring{find\+\_\+best\+\_\+move(gp, xadj, adjncy, part\+Number, core\+\_\+count, C\+H\+\_\+count, Halo\+\_\+count, sum\+Cubes, max\+C\+H, smooth\+\_\+max\+C\+H, pnorm, best\+\_\+node, best\+\_\+part)}{find_best_move(gp, xadj, adjncy, partNumber, core_count, CH_count, Halo_count, sumCubes, maxCH, smooth_maxCH, pnorm, best_node, best_part)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine partition\+\_\+mod\+::find\+\_\+best\+\_\+move (
+\begin{DoxyParamCaption}
+\item[{type ({\bf graph\+\_\+partitioning\+\_\+t}), intent(inout)}]{gp, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{xadj, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{adjncy, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{part\+Number, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{core\+\_\+count, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{C\+H\+\_\+count, }
+\item[{integer, dimension(\+:,\+:), intent(inout), allocatable}]{Halo\+\_\+count, }
+\item[{real({\bf dp}), intent(inout)}]{sum\+Cubes, }
+\item[{real({\bf dp}), intent(inout)}]{max\+CH, }
+\item[{real({\bf dp}), intent(inout)}]{smooth\+\_\+max\+CH, }
+\item[{real({\bf dp}), intent(inout)}]{pnorm, }
+\item[{integer, intent(inout)}]{best\+\_\+node, }
+\item[{integer, intent(inout)}]{best\+\_\+part}
+\end{DoxyParamCaption}
+)\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{namespacepartition__mod_a6b508bbdb3d16011dafb3dc51966badc}{}\label{namespacepartition__mod_a6b508bbdb3d16011dafb3dc51966badc}
+
+
+For kerlin\+\_\+queue to find (vertex, new\+\_\+part) pair with highest gain. 
+
+
+
+Definition at line 1027 of file partition\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=347pt]{namespacepartition__mod_a6b508bbdb3d16011dafb3dc51966badc_cgraph}
+\end{center}
+\end{figure}
+
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=323pt]{namespacepartition__mod_a6b508bbdb3d16011dafb3dc51966badc_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{partition\+\_\+mod@{partition\+\_\+mod}!get\+\_\+largest\+\_\+hedge\+\_\+in\+\_\+part@{get\+\_\+largest\+\_\+hedge\+\_\+in\+\_\+part}}
+\index{get\+\_\+largest\+\_\+hedge\+\_\+in\+\_\+part@{get\+\_\+largest\+\_\+hedge\+\_\+in\+\_\+part}!partition\+\_\+mod@{partition\+\_\+mod}}
+\subsubsection[{\texorpdfstring{get\+\_\+largest\+\_\+hedge\+\_\+in\+\_\+part(gp, xadj, adjncy, part\+Number, core\+\_\+count, C\+H\+\_\+count, Halo\+\_\+count, sum\+Cubes, max\+C\+H, smooth\+\_\+max\+C\+H, pnorm, search\+\_\+part, largest\+\_\+\+Hedge)}{get_largest_hedge_in_part(gp, xadj, adjncy, partNumber, core_count, CH_count, Halo_count, sumCubes, maxCH, smooth_maxCH, pnorm, search_part, largest_Hedge)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine partition\+\_\+mod\+::get\+\_\+largest\+\_\+hedge\+\_\+in\+\_\+part (
+\begin{DoxyParamCaption}
+\item[{type ({\bf graph\+\_\+partitioning\+\_\+t}), intent(inout)}]{gp, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{xadj, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{adjncy, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{part\+Number, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{core\+\_\+count, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{C\+H\+\_\+count, }
+\item[{integer, dimension(\+:,\+:), intent(inout), allocatable}]{Halo\+\_\+count, }
+\item[{real({\bf dp}), intent(inout)}]{sum\+Cubes, }
+\item[{real({\bf dp}), intent(inout)}]{max\+CH, }
+\item[{real({\bf dp}), intent(inout)}]{smooth\+\_\+max\+CH, }
+\item[{real({\bf dp}), intent(inout)}]{pnorm, }
+\item[{integer, intent(inout)}]{search\+\_\+part, }
+\item[{integer, intent(inout)}]{largest\+\_\+\+Hedge}
+\end{DoxyParamCaption}
+)\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{namespacepartition__mod_ad7dd56c18cfbceb0e1aac5c8f6270c42}{}\label{namespacepartition__mod_ad7dd56c18cfbceb0e1aac5c8f6270c42}
+i can be viewed as a hyperedge for all hyperedges in search\+\_\+part, pick the one with largest size 
+
+Definition at line 1245 of file partition\+\_\+mod.\+F90.
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=348pt]{namespacepartition__mod_ad7dd56c18cfbceb0e1aac5c8f6270c42_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{partition\+\_\+mod@{partition\+\_\+mod}!kernlin@{kernlin}}
+\index{kernlin@{kernlin}!partition\+\_\+mod@{partition\+\_\+mod}}
+\subsubsection[{\texorpdfstring{kernlin(gp, xadj, adjncy, part\+Number, core\+\_\+count, C\+H\+\_\+count, Halo\+\_\+count, sum\+Cubes, max\+C\+H, smooth\+\_\+max\+C\+H, pnorm, nconverg, seed)}{kernlin(gp, xadj, adjncy, partNumber, core_count, CH_count, Halo_count, sumCubes, maxCH, smooth_maxCH, pnorm, nconverg, seed)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public partition\+\_\+mod\+::kernlin (
+\begin{DoxyParamCaption}
+\item[{type ({\bf graph\+\_\+partitioning\+\_\+t}), intent(inout)}]{gp, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{xadj, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{adjncy, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{part\+Number, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{core\+\_\+count, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{C\+H\+\_\+count, }
+\item[{integer, dimension(\+:,\+:), intent(inout), allocatable}]{Halo\+\_\+count, }
+\item[{real({\bf dp}), intent(inout)}]{sum\+Cubes, }
+\item[{real({\bf dp}), intent(inout)}]{max\+CH, }
+\item[{real({\bf dp}), intent(inout)}]{smooth\+\_\+max\+CH, }
+\item[{real({\bf dp}), intent(inout)}]{pnorm, }
+\item[{integer, intent(in)}]{nconverg, }
+\item[{integer, intent(inout)}]{seed}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacepartition__mod_accf15e052f2dffbd1cff91a9c938f07f}{}\label{namespacepartition__mod_accf15e052f2dffbd1cff91a9c938f07f}
+
+
+Graph partitioning based on inspired by Kernighan-\/\+Lin Review M\+E\+TiS manual for description of k-\/way implementation of KL Pick a core together with its halos Place free vertices on a priority queue with (key, value) =(delta, best\+\_\+part),with delta = change in obj\+\_\+value Dequeue and allow hill climbing. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em gp} & Graph partitioning \\
+\hline
+{\em xadj} & C\+SR array of graph nodes \\
+\hline
+{\em adjncy} & C\+SR array of graph neighbors \\
+\hline
+{\em nparts} & Number of Parts \\
+\hline
+{\em part\+Number} & Partition vector \\
+\hline
+{\em core\+\_\+count} & Array\+: number of core vertices in each part \\
+\hline
+{\em C\+H\+\_\+count} & Array\+: number of core+halo vertices in each part \\
+\hline
+{\em Halo\+\_\+count} & 2D Array of size nparts by total\+Nodes\+: Halo\+\_\+count(i,j) = k, node j is a halo of part i with k connections \\
+\hline
+{\em sum\+Cubes} & Sum of cubes objective value \\
+\hline
+{\em max\+Ch} & maximum core-\/halo part size obective value \\
+\hline
+{\em nconverg} & number of before convergence \\
+\hline
+{\em seed} & random number generator seed \\
+\hline
+\end{DoxyParams}
+Allocate arrays
+
+Initialize variables
+
+Initialize array of nodes
+
+Randomize nodes
+
+Compute current cost of partition
+
+Choose objective function to minimize
+
+iterate over the columns of the matrix, ie the hyperedges
+
+KL iteration
+
+let min\+\_\+part be the smallest C\+H\+\_\+part
+
+Try and move free nodes to min\+\_\+part
+
+lock vertices (climb\+\_\+counter) vertices have been accepted need to lock (climb\+\_\+counter) vertices Last vertex to be moved is node\+\_\+backup(climb\+\_\+counter)
+
+reset
+
+If all vertices locked, go to next iteration
+
+If empty parts exit, place a vertex in max\+\_\+part there
+
+Place j and it\textquotesingle{}s neighbors that are in the max part into the empty part
+
+Check Convergence
+
+Check empty part exist move nodes from maxpart to empty part
+
+move it neighbor in the max parts to the newpart
+
+Update graph structure
+
+Allocate subgraph structure
+
+Assign node ids to sgraph 
+
+Definition at line 576 of file partition\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacepartition__mod_accf15e052f2dffbd1cff91a9c938f07f_cgraph}
+\end{center}
+\end{figure}
+
+
+\index{partition\+\_\+mod@{partition\+\_\+mod}!kernlin2@{kernlin2}}
+\index{kernlin2@{kernlin2}!partition\+\_\+mod@{partition\+\_\+mod}}
+\subsubsection[{\texorpdfstring{kernlin2(gp, xadj, adjncy, part\+Number, core\+\_\+count, C\+H\+\_\+count, Halo\+\_\+count, sum\+Cubes, max\+C\+H, smooth\+\_\+max\+C\+H, pnorm)}{kernlin2(gp, xadj, adjncy, partNumber, core_count, CH_count, Halo_count, sumCubes, maxCH, smooth_maxCH, pnorm)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public partition\+\_\+mod\+::kernlin2 (
+\begin{DoxyParamCaption}
+\item[{type ({\bf graph\+\_\+partitioning\+\_\+t}), intent(inout)}]{gp, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{xadj, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{adjncy, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{part\+Number, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{core\+\_\+count, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{C\+H\+\_\+count, }
+\item[{integer, dimension(\+:,\+:), intent(inout), allocatable}]{Halo\+\_\+count, }
+\item[{real({\bf dp}), intent(inout)}]{sum\+Cubes, }
+\item[{real({\bf dp}), intent(inout)}]{max\+CH, }
+\item[{real({\bf dp}), intent(inout)}]{smooth\+\_\+max\+CH, }
+\item[{real({\bf dp}), intent(inout)}]{pnorm}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacepartition__mod_a638f5a4b8b50e9a63fbe1d35de54b85e}{}\label{namespacepartition__mod_a638f5a4b8b50e9a63fbe1d35de54b85e}
+Allocate arrays
+
+Pick hyperedge with largest size or random hyperedge with probability 0.\+5 We wiil change it to pick hyperedge with highest priority, where priority will be defined according to different metrics
+
+Find part with smalles size (should be included in update\+\_\+cost\+Partition
+
+if current part is max, move to min\+\_\+part then move subsets (neighbors)
+
+Move hyperedges to min\+CH part
+
+Try and move intersecting hyperedges
+
+Move k number of vertices. k should be small i.\+e k $<$=20, k set in Kernlin\+\_\+queue Only use this for small systems
+
+Check empty part exist move nodes from maxpart to empty part
+
+move it neighbor in the max parts to the newpart
+
+Update graph structure
+
+Allocate subgraph structure
+
+Assign node ids to sgraph 
+
+Definition at line 1080 of file partition\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacepartition__mod_a638f5a4b8b50e9a63fbe1d35de54b85e_cgraph}
+\end{center}
+\end{figure}
+
+
+\index{partition\+\_\+mod@{partition\+\_\+mod}!kernlin\+\_\+queue@{kernlin\+\_\+queue}}
+\index{kernlin\+\_\+queue@{kernlin\+\_\+queue}!partition\+\_\+mod@{partition\+\_\+mod}}
+\subsubsection[{\texorpdfstring{kernlin\+\_\+queue(gp, xadj, adjncy, part\+Number, core\+\_\+count, C\+H\+\_\+count, Halo\+\_\+count, sum\+Cubes, max\+C\+H, smooth\+\_\+max\+C\+H, pnorm)}{kernlin_queue(gp, xadj, adjncy, partNumber, core_count, CH_count, Halo_count, sumCubes, maxCH, smooth_maxCH, pnorm)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public partition\+\_\+mod\+::kernlin\+\_\+queue (
+\begin{DoxyParamCaption}
+\item[{type ({\bf graph\+\_\+partitioning\+\_\+t}), intent(inout)}]{gp, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{xadj, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{adjncy, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{part\+Number, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{core\+\_\+count, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{C\+H\+\_\+count, }
+\item[{integer, dimension(\+:,\+:), intent(inout), allocatable}]{Halo\+\_\+count, }
+\item[{real({\bf dp}), intent(inout)}]{sum\+Cubes, }
+\item[{real({\bf dp}), intent(inout)}]{max\+CH, }
+\item[{real({\bf dp}), intent(inout)}]{smooth\+\_\+max\+CH, }
+\item[{real({\bf dp}), intent(inout)}]{pnorm}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacepartition__mod_a184252e4557c539ca12a8fffa0764d13}{}\label{namespacepartition__mod_a184252e4557c539ca12a8fffa0764d13}
+
+
+Greedy algorithm. At each step it chooses the (vertex, new\+\_\+part) pair with highest gain Currently implementation is very slow. 
+
+
+
+Definition at line 991 of file partition\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacepartition__mod_a184252e4557c539ca12a8fffa0764d13_cgraph}
+\end{center}
+\end{figure}
+
+
+\index{partition\+\_\+mod@{partition\+\_\+mod}!metispartition@{metispartition}}
+\index{metispartition@{metispartition}!partition\+\_\+mod@{partition\+\_\+mod}}
+\subsubsection[{\texorpdfstring{metispartition(gp, ngroups, nnodes, xadj, adjncy, nparts, part, core\+\_\+count, C\+H\+\_\+count, Halo\+\_\+count, sum\+Cubes, max\+C\+H, smooth\+\_\+max\+C\+H, pnorm)}{metispartition(gp, ngroups, nnodes, xadj, adjncy, nparts, part, core_count, CH_count, Halo_count, sumCubes, maxCH, smooth_maxCH, pnorm)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public partition\+\_\+mod\+::metispartition (
+\begin{DoxyParamCaption}
+\item[{type ({\bf graph\+\_\+partitioning\+\_\+t}), intent(inout)}]{gp, }
+\item[{integer, intent(in)}]{ngroups, }
+\item[{integer, intent(in)}]{nnodes, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{xadj, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{adjncy, }
+\item[{integer, intent(inout)}]{nparts, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{part, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{core\+\_\+count, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{C\+H\+\_\+count, }
+\item[{integer, dimension(\+:,\+:), intent(inout), allocatable}]{Halo\+\_\+count, }
+\item[{real({\bf dp}), intent(inout)}]{sum\+Cubes, }
+\item[{real({\bf dp}), intent(inout)}]{max\+CH, }
+\item[{real({\bf dp}), intent(inout)}]{smooth\+\_\+max\+CH, }
+\item[{real({\bf dp}), intent(inout)}]{pnorm}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacepartition__mod_a126aa5af5d65bf89bbdd9e623693ea37}{}\label{namespacepartition__mod_a126aa5af5d65bf89bbdd9e623693ea37}
+
+
+Create graph partitions minizing number of cut edges. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em gp} & Graph partitioning` \\
+\hline
+{\em ngroups} & Number of groups/nodes \\
+\hline
+{\em nnodes} & Number of nodes \\
+\hline
+{\em xadj} & C\+SR array of graph nodes \\
+\hline
+{\em adjncy} & C\+SR array of graph neighbors \\
+\hline
+{\em nparts} & Number of Parts \\
+\hline
+{\em part} & Partition vector \\
+\hline
+{\em core\+\_\+count} & Array\+: number of core vertices in each part \\
+\hline
+{\em C\+H\+\_\+count} & Array\+: number of core+halo vertices in each part \\
+\hline
+{\em Halo\+\_\+count} & 2D Array of size nparts by total\+Nodes\+: Halo\+\_\+count(i,j) = k, node j is a halo of part i with k connections \\
+\hline
+{\em sum\+Cubes} & Sum of cubes objective value \\
+\hline
+{\em max\+Ch} & maximum core-\/halo part size obective value \\
+\hline
+\end{DoxyParams}
+initialize
+
+Partition graph into nparts\textquotesingle{}
+
+Compute cost of partition 
+
+Definition at line 48 of file partition\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacepartition__mod_a126aa5af5d65bf89bbdd9e623693ea37_cgraph}
+\end{center}
+\end{figure}
+
+
+\index{partition\+\_\+mod@{partition\+\_\+mod}!rand\+\_\+node@{rand\+\_\+node}}
+\index{rand\+\_\+node@{rand\+\_\+node}!partition\+\_\+mod@{partition\+\_\+mod}}
+\subsubsection[{\texorpdfstring{rand\+\_\+node(gp, node, seed)}{rand_node(gp, node, seed)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine partition\+\_\+mod\+::rand\+\_\+node (
+\begin{DoxyParamCaption}
+\item[{type ({\bf graph\+\_\+partitioning\+\_\+t}), intent(inout)}]{gp, }
+\item[{integer, intent(inout)}]{node, }
+\item[{integer, intent(inout)}]{seed}
+\end{DoxyParamCaption}
+)\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{namespacepartition__mod_a1c4be14eeec8d758cc4c857334da993c}{}\label{namespacepartition__mod_a1c4be14eeec8d758cc4c857334da993c}
+
+
+Pick a random node. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em gp} & graph partitioning structure \\
+\hline
+{\em node} & output node \\
+\hline
+{\em seed} & random seed \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 346 of file partition\+\_\+mod.\+F90.
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacepartition__mod_a1c4be14eeec8d758cc4c857334da993c_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{partition\+\_\+mod@{partition\+\_\+mod}!rand\+\_\+shuffle@{rand\+\_\+shuffle}}
+\index{rand\+\_\+shuffle@{rand\+\_\+shuffle}!partition\+\_\+mod@{partition\+\_\+mod}}
+\subsubsection[{\texorpdfstring{rand\+\_\+shuffle(array, seed)}{rand_shuffle(array, seed)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine partition\+\_\+mod\+::rand\+\_\+shuffle (
+\begin{DoxyParamCaption}
+\item[{integer, dimension(\+:), intent(inout)}]{array, }
+\item[{integer, intent(inout)}]{seed}
+\end{DoxyParamCaption}
+)\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{namespacepartition__mod_aecb50573daa543bf998423a8e0b1561b}{}\label{namespacepartition__mod_aecb50573daa543bf998423a8e0b1561b}
+
+
+Randomly shuffle array. 
+
+Random seed
+
+Shuffle array 
+
+Definition at line 941 of file partition\+\_\+mod.\+F90.
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=326pt]{namespacepartition__mod_aecb50573daa543bf998423a8e0b1561b_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{partition\+\_\+mod@{partition\+\_\+mod}!simannealing@{simannealing}}
+\index{simannealing@{simannealing}!partition\+\_\+mod@{partition\+\_\+mod}}
+\subsubsection[{\texorpdfstring{simannealing(gp, xadj, adjncy, part\+Number, core\+\_\+count, C\+H\+\_\+count, Halo\+\_\+count, sum\+Cubes, max\+C\+H, smooth\+\_\+max\+C\+H, pnorm, niter, seed)}{simannealing(gp, xadj, adjncy, partNumber, core_count, CH_count, Halo_count, sumCubes, maxCH, smooth_maxCH, pnorm, niter, seed)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public partition\+\_\+mod\+::simannealing (
+\begin{DoxyParamCaption}
+\item[{type ({\bf graph\+\_\+partitioning\+\_\+t}), intent(inout)}]{gp, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{xadj, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{adjncy, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{part\+Number, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{core\+\_\+count, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{C\+H\+\_\+count, }
+\item[{integer, dimension(\+:,\+:), intent(inout), allocatable}]{Halo\+\_\+count, }
+\item[{real({\bf dp}), intent(inout)}]{sum\+Cubes, }
+\item[{real({\bf dp}), intent(inout)}]{max\+CH, }
+\item[{real({\bf dp}), intent(inout)}]{smooth\+\_\+max\+CH, }
+\item[{real({\bf dp}), intent(inout)}]{pnorm, }
+\item[{integer, intent(in)}]{niter, }
+\item[{integer, intent(inout)}]{seed}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacepartition__mod_a0557525fb0e88981259b23136a231266}{}\label{namespacepartition__mod_a0557525fb0e88981259b23136a231266}
+
+
+Graph partitioning based on Simulated Annealing. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em gp} & Graph partitioning \\
+\hline
+{\em xadj} & C\+SR array of graph nodes \\
+\hline
+{\em adjncy} & C\+SR array of graph neighbors \\
+\hline
+{\em nparts} & Number of Parts \\
+\hline
+{\em part\+Number} & Partition vector \\
+\hline
+{\em core\+\_\+count} & Array\+: number of core vertices in each part \\
+\hline
+{\em C\+H\+\_\+count} & Array\+: number of core+halo vertices in each part \\
+\hline
+{\em Halo\+\_\+count} & 2D Array of size nparts by total\+Nodes\+: Halo\+\_\+count(i,j) = k, node j is a halo of part i with k connections \\
+\hline
+{\em sum\+Cubes} & Sum of cubes objective value \\
+\hline
+{\em max\+Ch} & maximum core-\/halo part size obective value \\
+\hline
+{\em niter} & Number of iterations \\
+\hline
+{\em seed} & Random seed \\
+\hline
+\end{DoxyParams}
+Compute current cost of partition
+
+Choose objective function to minimize
+
+Perform SA
+
+Find part with smalles size (should be included in update\+\_\+cost\+Partition
+
+if part(node) == max\+\_\+ch\+\_\+part, try to move node and it\textquotesingle{}s neighbors to min\+\_\+ch\+\_\+part else move neighbors to part(node)
+
+Check empty part exist move nodes from maxpart to empty part
+
+move it neighbor in the max parts to the newpart
+
+Update graph structure
+
+For debuging 
+
+Definition at line 371 of file partition\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacepartition__mod_a0557525fb0e88981259b23136a231266_cgraph}
+\end{center}
+\end{figure}
+
+
+\index{partition\+\_\+mod@{partition\+\_\+mod}!simannealing\+\_\+old@{simannealing\+\_\+old}}
+\index{simannealing\+\_\+old@{simannealing\+\_\+old}!partition\+\_\+mod@{partition\+\_\+mod}}
+\subsubsection[{\texorpdfstring{simannealing\+\_\+old(gp, xadj, adjncy, part\+Number, core\+\_\+count, C\+H\+\_\+count, Halo\+\_\+count, sum\+Cubes, max\+C\+H, smooth\+\_\+max\+C\+H, pnorm, niter, seed)}{simannealing_old(gp, xadj, adjncy, partNumber, core_count, CH_count, Halo_count, sumCubes, maxCH, smooth_maxCH, pnorm, niter, seed)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public partition\+\_\+mod\+::simannealing\+\_\+old (
+\begin{DoxyParamCaption}
+\item[{type ({\bf graph\+\_\+partitioning\+\_\+t}), intent(inout)}]{gp, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{xadj, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{adjncy, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{part\+Number, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{core\+\_\+count, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{C\+H\+\_\+count, }
+\item[{integer, dimension(\+:,\+:), intent(inout), allocatable}]{Halo\+\_\+count, }
+\item[{real({\bf dp}), intent(inout)}]{sum\+Cubes, }
+\item[{real({\bf dp}), intent(inout)}]{max\+CH, }
+\item[{real({\bf dp}), intent(inout)}]{smooth\+\_\+max\+CH, }
+\item[{real({\bf dp}), intent(inout)}]{pnorm, }
+\item[{integer, intent(in)}]{niter, }
+\item[{integer, intent(inout)}]{seed}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacepartition__mod_a48293b3943882d14e17a643e5f8d906a}{}\label{namespacepartition__mod_a48293b3943882d14e17a643e5f8d906a}
+Compute current cost of partition
+
+Choose objective function to minimize
+
+Perform SA
+
+Update graph structure
+
+For debuging 
+
+Definition at line 1278 of file partition\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacepartition__mod_a48293b3943882d14e17a643e5f8d906a_cgraph}
+\end{center}
+\end{figure}
+
+
+\index{partition\+\_\+mod@{partition\+\_\+mod}!update\+\_\+costpartition@{update\+\_\+costpartition}}
+\index{update\+\_\+costpartition@{update\+\_\+costpartition}!partition\+\_\+mod@{partition\+\_\+mod}}
+\subsubsection[{\texorpdfstring{update\+\_\+costpartition(gp, xadj, adjncy, part\+Number, core\+\_\+count, C\+H\+\_\+count, Halo\+\_\+count, sum\+Cubes, max\+C\+H, smooth\+\_\+max\+C\+H, pnorm, node, new\+\_\+part)}{update_costpartition(gp, xadj, adjncy, partNumber, core_count, CH_count, Halo_count, sumCubes, maxCH, smooth_maxCH, pnorm, node, new_part)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public partition\+\_\+mod\+::update\+\_\+costpartition (
+\begin{DoxyParamCaption}
+\item[{type ({\bf graph\+\_\+partitioning\+\_\+t}), intent(inout)}]{gp, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{xadj, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{adjncy, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{part\+Number, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{core\+\_\+count, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{C\+H\+\_\+count, }
+\item[{integer, dimension(\+:,\+:), intent(inout), allocatable}]{Halo\+\_\+count, }
+\item[{real({\bf dp}), intent(inout)}]{sum\+Cubes, }
+\item[{real({\bf dp}), intent(inout)}]{max\+CH, }
+\item[{real({\bf dp}), intent(inout)}]{smooth\+\_\+max\+CH, }
+\item[{real({\bf dp}), intent(inout)}]{pnorm, }
+\item[{integer, intent(in)}]{node, }
+\item[{integer, intent(in)}]{new\+\_\+part}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacepartition__mod_a65b962094a376245c4ab791a031c4822}{}\label{namespacepartition__mod_a65b962094a376245c4ab791a031c4822}
+
+
+Update cost of partition and the different parameters node is moves into new\+\_\+part For each neighbor of node, the following cases hold\+: Case 1\+: neighbor is in old\+\_\+part Case 2\+: neighbor is in new\+\_\+part Case 3\+: neighbor is neither in old\+\_\+ or new\+\_\+part. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em gp} & Graph partitioning \\
+\hline
+{\em xadj} & C\+SR array of graph nodes \\
+\hline
+{\em adjncy} & C\+SR array of 1043365660.\+0000000graph neighbors \\
+\hline
+{\em nparts} & Number of Parts \\
+\hline
+{\em part\+Number} & Partition vector \\
+\hline
+{\em core\+\_\+count} & Array\+: number of core vertices in each part \\
+\hline
+{\em C\+H\+\_\+count} & Array\+: number of core+halo vertices in each part \\
+\hline
+{\em Halo\+\_\+count} & 2D Array of size nparts by total\+Nodes\+: Halo\+\_\+count(i,j) = k, node j is a halo of part i with k connections \\
+\hline
+{\em sum\+Cubes} & Sum of cubes objective value \\
+\hline
+{\em max\+Ch} & maximum core-\/halo part size obective value \\
+\hline
+{\em node} & Vertex that has moved to new\+\_\+part \\
+\hline
+{\em new\+\_\+part} & new part that node has moved to \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 220 of file partition\+\_\+mod.\+F90.
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacepartition__mod_a65b962094a376245c4ab791a031c4822_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{partition\+\_\+mod@{partition\+\_\+mod}!update\+\_\+gp@{update\+\_\+gp}}
+\index{update\+\_\+gp@{update\+\_\+gp}!partition\+\_\+mod@{partition\+\_\+mod}}
+\subsubsection[{\texorpdfstring{update\+\_\+gp(gp, part\+Number, core\+\_\+count)}{update_gp(gp, partNumber, core_count)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public partition\+\_\+mod\+::update\+\_\+gp (
+\begin{DoxyParamCaption}
+\item[{type ({\bf graph\+\_\+partitioning\+\_\+t}), intent(inout)}]{gp, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{part\+Number, }
+\item[{integer, dimension(\+:), intent(inout), allocatable}]{core\+\_\+count}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacepartition__mod_affb7b321f0234f649749566f2fe95f6f}{}\label{namespacepartition__mod_affb7b321f0234f649749566f2fe95f6f}
+Update graph structure
+
+Allocate subgraph structure
+
+Assign node ids to sgraph 
+
+Definition at line 900 of file partition\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacepartition__mod_affb7b321f0234f649749566f2fe95f6f_cgraph}
+\end{center}
+\end{figure}
+
+
+
+
+\subsection{Variable Documentation}
+\index{partition\+\_\+mod@{partition\+\_\+mod}!dp@{dp}}
+\index{dp@{dp}!partition\+\_\+mod@{partition\+\_\+mod}}
+\subsubsection[{\texorpdfstring{dp}{dp}}]{\setlength{\rightskip}{0pt plus 5cm}integer, parameter partition\+\_\+mod\+::dp = kind(1.\+0d0)\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{namespacepartition__mod_aa172a778de4be04ab92e079b562eef37}{}\label{namespacepartition__mod_aa172a778de4be04ab92e079b562eef37}
+
+
+Definition at line 17 of file partition\+\_\+mod.\+F90.
+

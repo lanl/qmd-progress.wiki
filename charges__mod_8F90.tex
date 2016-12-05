@@ -1,0 +1,19 @@
+\hypertarget{charges__mod_8F90}{}\section{/home/christian/qmd-\/progress/src/charges\+\_\+mod.F90 File Reference}
+\label{charges__mod_8F90}\index{/home/christian/qmd-\/progress/src/charges\+\_\+mod.\+F90@{/home/christian/qmd-\/progress/src/charges\+\_\+mod.\+F90}}
+\subsection*{Modules}
+\begin{DoxyCompactItemize}
+\item 
+module \hyperlink{namespacecharges__mod}{charges\+\_\+mod}
+\begin{DoxyCompactList}\small\item\em A module to handle the charges of the system. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\subsection*{Functions/\+Subroutines}
+\begin{DoxyCompactItemize}
+\item 
+subroutine, public \hyperlink{namespacecharges__mod_a433c90fc45b7ad8f2ab635fd56b85c0d}{charges\+\_\+mod\+::prg\+\_\+get\+\_\+charges} (rho\+\_\+bml, over\+\_\+bml, hindex, charges, numel, spindex, mdimin, threshold)
+\begin{DoxyCompactList}\small\item\em Constructs the charges from the density matrix. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacecharges__mod_a8030bfa0b6b2e902b6b069ca4cf32196}{charges\+\_\+mod\+::get\+\_\+hscf} (ham0\+\_\+bml, over\+\_\+bml, ham\+\_\+bml, spindex, hindex, hubbardu, charges, coulomb\+\_\+pot\+\_\+r, coulomb\+\_\+pot\+\_\+k, mdimin, threshold)
+\begin{DoxyCompactList}\small\item\em Constructs the S\+CF hamiltonian given H0, HubbadU and charges. This routine does\+: $ H = \sum_i U_i q_i + V_i; $, where $ U $ is the Hubbard parameter for every atom i. $ V $ is the coulombic potential for every atom i. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\subsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+integer, parameter \hyperlink{namespacecharges__mod_ae5275e15a5489b7925757e71f15f67dc}{charges\+\_\+mod\+::dp} = kind(1.\+0d0)
+\end{DoxyCompactItemize}

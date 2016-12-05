@@ -1,0 +1,948 @@
+\hypertarget{namespaceparallel__mod}{}\section{parallel\+\_\+mod Module Reference}
+\label{namespaceparallel__mod}\index{parallel\+\_\+mod@{parallel\+\_\+mod}}
+
+
+The parallel module.  
+
+
+\subsection*{Data Types}
+\begin{DoxyCompactItemize}
+\item 
+type \hyperlink{structparallel__mod_1_1rankreducedata__t}{rankreducedata\+\_\+t}
+\begin{DoxyCompactList}\small\item\em Data structure for rection over M\+PI ranks. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\subsection*{Functions/\+Subroutines}
+\begin{DoxyCompactItemize}
+\item 
+integer function, public \hyperlink{namespaceparallel__mod_ad0b0b7176c1d6e22b8bef904e2b9c02e}{getnranks} ()
+\item 
+integer function, public \hyperlink{namespaceparallel__mod_ab1410333fe7b7bae8d621c6f0e409ce9}{getmyrank} ()
+\item 
+integer function, public \hyperlink{namespaceparallel__mod_ade1ad2d5361d42d4fc449382900a2b8a}{printrank} ()
+\item 
+subroutine, public \hyperlink{namespaceparallel__mod_aa92d93cd4d8fef9b202baf1bc748cbba}{initparallel} ()
+\item 
+subroutine, public \hyperlink{namespaceparallel__mod_ad420dd9b1a42f7de8966ddbf2d8a9015}{shutdownparallel} ()
+\item 
+integer function \hyperlink{namespaceparallel__mod_a8ef0075918cb008a40ddfaa7b422bad4}{saverequest} (irequest)
+\item 
+subroutine, public \hyperlink{namespaceparallel__mod_ae4c6e43e951f4356edb19ba5d2e14919}{barrierparallel} ()
+\item 
+subroutine, public \hyperlink{namespaceparallel__mod_a0c03f5c9281c120e9353f79c1ff93223}{sendreceiveparallel} (send\+Buf, send\+Len, dest, recv\+Buf, recv\+Len, source, nreceived)
+\item 
+subroutine, public \hyperlink{namespaceparallel__mod_af08964ff2c56e2e3e307ef6c507e5a76}{isendparallel} (send\+Buf, send\+Len, dest)
+\item 
+subroutine, public \hyperlink{namespaceparallel__mod_a141846783e856ce1da430dfb4412bbe6}{sendparallel} (send\+Buf, send\+Len, dest)
+\item 
+subroutine, public \hyperlink{namespaceparallel__mod_a3beeb701e53b07a54ff7899a992a5c18}{irecvparallel} (recv\+Buf, recv\+Len, rind)
+\item 
+subroutine, public \hyperlink{namespaceparallel__mod_ac9a19d9fa776c88ead2433614e900a70}{recvparallel} (recv\+Buf, recv\+Len)
+\item 
+subroutine, public \hyperlink{namespaceparallel__mod_a9299206355ed08d0932381bf787edaa6}{sumintparallel} (send\+Buf, recv\+Buf, icount)
+\item 
+subroutine, public \hyperlink{namespaceparallel__mod_a14799b0c47c49a6ca10058d9e59ac1b3}{sumrealparallel} (send\+Buf, recv\+Buf, icount)
+\item 
+subroutine, public \hyperlink{namespaceparallel__mod_a6619888177d06c4be5f25c91cd6d9ea8}{maxintparallel} (send\+Buf, recv\+Buf, icount)
+\item 
+subroutine, public \hyperlink{namespaceparallel__mod_aced54b4e4b2f2105b835270663f6338b}{maxrealparallel} (send\+Buf, recv\+Buf, icount)
+\item 
+subroutine, public \hyperlink{namespaceparallel__mod_a6133f6aa2d993eb84563849b923c44b6}{minintparallel} (send\+Buf, recv\+Buf, icount)
+\item 
+subroutine, public \hyperlink{namespaceparallel__mod_a101b75fcbb12e00f429ea3bbcf885618}{minrealparallel} (send\+Buf, recv\+Buf, icount)
+\item 
+subroutine, public \hyperlink{namespaceparallel__mod_a55d8964061a707b82714622e6e9b78fe}{minrealreduce} (rvalue)
+\item 
+subroutine, public \hyperlink{namespaceparallel__mod_a23a25306ab1974224584eeed8da8a118}{maxrealreduce} (rvalue)
+\item 
+subroutine, public \hyperlink{namespaceparallel__mod_ac9f80a4d7e8e4f728516d4358d35e753}{maxintreduce2} (value1, value2)
+\item 
+subroutine, public \hyperlink{namespaceparallel__mod_ac92272d69e3abba8596d59dd09e8a8c4}{sumintreduce2} (value1, value2)
+\item 
+subroutine, public \hyperlink{namespaceparallel__mod_adb835d299cbf0b72c99b9f32069258ba}{sumrealreduce} (value1)
+\item 
+subroutine, public \hyperlink{namespaceparallel__mod_a503d12aba87843a8b112d278ad332c36}{sumrealreduce2} (value1, value2)
+\item 
+subroutine, public \hyperlink{namespaceparallel__mod_aef08d8533daf3be1d3647be8fba92149}{sumrealreduce3} (value1, value2, value3)
+\item 
+subroutine, public \hyperlink{namespaceparallel__mod_a6d65a4ff0977e31e15b4576f6528279a}{sumrealreducen} (value\+Vec, N)
+\item 
+subroutine, public \hyperlink{namespaceparallel__mod_a34f2ab90fef4dc6114f5f3940e9097e5}{sumintreducen} (value\+Vec, N)
+\item 
+subroutine, public \hyperlink{namespaceparallel__mod_a701c524daad42d89d86c6e1813b093d1}{minrankrealparallel} (send\+Buf, recv\+Buf, icount)
+\item 
+subroutine, public \hyperlink{namespaceparallel__mod_a126c82afa29feba047fee694ae25a963}{maxrankrealparallel} (send\+Buf, recv\+Buf, icount)
+\item 
+subroutine, public \hyperlink{namespaceparallel__mod_a98412b611d147b2a419a47d71c74016b}{bcastparallel} (buf, blen, root)
+\item 
+subroutine, public \hyperlink{namespaceparallel__mod_aa58b7c19034d257a3837f6cc7a8fbc20}{allgatherrealparallel} (send\+Buf, send\+Len, recv\+Buf, recv\+Len)
+\item 
+subroutine, public \hyperlink{namespaceparallel__mod_a87dc1c19f3075d7363597e181cc5b4a2}{allgatherintparallel} (send\+Buf, send\+Len, recv\+Buf, recv\+Len)
+\item 
+subroutine, public \hyperlink{namespaceparallel__mod_a36c0313f3e9d843e9d488f98d513eb0d}{allgathervrealparallel} (send\+Buf, send\+Len, recv\+Buf, recv\+Len, recv\+Displ)
+\item 
+subroutine, public \hyperlink{namespaceparallel__mod_a0e8aceba0878dd7f8d128eba8b787c0f}{allgathervintparallel} (send\+Buf, send\+Len, recv\+Buf, recv\+Len, recv\+Displ)
+\item 
+subroutine, public \hyperlink{namespaceparallel__mod_a5ca93ec5815d199a2bb6e09be6bf5c05}{allsumrealreduceparallel} (buf, buflen)
+\item 
+subroutine, public \hyperlink{namespaceparallel__mod_aad4347770d2f2c6a2dde050379521775}{allsumintreduceparallel} (buf, buflen)
+\item 
+subroutine, public \hyperlink{namespaceparallel__mod_ad3af74279a2593716a0112af04050815}{allgatherparallel} (a)
+\item 
+subroutine, public \hyperlink{namespaceparallel__mod_a09e51c57ee93118433ad152142ecddd9}{wait} ()
+\end{DoxyCompactItemize}
+\subsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+integer, parameter \hyperlink{namespaceparallel__mod_a926801b5cd669fd3aa82063f4b4ab43c}{dp} = kind(1.\+0d0)
+\item 
+integer \hyperlink{namespaceparallel__mod_a4c0aea26c22b81e398be90dc268957ea}{myrank}
+\item 
+integer \hyperlink{namespaceparallel__mod_accdca1b761789bfdfceb54482921264a}{nranks}
+\item 
+integer \hyperlink{namespaceparallel__mod_af8dea574260b5f988e8a67451f8694d7}{ierr}
+\item 
+integer \hyperlink{namespaceparallel__mod_a961ce8e3f6399db77515bd5e9c66b1c4}{reqcount}
+\item 
+integer, dimension(\+:), allocatable \hyperlink{namespaceparallel__mod_ad8100ac8f925d7b6a44fa32d9111837d}{requestlist}
+\item 
+integer, dimension(\+:), allocatable \hyperlink{namespaceparallel__mod_ae4d5ff1e5dff7fcbe23237f364318ab8}{rused}
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+The parallel module. 
+
+\subsection{Function/\+Subroutine Documentation}
+\index{parallel\+\_\+mod@{parallel\+\_\+mod}!allgatherintparallel@{allgatherintparallel}}
+\index{allgatherintparallel@{allgatherintparallel}!parallel\+\_\+mod@{parallel\+\_\+mod}}
+\subsubsection[{\texorpdfstring{allgatherintparallel(send\+Buf, send\+Len, recv\+Buf, recv\+Len)}{allgatherintparallel(sendBuf, sendLen, recvBuf, recvLen)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public parallel\+\_\+mod\+::allgatherintparallel (
+\begin{DoxyParamCaption}
+\item[{integer, dimension($\ast$), intent(in)}]{send\+Buf, }
+\item[{integer, intent(in)}]{send\+Len, }
+\item[{integer, dimension($\ast$), intent(out)}]{recv\+Buf, }
+\item[{integer, intent(in)}]{recv\+Len}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceparallel__mod_a87dc1c19f3075d7363597e181cc5b4a2}{}\label{namespaceparallel__mod_a87dc1c19f3075d7363597e181cc5b4a2}
+
+
+Definition at line 660 of file parallel\+\_\+mod.\+F90.
+
+\index{parallel\+\_\+mod@{parallel\+\_\+mod}!allgatherparallel@{allgatherparallel}}
+\index{allgatherparallel@{allgatherparallel}!parallel\+\_\+mod@{parallel\+\_\+mod}}
+\subsubsection[{\texorpdfstring{allgatherparallel(a)}{allgatherparallel(a)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public parallel\+\_\+mod\+::allgatherparallel (
+\begin{DoxyParamCaption}
+\item[{type (bml\+\_\+matrix\+\_\+t), intent(inout)}]{a}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceparallel__mod_ad3af74279a2593716a0112af04050815}{}\label{namespaceparallel__mod_ad3af74279a2593716a0112af04050815}
+
+
+Definition at line 744 of file parallel\+\_\+mod.\+F90.
+
+
+
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespaceparallel__mod_ad3af74279a2593716a0112af04050815_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{parallel\+\_\+mod@{parallel\+\_\+mod}!allgatherrealparallel@{allgatherrealparallel}}
+\index{allgatherrealparallel@{allgatherrealparallel}!parallel\+\_\+mod@{parallel\+\_\+mod}}
+\subsubsection[{\texorpdfstring{allgatherrealparallel(send\+Buf, send\+Len, recv\+Buf, recv\+Len)}{allgatherrealparallel(sendBuf, sendLen, recvBuf, recvLen)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public parallel\+\_\+mod\+::allgatherrealparallel (
+\begin{DoxyParamCaption}
+\item[{real({\bf dp}), dimension($\ast$), intent(in)}]{send\+Buf, }
+\item[{integer, intent(in)}]{send\+Len, }
+\item[{real({\bf dp}), dimension($\ast$), intent(out)}]{recv\+Buf, }
+\item[{integer, intent(in)}]{recv\+Len}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceparallel__mod_aa58b7c19034d257a3837f6cc7a8fbc20}{}\label{namespaceparallel__mod_aa58b7c19034d257a3837f6cc7a8fbc20}
+
+
+Definition at line 644 of file parallel\+\_\+mod.\+F90.
+
+\index{parallel\+\_\+mod@{parallel\+\_\+mod}!allgathervintparallel@{allgathervintparallel}}
+\index{allgathervintparallel@{allgathervintparallel}!parallel\+\_\+mod@{parallel\+\_\+mod}}
+\subsubsection[{\texorpdfstring{allgathervintparallel(send\+Buf, send\+Len, recv\+Buf, recv\+Len, recv\+Displ)}{allgathervintparallel(sendBuf, sendLen, recvBuf, recvLen, recvDispl)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public parallel\+\_\+mod\+::allgathervintparallel (
+\begin{DoxyParamCaption}
+\item[{integer, dimension($\ast$), intent(in)}]{send\+Buf, }
+\item[{integer, intent(in)}]{send\+Len, }
+\item[{integer, dimension($\ast$), intent(out)}]{recv\+Buf, }
+\item[{integer, dimension($\ast$), intent(in)}]{recv\+Len, }
+\item[{integer, dimension($\ast$), intent(in)}]{recv\+Displ}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceparallel__mod_a0e8aceba0878dd7f8d128eba8b787c0f}{}\label{namespaceparallel__mod_a0e8aceba0878dd7f8d128eba8b787c0f}
+
+
+Definition at line 696 of file parallel\+\_\+mod.\+F90.
+
+\index{parallel\+\_\+mod@{parallel\+\_\+mod}!allgathervrealparallel@{allgathervrealparallel}}
+\index{allgathervrealparallel@{allgathervrealparallel}!parallel\+\_\+mod@{parallel\+\_\+mod}}
+\subsubsection[{\texorpdfstring{allgathervrealparallel(send\+Buf, send\+Len, recv\+Buf, recv\+Len, recv\+Displ)}{allgathervrealparallel(sendBuf, sendLen, recvBuf, recvLen, recvDispl)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public parallel\+\_\+mod\+::allgathervrealparallel (
+\begin{DoxyParamCaption}
+\item[{real({\bf dp}), dimension($\ast$), intent(in)}]{send\+Buf, }
+\item[{integer, intent(in)}]{send\+Len, }
+\item[{real({\bf dp}), dimension($\ast$), intent(out)}]{recv\+Buf, }
+\item[{integer, dimension($\ast$), intent(in)}]{recv\+Len, }
+\item[{integer, dimension($\ast$), intent(in)}]{recv\+Displ}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceparallel__mod_a36c0313f3e9d843e9d488f98d513eb0d}{}\label{namespaceparallel__mod_a36c0313f3e9d843e9d488f98d513eb0d}
+
+
+Definition at line 676 of file parallel\+\_\+mod.\+F90.
+
+\index{parallel\+\_\+mod@{parallel\+\_\+mod}!allsumintreduceparallel@{allsumintreduceparallel}}
+\index{allsumintreduceparallel@{allsumintreduceparallel}!parallel\+\_\+mod@{parallel\+\_\+mod}}
+\subsubsection[{\texorpdfstring{allsumintreduceparallel(buf, buflen)}{allsumintreduceparallel(buf, buflen)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public parallel\+\_\+mod\+::allsumintreduceparallel (
+\begin{DoxyParamCaption}
+\item[{integer, dimension($\ast$), intent(inout)}]{buf, }
+\item[{integer, intent(in)}]{buflen}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceparallel__mod_aad4347770d2f2c6a2dde050379521775}{}\label{namespaceparallel__mod_aad4347770d2f2c6a2dde050379521775}
+
+
+Definition at line 729 of file parallel\+\_\+mod.\+F90.
+
+\index{parallel\+\_\+mod@{parallel\+\_\+mod}!allsumrealreduceparallel@{allsumrealreduceparallel}}
+\index{allsumrealreduceparallel@{allsumrealreduceparallel}!parallel\+\_\+mod@{parallel\+\_\+mod}}
+\subsubsection[{\texorpdfstring{allsumrealreduceparallel(buf, buflen)}{allsumrealreduceparallel(buf, buflen)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public parallel\+\_\+mod\+::allsumrealreduceparallel (
+\begin{DoxyParamCaption}
+\item[{real({\bf dp}), dimension($\ast$), intent(inout)}]{buf, }
+\item[{integer, intent(in)}]{buflen}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceparallel__mod_a5ca93ec5815d199a2bb6e09be6bf5c05}{}\label{namespaceparallel__mod_a5ca93ec5815d199a2bb6e09be6bf5c05}
+
+
+Definition at line 714 of file parallel\+\_\+mod.\+F90.
+
+\index{parallel\+\_\+mod@{parallel\+\_\+mod}!barrierparallel@{barrierparallel}}
+\index{barrierparallel@{barrierparallel}!parallel\+\_\+mod@{parallel\+\_\+mod}}
+\subsubsection[{\texorpdfstring{barrierparallel()}{barrierparallel()}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public parallel\+\_\+mod\+::barrierparallel (
+\begin{DoxyParamCaption}
+{}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceparallel__mod_ae4c6e43e951f4356edb19ba5d2e14919}{}\label{namespaceparallel__mod_ae4c6e43e951f4356edb19ba5d2e14919}
+
+
+Definition at line 196 of file parallel\+\_\+mod.\+F90.
+
+\index{parallel\+\_\+mod@{parallel\+\_\+mod}!bcastparallel@{bcastparallel}}
+\index{bcastparallel@{bcastparallel}!parallel\+\_\+mod@{parallel\+\_\+mod}}
+\subsubsection[{\texorpdfstring{bcastparallel(buf, blen, root)}{bcastparallel(buf, blen, root)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public parallel\+\_\+mod\+::bcastparallel (
+\begin{DoxyParamCaption}
+\item[{character, dimension($\ast$), intent(in)}]{buf, }
+\item[{integer, intent(in)}]{blen, }
+\item[{integer, intent(in)}]{root}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceparallel__mod_a98412b611d147b2a419a47d71c74016b}{}\label{namespaceparallel__mod_a98412b611d147b2a419a47d71c74016b}
+
+
+Definition at line 630 of file parallel\+\_\+mod.\+F90.
+
+\index{parallel\+\_\+mod@{parallel\+\_\+mod}!getmyrank@{getmyrank}}
+\index{getmyrank@{getmyrank}!parallel\+\_\+mod@{parallel\+\_\+mod}}
+\subsubsection[{\texorpdfstring{getmyrank()}{getmyrank()}}]{\setlength{\rightskip}{0pt plus 5cm}integer function, public parallel\+\_\+mod\+::getmyrank (
+\begin{DoxyParamCaption}
+{}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceparallel__mod_ab1410333fe7b7bae8d621c6f0e409ce9}{}\label{namespaceparallel__mod_ab1410333fe7b7bae8d621c6f0e409ce9}
+
+
+Definition at line 99 of file parallel\+\_\+mod.\+F90.
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespaceparallel__mod_ab1410333fe7b7bae8d621c6f0e409ce9_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{parallel\+\_\+mod@{parallel\+\_\+mod}!getnranks@{getnranks}}
+\index{getnranks@{getnranks}!parallel\+\_\+mod@{parallel\+\_\+mod}}
+\subsubsection[{\texorpdfstring{getnranks()}{getnranks()}}]{\setlength{\rightskip}{0pt plus 5cm}integer function, public parallel\+\_\+mod\+::getnranks (
+\begin{DoxyParamCaption}
+{}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceparallel__mod_ad0b0b7176c1d6e22b8bef904e2b9c02e}{}\label{namespaceparallel__mod_ad0b0b7176c1d6e22b8bef904e2b9c02e}
+
+
+Definition at line 88 of file parallel\+\_\+mod.\+F90.
+
+
+
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespaceparallel__mod_ad0b0b7176c1d6e22b8bef904e2b9c02e_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{parallel\+\_\+mod@{parallel\+\_\+mod}!initparallel@{initparallel}}
+\index{initparallel@{initparallel}!parallel\+\_\+mod@{parallel\+\_\+mod}}
+\subsubsection[{\texorpdfstring{initparallel()}{initparallel()}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public parallel\+\_\+mod\+::initparallel (
+\begin{DoxyParamCaption}
+{}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceparallel__mod_aa92d93cd4d8fef9b202baf1bc748cbba}{}\label{namespaceparallel__mod_aa92d93cd4d8fef9b202baf1bc748cbba}
+
+
+Definition at line 127 of file parallel\+\_\+mod.\+F90.
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespaceparallel__mod_aa92d93cd4d8fef9b202baf1bc748cbba_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{parallel\+\_\+mod@{parallel\+\_\+mod}!irecvparallel@{irecvparallel}}
+\index{irecvparallel@{irecvparallel}!parallel\+\_\+mod@{parallel\+\_\+mod}}
+\subsubsection[{\texorpdfstring{irecvparallel(recv\+Buf, recv\+Len, rind)}{irecvparallel(recvBuf, recvLen, rind)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public parallel\+\_\+mod\+::irecvparallel (
+\begin{DoxyParamCaption}
+\item[{real({\bf dp}), dimension($\ast$)}]{recv\+Buf, }
+\item[{integer, intent(in)}]{recv\+Len, }
+\item[{integer}]{rind}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceparallel__mod_a3beeb701e53b07a54ff7899a992a5c18}{}\label{namespaceparallel__mod_a3beeb701e53b07a54ff7899a992a5c18}
+
+
+Definition at line 261 of file parallel\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespaceparallel__mod_a3beeb701e53b07a54ff7899a992a5c18_cgraph}
+\end{center}
+\end{figure}
+
+
+\index{parallel\+\_\+mod@{parallel\+\_\+mod}!isendparallel@{isendparallel}}
+\index{isendparallel@{isendparallel}!parallel\+\_\+mod@{parallel\+\_\+mod}}
+\subsubsection[{\texorpdfstring{isendparallel(send\+Buf, send\+Len, dest)}{isendparallel(sendBuf, sendLen, dest)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public parallel\+\_\+mod\+::isendparallel (
+\begin{DoxyParamCaption}
+\item[{real({\bf dp}), dimension($\ast$), intent(in)}]{send\+Buf, }
+\item[{integer, intent(in)}]{send\+Len, }
+\item[{integer, intent(in)}]{dest}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceparallel__mod_af08964ff2c56e2e3e307ef6c507e5a76}{}\label{namespaceparallel__mod_af08964ff2c56e2e3e307ef6c507e5a76}
+
+
+Definition at line 230 of file parallel\+\_\+mod.\+F90.
+
+\index{parallel\+\_\+mod@{parallel\+\_\+mod}!maxintparallel@{maxintparallel}}
+\index{maxintparallel@{maxintparallel}!parallel\+\_\+mod@{parallel\+\_\+mod}}
+\subsubsection[{\texorpdfstring{maxintparallel(send\+Buf, recv\+Buf, icount)}{maxintparallel(sendBuf, recvBuf, icount)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public parallel\+\_\+mod\+::maxintparallel (
+\begin{DoxyParamCaption}
+\item[{integer, dimension($\ast$), intent(in)}]{send\+Buf, }
+\item[{integer, dimension($\ast$), intent(out)}]{recv\+Buf, }
+\item[{integer, intent(in)}]{icount}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceparallel__mod_a6619888177d06c4be5f25c91cd6d9ea8}{}\label{namespaceparallel__mod_a6619888177d06c4be5f25c91cd6d9ea8}
+
+
+Definition at line 337 of file parallel\+\_\+mod.\+F90.
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespaceparallel__mod_a6619888177d06c4be5f25c91cd6d9ea8_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{parallel\+\_\+mod@{parallel\+\_\+mod}!maxintreduce2@{maxintreduce2}}
+\index{maxintreduce2@{maxintreduce2}!parallel\+\_\+mod@{parallel\+\_\+mod}}
+\subsubsection[{\texorpdfstring{maxintreduce2(value1, value2)}{maxintreduce2(value1, value2)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public parallel\+\_\+mod\+::maxintreduce2 (
+\begin{DoxyParamCaption}
+\item[{integer, intent(inout)}]{value1, }
+\item[{integer, intent(inout)}]{value2}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceparallel__mod_ac9f80a4d7e8e4f728516d4358d35e753}{}\label{namespaceparallel__mod_ac9f80a4d7e8e4f728516d4358d35e753}
+
+
+Definition at line 453 of file parallel\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespaceparallel__mod_ac9f80a4d7e8e4f728516d4358d35e753_cgraph}
+\end{center}
+\end{figure}
+
+
+\index{parallel\+\_\+mod@{parallel\+\_\+mod}!maxrankrealparallel@{maxrankrealparallel}}
+\index{maxrankrealparallel@{maxrankrealparallel}!parallel\+\_\+mod@{parallel\+\_\+mod}}
+\subsubsection[{\texorpdfstring{maxrankrealparallel(send\+Buf, recv\+Buf, icount)}{maxrankrealparallel(sendBuf, recvBuf, icount)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public parallel\+\_\+mod\+::maxrankrealparallel (
+\begin{DoxyParamCaption}
+\item[{type({\bf rankreducedata\+\_\+t}), dimension($\ast$), intent(in)}]{send\+Buf, }
+\item[{type({\bf rankreducedata\+\_\+t}), dimension($\ast$), intent(out)}]{recv\+Buf, }
+\item[{integer, intent(in)}]{icount}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceparallel__mod_a126c82afa29feba047fee694ae25a963}{}\label{namespaceparallel__mod_a126c82afa29feba047fee694ae25a963}
+
+
+Definition at line 607 of file parallel\+\_\+mod.\+F90.
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespaceparallel__mod_a126c82afa29feba047fee694ae25a963_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{parallel\+\_\+mod@{parallel\+\_\+mod}!maxrealparallel@{maxrealparallel}}
+\index{maxrealparallel@{maxrealparallel}!parallel\+\_\+mod@{parallel\+\_\+mod}}
+\subsubsection[{\texorpdfstring{maxrealparallel(send\+Buf, recv\+Buf, icount)}{maxrealparallel(sendBuf, recvBuf, icount)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public parallel\+\_\+mod\+::maxrealparallel (
+\begin{DoxyParamCaption}
+\item[{real({\bf dp}), dimension($\ast$), intent(in)}]{send\+Buf, }
+\item[{real({\bf dp}), dimension($\ast$), intent(out)}]{recv\+Buf, }
+\item[{integer, intent(in)}]{icount}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceparallel__mod_aced54b4e4b2f2105b835270663f6338b}{}\label{namespaceparallel__mod_aced54b4e4b2f2105b835270663f6338b}
+
+
+Definition at line 358 of file parallel\+\_\+mod.\+F90.
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespaceparallel__mod_aced54b4e4b2f2105b835270663f6338b_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{parallel\+\_\+mod@{parallel\+\_\+mod}!maxrealreduce@{maxrealreduce}}
+\index{maxrealreduce@{maxrealreduce}!parallel\+\_\+mod@{parallel\+\_\+mod}}
+\subsubsection[{\texorpdfstring{maxrealreduce(rvalue)}{maxrealreduce(rvalue)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public parallel\+\_\+mod\+::maxrealreduce (
+\begin{DoxyParamCaption}
+\item[{real({\bf dp}), intent(inout)}]{rvalue}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceparallel__mod_a23a25306ab1974224584eeed8da8a118}{}\label{namespaceparallel__mod_a23a25306ab1974224584eeed8da8a118}
+
+
+Definition at line 437 of file parallel\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespaceparallel__mod_a23a25306ab1974224584eeed8da8a118_cgraph}
+\end{center}
+\end{figure}
+
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespaceparallel__mod_a23a25306ab1974224584eeed8da8a118_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{parallel\+\_\+mod@{parallel\+\_\+mod}!minintparallel@{minintparallel}}
+\index{minintparallel@{minintparallel}!parallel\+\_\+mod@{parallel\+\_\+mod}}
+\subsubsection[{\texorpdfstring{minintparallel(send\+Buf, recv\+Buf, icount)}{minintparallel(sendBuf, recvBuf, icount)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public parallel\+\_\+mod\+::minintparallel (
+\begin{DoxyParamCaption}
+\item[{integer, dimension($\ast$), intent(in)}]{send\+Buf, }
+\item[{integer, dimension($\ast$), intent(out)}]{recv\+Buf, }
+\item[{integer, intent(in)}]{icount}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceparallel__mod_a6133f6aa2d993eb84563849b923c44b6}{}\label{namespaceparallel__mod_a6133f6aa2d993eb84563849b923c44b6}
+
+
+Definition at line 379 of file parallel\+\_\+mod.\+F90.
+
+\index{parallel\+\_\+mod@{parallel\+\_\+mod}!minrankrealparallel@{minrankrealparallel}}
+\index{minrankrealparallel@{minrankrealparallel}!parallel\+\_\+mod@{parallel\+\_\+mod}}
+\subsubsection[{\texorpdfstring{minrankrealparallel(send\+Buf, recv\+Buf, icount)}{minrankrealparallel(sendBuf, recvBuf, icount)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public parallel\+\_\+mod\+::minrankrealparallel (
+\begin{DoxyParamCaption}
+\item[{type({\bf rankreducedata\+\_\+t}), dimension($\ast$), intent(in)}]{send\+Buf, }
+\item[{type({\bf rankreducedata\+\_\+t}), dimension($\ast$), intent(out)}]{recv\+Buf, }
+\item[{integer, intent(in)}]{icount}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceparallel__mod_a701c524daad42d89d86c6e1813b093d1}{}\label{namespaceparallel__mod_a701c524daad42d89d86c6e1813b093d1}
+
+
+Definition at line 584 of file parallel\+\_\+mod.\+F90.
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespaceparallel__mod_a701c524daad42d89d86c6e1813b093d1_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{parallel\+\_\+mod@{parallel\+\_\+mod}!minrealparallel@{minrealparallel}}
+\index{minrealparallel@{minrealparallel}!parallel\+\_\+mod@{parallel\+\_\+mod}}
+\subsubsection[{\texorpdfstring{minrealparallel(send\+Buf, recv\+Buf, icount)}{minrealparallel(sendBuf, recvBuf, icount)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public parallel\+\_\+mod\+::minrealparallel (
+\begin{DoxyParamCaption}
+\item[{real({\bf dp}), dimension($\ast$), intent(in)}]{send\+Buf, }
+\item[{real({\bf dp}), dimension($\ast$), intent(out)}]{recv\+Buf, }
+\item[{integer, intent(in)}]{icount}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceparallel__mod_a101b75fcbb12e00f429ea3bbcf885618}{}\label{namespaceparallel__mod_a101b75fcbb12e00f429ea3bbcf885618}
+
+
+Definition at line 400 of file parallel\+\_\+mod.\+F90.
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespaceparallel__mod_a101b75fcbb12e00f429ea3bbcf885618_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{parallel\+\_\+mod@{parallel\+\_\+mod}!minrealreduce@{minrealreduce}}
+\index{minrealreduce@{minrealreduce}!parallel\+\_\+mod@{parallel\+\_\+mod}}
+\subsubsection[{\texorpdfstring{minrealreduce(rvalue)}{minrealreduce(rvalue)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public parallel\+\_\+mod\+::minrealreduce (
+\begin{DoxyParamCaption}
+\item[{real({\bf dp}), intent(inout)}]{rvalue}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceparallel__mod_a55d8964061a707b82714622e6e9b78fe}{}\label{namespaceparallel__mod_a55d8964061a707b82714622e6e9b78fe}
+
+
+Definition at line 421 of file parallel\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespaceparallel__mod_a55d8964061a707b82714622e6e9b78fe_cgraph}
+\end{center}
+\end{figure}
+
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespaceparallel__mod_a55d8964061a707b82714622e6e9b78fe_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{parallel\+\_\+mod@{parallel\+\_\+mod}!printrank@{printrank}}
+\index{printrank@{printrank}!parallel\+\_\+mod@{parallel\+\_\+mod}}
+\subsubsection[{\texorpdfstring{printrank()}{printrank()}}]{\setlength{\rightskip}{0pt plus 5cm}integer function, public parallel\+\_\+mod\+::printrank (
+\begin{DoxyParamCaption}
+{}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceparallel__mod_ade1ad2d5361d42d4fc449382900a2b8a}{}\label{namespaceparallel__mod_ade1ad2d5361d42d4fc449382900a2b8a}
+
+
+Definition at line 111 of file parallel\+\_\+mod.\+F90.
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespaceparallel__mod_ade1ad2d5361d42d4fc449382900a2b8a_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{parallel\+\_\+mod@{parallel\+\_\+mod}!recvparallel@{recvparallel}}
+\index{recvparallel@{recvparallel}!parallel\+\_\+mod@{parallel\+\_\+mod}}
+\subsubsection[{\texorpdfstring{recvparallel(recv\+Buf, recv\+Len)}{recvparallel(recvBuf, recvLen)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public parallel\+\_\+mod\+::recvparallel (
+\begin{DoxyParamCaption}
+\item[{real({\bf dp}), dimension($\ast$)}]{recv\+Buf, }
+\item[{integer, intent(in)}]{recv\+Len}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceparallel__mod_ac9a19d9fa776c88ead2433614e900a70}{}\label{namespaceparallel__mod_ac9a19d9fa776c88ead2433614e900a70}
+
+
+Definition at line 279 of file parallel\+\_\+mod.\+F90.
+
+\index{parallel\+\_\+mod@{parallel\+\_\+mod}!saverequest@{saverequest}}
+\index{saverequest@{saverequest}!parallel\+\_\+mod@{parallel\+\_\+mod}}
+\subsubsection[{\texorpdfstring{saverequest(irequest)}{saverequest(irequest)}}]{\setlength{\rightskip}{0pt plus 5cm}integer function parallel\+\_\+mod\+::saverequest (
+\begin{DoxyParamCaption}
+\item[{integer, intent(in)}]{irequest}
+\end{DoxyParamCaption}
+)\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{namespaceparallel__mod_a8ef0075918cb008a40ddfaa7b422bad4}{}\label{namespaceparallel__mod_a8ef0075918cb008a40ddfaa7b422bad4}
+
+
+Definition at line 170 of file parallel\+\_\+mod.\+F90.
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespaceparallel__mod_a8ef0075918cb008a40ddfaa7b422bad4_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{parallel\+\_\+mod@{parallel\+\_\+mod}!sendparallel@{sendparallel}}
+\index{sendparallel@{sendparallel}!parallel\+\_\+mod@{parallel\+\_\+mod}}
+\subsubsection[{\texorpdfstring{sendparallel(send\+Buf, send\+Len, dest)}{sendparallel(sendBuf, sendLen, dest)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public parallel\+\_\+mod\+::sendparallel (
+\begin{DoxyParamCaption}
+\item[{real({\bf dp}), dimension($\ast$), intent(in)}]{send\+Buf, }
+\item[{integer, intent(in)}]{send\+Len, }
+\item[{integer, intent(in)}]{dest}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceparallel__mod_a141846783e856ce1da430dfb4412bbe6}{}\label{namespaceparallel__mod_a141846783e856ce1da430dfb4412bbe6}
+
+
+Definition at line 246 of file parallel\+\_\+mod.\+F90.
+
+\index{parallel\+\_\+mod@{parallel\+\_\+mod}!sendreceiveparallel@{sendreceiveparallel}}
+\index{sendreceiveparallel@{sendreceiveparallel}!parallel\+\_\+mod@{parallel\+\_\+mod}}
+\subsubsection[{\texorpdfstring{sendreceiveparallel(send\+Buf, send\+Len, dest, recv\+Buf, recv\+Len, source, nreceived)}{sendreceiveparallel(sendBuf, sendLen, dest, recvBuf, recvLen, source, nreceived)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public parallel\+\_\+mod\+::sendreceiveparallel (
+\begin{DoxyParamCaption}
+\item[{real({\bf dp}), dimension($\ast$), intent(in)}]{send\+Buf, }
+\item[{integer, intent(in)}]{send\+Len, }
+\item[{integer, intent(in)}]{dest, }
+\item[{real({\bf dp}), dimension($\ast$), intent(out)}]{recv\+Buf, }
+\item[{integer, intent(in)}]{recv\+Len, }
+\item[{integer, intent(in)}]{source, }
+\item[{integer, intent(out)}]{nreceived}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceparallel__mod_a0c03f5c9281c120e9353f79c1ff93223}{}\label{namespaceparallel__mod_a0c03f5c9281c120e9353f79c1ff93223}
+
+
+Definition at line 207 of file parallel\+\_\+mod.\+F90.
+
+\index{parallel\+\_\+mod@{parallel\+\_\+mod}!shutdownparallel@{shutdownparallel}}
+\index{shutdownparallel@{shutdownparallel}!parallel\+\_\+mod@{parallel\+\_\+mod}}
+\subsubsection[{\texorpdfstring{shutdownparallel()}{shutdownparallel()}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public parallel\+\_\+mod\+::shutdownparallel (
+\begin{DoxyParamCaption}
+{}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceparallel__mod_ad420dd9b1a42f7de8966ddbf2d8a9015}{}\label{namespaceparallel__mod_ad420dd9b1a42f7de8966ddbf2d8a9015}
+
+
+Definition at line 154 of file parallel\+\_\+mod.\+F90.
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespaceparallel__mod_ad420dd9b1a42f7de8966ddbf2d8a9015_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{parallel\+\_\+mod@{parallel\+\_\+mod}!sumintparallel@{sumintparallel}}
+\index{sumintparallel@{sumintparallel}!parallel\+\_\+mod@{parallel\+\_\+mod}}
+\subsubsection[{\texorpdfstring{sumintparallel(send\+Buf, recv\+Buf, icount)}{sumintparallel(sendBuf, recvBuf, icount)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public parallel\+\_\+mod\+::sumintparallel (
+\begin{DoxyParamCaption}
+\item[{integer, dimension($\ast$), intent(in)}]{send\+Buf, }
+\item[{integer, dimension($\ast$)}]{recv\+Buf, }
+\item[{integer, intent(in)}]{icount}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceparallel__mod_a9299206355ed08d0932381bf787edaa6}{}\label{namespaceparallel__mod_a9299206355ed08d0932381bf787edaa6}
+
+
+Definition at line 295 of file parallel\+\_\+mod.\+F90.
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespaceparallel__mod_a9299206355ed08d0932381bf787edaa6_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{parallel\+\_\+mod@{parallel\+\_\+mod}!sumintreduce2@{sumintreduce2}}
+\index{sumintreduce2@{sumintreduce2}!parallel\+\_\+mod@{parallel\+\_\+mod}}
+\subsubsection[{\texorpdfstring{sumintreduce2(value1, value2)}{sumintreduce2(value1, value2)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public parallel\+\_\+mod\+::sumintreduce2 (
+\begin{DoxyParamCaption}
+\item[{integer, intent(inout)}]{value1, }
+\item[{integer, intent(inout)}]{value2}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceparallel__mod_ac92272d69e3abba8596d59dd09e8a8c4}{}\label{namespaceparallel__mod_ac92272d69e3abba8596d59dd09e8a8c4}
+
+
+Definition at line 471 of file parallel\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespaceparallel__mod_ac92272d69e3abba8596d59dd09e8a8c4_cgraph}
+\end{center}
+\end{figure}
+
+
+\index{parallel\+\_\+mod@{parallel\+\_\+mod}!sumintreducen@{sumintreducen}}
+\index{sumintreducen@{sumintreducen}!parallel\+\_\+mod@{parallel\+\_\+mod}}
+\subsubsection[{\texorpdfstring{sumintreducen(value\+Vec, N)}{sumintreducen(valueVec, N)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public parallel\+\_\+mod\+::sumintreducen (
+\begin{DoxyParamCaption}
+\item[{integer, dimension(n), intent(inout)}]{value\+Vec, }
+\item[{integer, intent(in)}]{N}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceparallel__mod_a34f2ab90fef4dc6114f5f3940e9097e5}{}\label{namespaceparallel__mod_a34f2ab90fef4dc6114f5f3940e9097e5}
+
+
+Definition at line 564 of file parallel\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespaceparallel__mod_a34f2ab90fef4dc6114f5f3940e9097e5_cgraph}
+\end{center}
+\end{figure}
+
+
+\index{parallel\+\_\+mod@{parallel\+\_\+mod}!sumrealparallel@{sumrealparallel}}
+\index{sumrealparallel@{sumrealparallel}!parallel\+\_\+mod@{parallel\+\_\+mod}}
+\subsubsection[{\texorpdfstring{sumrealparallel(send\+Buf, recv\+Buf, icount)}{sumrealparallel(sendBuf, recvBuf, icount)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public parallel\+\_\+mod\+::sumrealparallel (
+\begin{DoxyParamCaption}
+\item[{real({\bf dp}), dimension($\ast$), intent(in)}]{send\+Buf, }
+\item[{real({\bf dp}), dimension($\ast$), intent(out)}]{recv\+Buf, }
+\item[{integer, intent(in)}]{icount}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceparallel__mod_a14799b0c47c49a6ca10058d9e59ac1b3}{}\label{namespaceparallel__mod_a14799b0c47c49a6ca10058d9e59ac1b3}
+
+
+Definition at line 316 of file parallel\+\_\+mod.\+F90.
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespaceparallel__mod_a14799b0c47c49a6ca10058d9e59ac1b3_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{parallel\+\_\+mod@{parallel\+\_\+mod}!sumrealreduce@{sumrealreduce}}
+\index{sumrealreduce@{sumrealreduce}!parallel\+\_\+mod@{parallel\+\_\+mod}}
+\subsubsection[{\texorpdfstring{sumrealreduce(value1)}{sumrealreduce(value1)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public parallel\+\_\+mod\+::sumrealreduce (
+\begin{DoxyParamCaption}
+\item[{real({\bf dp}), intent(inout)}]{value1}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceparallel__mod_adb835d299cbf0b72c99b9f32069258ba}{}\label{namespaceparallel__mod_adb835d299cbf0b72c99b9f32069258ba}
+
+
+Definition at line 489 of file parallel\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespaceparallel__mod_adb835d299cbf0b72c99b9f32069258ba_cgraph}
+\end{center}
+\end{figure}
+
+
+\index{parallel\+\_\+mod@{parallel\+\_\+mod}!sumrealreduce2@{sumrealreduce2}}
+\index{sumrealreduce2@{sumrealreduce2}!parallel\+\_\+mod@{parallel\+\_\+mod}}
+\subsubsection[{\texorpdfstring{sumrealreduce2(value1, value2)}{sumrealreduce2(value1, value2)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public parallel\+\_\+mod\+::sumrealreduce2 (
+\begin{DoxyParamCaption}
+\item[{real({\bf dp}), intent(inout)}]{value1, }
+\item[{real({\bf dp}), intent(inout)}]{value2}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceparallel__mod_a503d12aba87843a8b112d278ad332c36}{}\label{namespaceparallel__mod_a503d12aba87843a8b112d278ad332c36}
+
+
+Definition at line 505 of file parallel\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespaceparallel__mod_a503d12aba87843a8b112d278ad332c36_cgraph}
+\end{center}
+\end{figure}
+
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespaceparallel__mod_a503d12aba87843a8b112d278ad332c36_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{parallel\+\_\+mod@{parallel\+\_\+mod}!sumrealreduce3@{sumrealreduce3}}
+\index{sumrealreduce3@{sumrealreduce3}!parallel\+\_\+mod@{parallel\+\_\+mod}}
+\subsubsection[{\texorpdfstring{sumrealreduce3(value1, value2, value3)}{sumrealreduce3(value1, value2, value3)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public parallel\+\_\+mod\+::sumrealreduce3 (
+\begin{DoxyParamCaption}
+\item[{real({\bf dp}), intent(inout)}]{value1, }
+\item[{real({\bf dp}), intent(inout)}]{value2, }
+\item[{real({\bf dp}), intent(inout)}]{value3}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceparallel__mod_aef08d8533daf3be1d3647be8fba92149}{}\label{namespaceparallel__mod_aef08d8533daf3be1d3647be8fba92149}
+
+
+Definition at line 523 of file parallel\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespaceparallel__mod_aef08d8533daf3be1d3647be8fba92149_cgraph}
+\end{center}
+\end{figure}
+
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespaceparallel__mod_aef08d8533daf3be1d3647be8fba92149_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{parallel\+\_\+mod@{parallel\+\_\+mod}!sumrealreducen@{sumrealreducen}}
+\index{sumrealreducen@{sumrealreducen}!parallel\+\_\+mod@{parallel\+\_\+mod}}
+\subsubsection[{\texorpdfstring{sumrealreducen(value\+Vec, N)}{sumrealreducen(valueVec, N)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public parallel\+\_\+mod\+::sumrealreducen (
+\begin{DoxyParamCaption}
+\item[{real({\bf dp}), dimension(n), intent(inout)}]{value\+Vec, }
+\item[{integer, intent(in)}]{N}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceparallel__mod_a6d65a4ff0977e31e15b4576f6528279a}{}\label{namespaceparallel__mod_a6d65a4ff0977e31e15b4576f6528279a}
+
+
+Definition at line 543 of file parallel\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespaceparallel__mod_a6d65a4ff0977e31e15b4576f6528279a_cgraph}
+\end{center}
+\end{figure}
+
+
+\index{parallel\+\_\+mod@{parallel\+\_\+mod}!wait@{wait}}
+\index{wait@{wait}!parallel\+\_\+mod@{parallel\+\_\+mod}}
+\subsubsection[{\texorpdfstring{wait()}{wait()}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public parallel\+\_\+mod\+::wait (
+\begin{DoxyParamCaption}
+{}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceparallel__mod_a09e51c57ee93118433ad152142ecddd9}{}\label{namespaceparallel__mod_a09e51c57ee93118433ad152142ecddd9}
+
+
+Definition at line 758 of file parallel\+\_\+mod.\+F90.
+
+
+
+\subsection{Variable Documentation}
+\index{parallel\+\_\+mod@{parallel\+\_\+mod}!dp@{dp}}
+\index{dp@{dp}!parallel\+\_\+mod@{parallel\+\_\+mod}}
+\subsubsection[{\texorpdfstring{dp}{dp}}]{\setlength{\rightskip}{0pt plus 5cm}integer, parameter parallel\+\_\+mod\+::dp = kind(1.\+0d0)\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{namespaceparallel__mod_a926801b5cd669fd3aa82063f4b4ab43c}{}\label{namespaceparallel__mod_a926801b5cd669fd3aa82063f4b4ab43c}
+
+
+Definition at line 26 of file parallel\+\_\+mod.\+F90.
+
+\index{parallel\+\_\+mod@{parallel\+\_\+mod}!ierr@{ierr}}
+\index{ierr@{ierr}!parallel\+\_\+mod@{parallel\+\_\+mod}}
+\subsubsection[{\texorpdfstring{ierr}{ierr}}]{\setlength{\rightskip}{0pt plus 5cm}integer parallel\+\_\+mod\+::ierr\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{namespaceparallel__mod_af8dea574260b5f988e8a67451f8694d7}{}\label{namespaceparallel__mod_af8dea574260b5f988e8a67451f8694d7}
+
+
+Definition at line 29 of file parallel\+\_\+mod.\+F90.
+
+\index{parallel\+\_\+mod@{parallel\+\_\+mod}!myrank@{myrank}}
+\index{myrank@{myrank}!parallel\+\_\+mod@{parallel\+\_\+mod}}
+\subsubsection[{\texorpdfstring{myrank}{myrank}}]{\setlength{\rightskip}{0pt plus 5cm}integer parallel\+\_\+mod\+::myrank\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{namespaceparallel__mod_a4c0aea26c22b81e398be90dc268957ea}{}\label{namespaceparallel__mod_a4c0aea26c22b81e398be90dc268957ea}
+
+
+Definition at line 28 of file parallel\+\_\+mod.\+F90.
+
+\index{parallel\+\_\+mod@{parallel\+\_\+mod}!nranks@{nranks}}
+\index{nranks@{nranks}!parallel\+\_\+mod@{parallel\+\_\+mod}}
+\subsubsection[{\texorpdfstring{nranks}{nranks}}]{\setlength{\rightskip}{0pt plus 5cm}integer parallel\+\_\+mod\+::nranks\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{namespaceparallel__mod_accdca1b761789bfdfceb54482921264a}{}\label{namespaceparallel__mod_accdca1b761789bfdfceb54482921264a}
+
+
+Definition at line 28 of file parallel\+\_\+mod.\+F90.
+
+\index{parallel\+\_\+mod@{parallel\+\_\+mod}!reqcount@{reqcount}}
+\index{reqcount@{reqcount}!parallel\+\_\+mod@{parallel\+\_\+mod}}
+\subsubsection[{\texorpdfstring{reqcount}{reqcount}}]{\setlength{\rightskip}{0pt plus 5cm}integer parallel\+\_\+mod\+::reqcount\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{namespaceparallel__mod_a961ce8e3f6399db77515bd5e9c66b1c4}{}\label{namespaceparallel__mod_a961ce8e3f6399db77515bd5e9c66b1c4}
+
+
+Definition at line 29 of file parallel\+\_\+mod.\+F90.
+
+\index{parallel\+\_\+mod@{parallel\+\_\+mod}!requestlist@{requestlist}}
+\index{requestlist@{requestlist}!parallel\+\_\+mod@{parallel\+\_\+mod}}
+\subsubsection[{\texorpdfstring{requestlist}{requestlist}}]{\setlength{\rightskip}{0pt plus 5cm}integer, dimension(\+:), allocatable parallel\+\_\+mod\+::requestlist\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{namespaceparallel__mod_ad8100ac8f925d7b6a44fa32d9111837d}{}\label{namespaceparallel__mod_ad8100ac8f925d7b6a44fa32d9111837d}
+
+
+Definition at line 30 of file parallel\+\_\+mod.\+F90.
+
+\index{parallel\+\_\+mod@{parallel\+\_\+mod}!rused@{rused}}
+\index{rused@{rused}!parallel\+\_\+mod@{parallel\+\_\+mod}}
+\subsubsection[{\texorpdfstring{rused}{rused}}]{\setlength{\rightskip}{0pt plus 5cm}integer, dimension(\+:), allocatable parallel\+\_\+mod\+::rused\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{namespaceparallel__mod_ae4d5ff1e5dff7fcbe23237f364318ab8}{}\label{namespaceparallel__mod_ae4d5ff1e5dff7fcbe23237f364318ab8}
+
+
+Definition at line 30 of file parallel\+\_\+mod.\+F90.
+

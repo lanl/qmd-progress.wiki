@@ -1,0 +1,361 @@
+\hypertarget{structgraph__mod_1_1graph__partitioning__t}{}\section{graph\+\_\+mod\+:\+:graph\+\_\+partitioning\+\_\+t Type Reference}
+\label{structgraph__mod_1_1graph__partitioning__t}\index{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}}
+
+
+Trace per iteration.  
+
+
+
+
+Collaboration diagram for graph\+\_\+mod\+:\+:graph\+\_\+partitioning\+\_\+t\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=235pt]{structgraph__mod_1_1graph__partitioning__t__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+character(len=100) \hyperlink{structgraph__mod_1_1graph__partitioning__t_a645319e4f72198a071b44e06ea1526d2}{pname}
+\begin{DoxyCompactList}\small\item\em Partition name. \end{DoxyCompactList}\item 
+integer \hyperlink{structgraph__mod_1_1graph__partitioning__t_a0f5fb60086edbf7ac874a627dccdb068}{myrank}
+\begin{DoxyCompactList}\small\item\em Local processor. \end{DoxyCompactList}\item 
+integer \hyperlink{structgraph__mod_1_1graph__partitioning__t_a94ca1fd9a8cf0d43b8a8f0dc8bce3129}{totalprocs}
+\begin{DoxyCompactList}\small\item\em Number of processors. \end{DoxyCompactList}\item 
+integer \hyperlink{structgraph__mod_1_1graph__partitioning__t_aae773b355997b386feb2a963b2a75c99}{totalparts}
+\begin{DoxyCompactList}\small\item\em Total number of global partitions. \end{DoxyCompactList}\item 
+integer \hyperlink{structgraph__mod_1_1graph__partitioning__t_aab8ca6bb68f877943b286ad8881f7385}{totalnodes}
+\begin{DoxyCompactList}\small\item\em Total number of global groups, nodes (or matrix rows) \end{DoxyCompactList}\item 
+integer \hyperlink{structgraph__mod_1_1graph__partitioning__t_a21e68ac01f0c7ff60630a3fc607d7c6a}{totalnodes2}
+\begin{DoxyCompactList}\small\item\em Total number of global nodes (or matrix rows) \end{DoxyCompactList}\item 
+integer \hyperlink{structgraph__mod_1_1graph__partitioning__t_ab519ae5facc4dfcfc6f373ff2e175bec}{globalpartmin}
+\begin{DoxyCompactList}\small\item\em Minimum global part number. \end{DoxyCompactList}\item 
+integer \hyperlink{structgraph__mod_1_1graph__partitioning__t_af8b7b839ca068f7035e2263c1cd4ad3d}{globalpartmax}
+\begin{DoxyCompactList}\small\item\em Maximum global part number. \end{DoxyCompactList}\item 
+integer \hyperlink{structgraph__mod_1_1graph__partitioning__t_afed5c007c3272af0332005a1b6dc5199}{globalpartextent}
+\begin{DoxyCompactList}\small\item\em Total global parts. \end{DoxyCompactList}\item 
+integer, dimension(\+:), allocatable \hyperlink{structgraph__mod_1_1graph__partitioning__t_a81cd212affa3bcc400beb4c41ea25988}{localpartmin}
+\begin{DoxyCompactList}\small\item\em Minimum part per processor. \end{DoxyCompactList}\item 
+integer, dimension(\+:), allocatable \hyperlink{structgraph__mod_1_1graph__partitioning__t_ad78f35bec9f90972fd606ddeb8ed242d}{localpartmax}
+\begin{DoxyCompactList}\small\item\em Maximum part per processor. \end{DoxyCompactList}\item 
+integer, dimension(\+:), allocatable \hyperlink{structgraph__mod_1_1graph__partitioning__t_ab137ed51df94bfa63dce4ef61f28ef2e}{localpartextent}
+\begin{DoxyCompactList}\small\item\em Number of parts per processor. \end{DoxyCompactList}\item 
+integer, dimension(\+:), allocatable \hyperlink{structgraph__mod_1_1graph__partitioning__t_a9ad4cbaca3a42e950a226d243d3ba57c}{order}
+\begin{DoxyCompactList}\small\item\em Original ordering if required. \end{DoxyCompactList}\item 
+integer, dimension(\+:), allocatable \hyperlink{structgraph__mod_1_1graph__partitioning__t_a11640225b071af4985b4ad6323588e78}{reorder}
+\begin{DoxyCompactList}\small\item\em Reordering if required. \end{DoxyCompactList}\item 
+integer \hyperlink{structgraph__mod_1_1graph__partitioning__t_a54c5adb8eff5f6568ebae801c45a1aba}{nparts}
+\begin{DoxyCompactList}\small\item\em Total number of local partitions. \end{DoxyCompactList}\item 
+integer, dimension(\+:), allocatable \hyperlink{structgraph__mod_1_1graph__partitioning__t_af3733f027f4f07506501b092e5eb9018}{nnodesinpart}
+\begin{DoxyCompactList}\small\item\em Number of nodes in each local partition. \end{DoxyCompactList}\item 
+integer, dimension(\+:), allocatable \hyperlink{structgraph__mod_1_1graph__partitioning__t_a2879a061d7d3cb280307349abee8043b}{nnodesinpartall}
+\begin{DoxyCompactList}\small\item\em Number of nodes in each partition. \end{DoxyCompactList}\item 
+integer, dimension(100) \hyperlink{structgraph__mod_1_1graph__partitioning__t_af5d1add7eb6c3838175c830d952a7929}{pp}
+\begin{DoxyCompactList}\small\item\em Sequence for S\+P2. \end{DoxyCompactList}\item 
+integer \hyperlink{structgraph__mod_1_1graph__partitioning__t_acebdaec4ba7794e61b7ec0107b7430c2}{maxiter}
+\begin{DoxyCompactList}\small\item\em Number of S\+P2 iterations. \end{DoxyCompactList}\item 
+real(\hyperlink{namespacegraph__mod_a38e701fb9dec951ca5186030e5231086}{dp}) \hyperlink{structgraph__mod_1_1graph__partitioning__t_adad2a725143f6375e106a2887b1399f9}{ehomo}
+\begin{DoxyCompactList}\small\item\em Homo value. \end{DoxyCompactList}\item 
+real(\hyperlink{namespacegraph__mod_a38e701fb9dec951ca5186030e5231086}{dp}) \hyperlink{structgraph__mod_1_1graph__partitioning__t_a3041d8419984225138d795281a12f777}{elumo}
+\begin{DoxyCompactList}\small\item\em Lumo value. \end{DoxyCompactList}\item 
+real(\hyperlink{namespacegraph__mod_a38e701fb9dec951ca5186030e5231086}{dp}) \hyperlink{structgraph__mod_1_1graph__partitioning__t_aee2a1609816cff4f11308cbfda0849f9}{mineval}
+\begin{DoxyCompactList}\small\item\em Min eval for normalize. \end{DoxyCompactList}\item 
+real(\hyperlink{namespacegraph__mod_a38e701fb9dec951ca5186030e5231086}{dp}) \hyperlink{structgraph__mod_1_1graph__partitioning__t_a7a22357b8b6439b194b56dfc0d51b453}{maxeval}
+\begin{DoxyCompactList}\small\item\em Max eval for normalize. \end{DoxyCompactList}\item 
+real(\hyperlink{namespacegraph__mod_a38e701fb9dec951ca5186030e5231086}{dp}), dimension(100) \hyperlink{structgraph__mod_1_1graph__partitioning__t_a05d3506d21f2d326e2cfa19ee6da36dc}{vv}
+\begin{DoxyCompactList}\small\item\em Trace per iteration. \end{DoxyCompactList}\item 
+type(\hyperlink{structgraph__mod_1_1subgraph__t}{subgraph\+\_\+t}), dimension(\+:), allocatable \hyperlink{structgraph__mod_1_1graph__partitioning__t_a7dd2da75619965f24e5baa6b7fb6de3c}{sgraph}
+\begin{DoxyCompactList}\small\item\em Subgraph details. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Trace per iteration. 
+
+Graph partitioning type 
+
+Definition at line 57 of file graph\+\_\+mod.\+F90.
+
+
+
+\subsection{Member Data Documentation}
+\index{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}!ehomo@{ehomo}}
+\index{ehomo@{ehomo}!graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}}
+\subsubsection[{\texorpdfstring{ehomo}{ehomo}}]{\setlength{\rightskip}{0pt plus 5cm}real({\bf dp}) graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t\+::ehomo\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{structgraph__mod_1_1graph__partitioning__t_adad2a725143f6375e106a2887b1399f9}{}\label{structgraph__mod_1_1graph__partitioning__t_adad2a725143f6375e106a2887b1399f9}
+
+
+Homo value. 
+
+
+
+Definition at line 117 of file graph\+\_\+mod.\+F90.
+
+\index{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}!elumo@{elumo}}
+\index{elumo@{elumo}!graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}}
+\subsubsection[{\texorpdfstring{elumo}{elumo}}]{\setlength{\rightskip}{0pt plus 5cm}real({\bf dp}) graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t\+::elumo\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{structgraph__mod_1_1graph__partitioning__t_a3041d8419984225138d795281a12f777}{}\label{structgraph__mod_1_1graph__partitioning__t_a3041d8419984225138d795281a12f777}
+
+
+Lumo value. 
+
+
+
+Definition at line 120 of file graph\+\_\+mod.\+F90.
+
+\index{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}!globalpartextent@{globalpartextent}}
+\index{globalpartextent@{globalpartextent}!graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}}
+\subsubsection[{\texorpdfstring{globalpartextent}{globalpartextent}}]{\setlength{\rightskip}{0pt plus 5cm}integer graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t\+::globalpartextent\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{structgraph__mod_1_1graph__partitioning__t_afed5c007c3272af0332005a1b6dc5199}{}\label{structgraph__mod_1_1graph__partitioning__t_afed5c007c3272af0332005a1b6dc5199}
+
+
+Total global parts. 
+
+
+
+Definition at line 84 of file graph\+\_\+mod.\+F90.
+
+\index{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}!globalpartmax@{globalpartmax}}
+\index{globalpartmax@{globalpartmax}!graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}}
+\subsubsection[{\texorpdfstring{globalpartmax}{globalpartmax}}]{\setlength{\rightskip}{0pt plus 5cm}integer graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t\+::globalpartmax\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{structgraph__mod_1_1graph__partitioning__t_af8b7b839ca068f7035e2263c1cd4ad3d}{}\label{structgraph__mod_1_1graph__partitioning__t_af8b7b839ca068f7035e2263c1cd4ad3d}
+
+
+Maximum global part number. 
+
+
+
+Definition at line 81 of file graph\+\_\+mod.\+F90.
+
+\index{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}!globalpartmin@{globalpartmin}}
+\index{globalpartmin@{globalpartmin}!graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}}
+\subsubsection[{\texorpdfstring{globalpartmin}{globalpartmin}}]{\setlength{\rightskip}{0pt plus 5cm}integer graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t\+::globalpartmin\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{structgraph__mod_1_1graph__partitioning__t_ab519ae5facc4dfcfc6f373ff2e175bec}{}\label{structgraph__mod_1_1graph__partitioning__t_ab519ae5facc4dfcfc6f373ff2e175bec}
+
+
+Minimum global part number. 
+
+
+
+Definition at line 78 of file graph\+\_\+mod.\+F90.
+
+\index{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}!localpartextent@{localpartextent}}
+\index{localpartextent@{localpartextent}!graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}}
+\subsubsection[{\texorpdfstring{localpartextent}{localpartextent}}]{\setlength{\rightskip}{0pt plus 5cm}integer, dimension(\+:), allocatable graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t\+::localpartextent\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{structgraph__mod_1_1graph__partitioning__t_ab137ed51df94bfa63dce4ef61f28ef2e}{}\label{structgraph__mod_1_1graph__partitioning__t_ab137ed51df94bfa63dce4ef61f28ef2e}
+
+
+Number of parts per processor. 
+
+
+
+Definition at line 93 of file graph\+\_\+mod.\+F90.
+
+\index{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}!localpartmax@{localpartmax}}
+\index{localpartmax@{localpartmax}!graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}}
+\subsubsection[{\texorpdfstring{localpartmax}{localpartmax}}]{\setlength{\rightskip}{0pt plus 5cm}integer, dimension(\+:), allocatable graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t\+::localpartmax\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{structgraph__mod_1_1graph__partitioning__t_ad78f35bec9f90972fd606ddeb8ed242d}{}\label{structgraph__mod_1_1graph__partitioning__t_ad78f35bec9f90972fd606ddeb8ed242d}
+
+
+Maximum part per processor. 
+
+
+
+Definition at line 90 of file graph\+\_\+mod.\+F90.
+
+\index{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}!localpartmin@{localpartmin}}
+\index{localpartmin@{localpartmin}!graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}}
+\subsubsection[{\texorpdfstring{localpartmin}{localpartmin}}]{\setlength{\rightskip}{0pt plus 5cm}integer, dimension(\+:), allocatable graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t\+::localpartmin\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{structgraph__mod_1_1graph__partitioning__t_a81cd212affa3bcc400beb4c41ea25988}{}\label{structgraph__mod_1_1graph__partitioning__t_a81cd212affa3bcc400beb4c41ea25988}
+
+
+Minimum part per processor. 
+
+
+
+Definition at line 87 of file graph\+\_\+mod.\+F90.
+
+\index{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}!maxeval@{maxeval}}
+\index{maxeval@{maxeval}!graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}}
+\subsubsection[{\texorpdfstring{maxeval}{maxeval}}]{\setlength{\rightskip}{0pt plus 5cm}real({\bf dp}) graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t\+::maxeval\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{structgraph__mod_1_1graph__partitioning__t_a7a22357b8b6439b194b56dfc0d51b453}{}\label{structgraph__mod_1_1graph__partitioning__t_a7a22357b8b6439b194b56dfc0d51b453}
+
+
+Max eval for normalize. 
+
+
+
+Definition at line 126 of file graph\+\_\+mod.\+F90.
+
+\index{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}!maxiter@{maxiter}}
+\index{maxiter@{maxiter}!graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}}
+\subsubsection[{\texorpdfstring{maxiter}{maxiter}}]{\setlength{\rightskip}{0pt plus 5cm}integer graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t\+::maxiter\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{structgraph__mod_1_1graph__partitioning__t_acebdaec4ba7794e61b7ec0107b7430c2}{}\label{structgraph__mod_1_1graph__partitioning__t_acebdaec4ba7794e61b7ec0107b7430c2}
+
+
+Number of S\+P2 iterations. 
+
+
+
+Definition at line 114 of file graph\+\_\+mod.\+F90.
+
+\index{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}!mineval@{mineval}}
+\index{mineval@{mineval}!graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}}
+\subsubsection[{\texorpdfstring{mineval}{mineval}}]{\setlength{\rightskip}{0pt plus 5cm}real({\bf dp}) graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t\+::mineval\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{structgraph__mod_1_1graph__partitioning__t_aee2a1609816cff4f11308cbfda0849f9}{}\label{structgraph__mod_1_1graph__partitioning__t_aee2a1609816cff4f11308cbfda0849f9}
+
+
+Min eval for normalize. 
+
+
+
+Definition at line 123 of file graph\+\_\+mod.\+F90.
+
+\index{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}!myrank@{myrank}}
+\index{myrank@{myrank}!graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}}
+\subsubsection[{\texorpdfstring{myrank}{myrank}}]{\setlength{\rightskip}{0pt plus 5cm}integer graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t\+::myrank\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{structgraph__mod_1_1graph__partitioning__t_a0f5fb60086edbf7ac874a627dccdb068}{}\label{structgraph__mod_1_1graph__partitioning__t_a0f5fb60086edbf7ac874a627dccdb068}
+
+
+Local processor. 
+
+
+
+Definition at line 63 of file graph\+\_\+mod.\+F90.
+
+\index{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}!nnodesinpart@{nnodesinpart}}
+\index{nnodesinpart@{nnodesinpart}!graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}}
+\subsubsection[{\texorpdfstring{nnodesinpart}{nnodesinpart}}]{\setlength{\rightskip}{0pt plus 5cm}integer, dimension(\+:), allocatable graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t\+::nnodesinpart\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{structgraph__mod_1_1graph__partitioning__t_af3733f027f4f07506501b092e5eb9018}{}\label{structgraph__mod_1_1graph__partitioning__t_af3733f027f4f07506501b092e5eb9018}
+
+
+Number of nodes in each local partition. 
+
+
+
+Definition at line 105 of file graph\+\_\+mod.\+F90.
+
+\index{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}!nnodesinpartall@{nnodesinpartall}}
+\index{nnodesinpartall@{nnodesinpartall}!graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}}
+\subsubsection[{\texorpdfstring{nnodesinpartall}{nnodesinpartall}}]{\setlength{\rightskip}{0pt plus 5cm}integer, dimension(\+:), allocatable graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t\+::nnodesinpartall\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{structgraph__mod_1_1graph__partitioning__t_a2879a061d7d3cb280307349abee8043b}{}\label{structgraph__mod_1_1graph__partitioning__t_a2879a061d7d3cb280307349abee8043b}
+
+
+Number of nodes in each partition. 
+
+
+
+Definition at line 108 of file graph\+\_\+mod.\+F90.
+
+\index{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}!nparts@{nparts}}
+\index{nparts@{nparts}!graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}}
+\subsubsection[{\texorpdfstring{nparts}{nparts}}]{\setlength{\rightskip}{0pt plus 5cm}integer graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t\+::nparts\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{structgraph__mod_1_1graph__partitioning__t_a54c5adb8eff5f6568ebae801c45a1aba}{}\label{structgraph__mod_1_1graph__partitioning__t_a54c5adb8eff5f6568ebae801c45a1aba}
+
+
+Total number of local partitions. 
+
+
+
+Definition at line 102 of file graph\+\_\+mod.\+F90.
+
+\index{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}!order@{order}}
+\index{order@{order}!graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}}
+\subsubsection[{\texorpdfstring{order}{order}}]{\setlength{\rightskip}{0pt plus 5cm}integer, dimension(\+:), allocatable graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t\+::order\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{structgraph__mod_1_1graph__partitioning__t_a9ad4cbaca3a42e950a226d243d3ba57c}{}\label{structgraph__mod_1_1graph__partitioning__t_a9ad4cbaca3a42e950a226d243d3ba57c}
+
+
+Original ordering if required. 
+
+
+
+Definition at line 96 of file graph\+\_\+mod.\+F90.
+
+\index{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}!pname@{pname}}
+\index{pname@{pname}!graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}}
+\subsubsection[{\texorpdfstring{pname}{pname}}]{\setlength{\rightskip}{0pt plus 5cm}character(len=100) graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t\+::pname\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{structgraph__mod_1_1graph__partitioning__t_a645319e4f72198a071b44e06ea1526d2}{}\label{structgraph__mod_1_1graph__partitioning__t_a645319e4f72198a071b44e06ea1526d2}
+
+
+Partition name. 
+
+
+
+Definition at line 60 of file graph\+\_\+mod.\+F90.
+
+\index{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}!pp@{pp}}
+\index{pp@{pp}!graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}}
+\subsubsection[{\texorpdfstring{pp}{pp}}]{\setlength{\rightskip}{0pt plus 5cm}integer, dimension(100) graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t\+::pp\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{structgraph__mod_1_1graph__partitioning__t_af5d1add7eb6c3838175c830d952a7929}{}\label{structgraph__mod_1_1graph__partitioning__t_af5d1add7eb6c3838175c830d952a7929}
+
+
+Sequence for S\+P2. 
+
+
+
+Definition at line 111 of file graph\+\_\+mod.\+F90.
+
+\index{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}!reorder@{reorder}}
+\index{reorder@{reorder}!graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}}
+\subsubsection[{\texorpdfstring{reorder}{reorder}}]{\setlength{\rightskip}{0pt plus 5cm}integer, dimension(\+:), allocatable graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t\+::reorder\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{structgraph__mod_1_1graph__partitioning__t_a11640225b071af4985b4ad6323588e78}{}\label{structgraph__mod_1_1graph__partitioning__t_a11640225b071af4985b4ad6323588e78}
+
+
+Reordering if required. 
+
+
+
+Definition at line 99 of file graph\+\_\+mod.\+F90.
+
+\index{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}!sgraph@{sgraph}}
+\index{sgraph@{sgraph}!graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}}
+\subsubsection[{\texorpdfstring{sgraph}{sgraph}}]{\setlength{\rightskip}{0pt plus 5cm}type ({\bf subgraph\+\_\+t}), dimension(\+:), allocatable graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t\+::sgraph\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{structgraph__mod_1_1graph__partitioning__t_a7dd2da75619965f24e5baa6b7fb6de3c}{}\label{structgraph__mod_1_1graph__partitioning__t_a7dd2da75619965f24e5baa6b7fb6de3c}
+
+
+Subgraph details. 
+
+
+
+Definition at line 132 of file graph\+\_\+mod.\+F90.
+
+\index{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}!totalnodes@{totalnodes}}
+\index{totalnodes@{totalnodes}!graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}}
+\subsubsection[{\texorpdfstring{totalnodes}{totalnodes}}]{\setlength{\rightskip}{0pt plus 5cm}integer graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t\+::totalnodes\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{structgraph__mod_1_1graph__partitioning__t_aab8ca6bb68f877943b286ad8881f7385}{}\label{structgraph__mod_1_1graph__partitioning__t_aab8ca6bb68f877943b286ad8881f7385}
+
+
+Total number of global groups, nodes (or matrix rows) 
+
+
+
+Definition at line 72 of file graph\+\_\+mod.\+F90.
+
+\index{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}!totalnodes2@{totalnodes2}}
+\index{totalnodes2@{totalnodes2}!graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}}
+\subsubsection[{\texorpdfstring{totalnodes2}{totalnodes2}}]{\setlength{\rightskip}{0pt plus 5cm}integer graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t\+::totalnodes2\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{structgraph__mod_1_1graph__partitioning__t_a21e68ac01f0c7ff60630a3fc607d7c6a}{}\label{structgraph__mod_1_1graph__partitioning__t_a21e68ac01f0c7ff60630a3fc607d7c6a}
+
+
+Total number of global nodes (or matrix rows) 
+
+
+
+Definition at line 75 of file graph\+\_\+mod.\+F90.
+
+\index{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}!totalparts@{totalparts}}
+\index{totalparts@{totalparts}!graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}}
+\subsubsection[{\texorpdfstring{totalparts}{totalparts}}]{\setlength{\rightskip}{0pt plus 5cm}integer graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t\+::totalparts\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{structgraph__mod_1_1graph__partitioning__t_aae773b355997b386feb2a963b2a75c99}{}\label{structgraph__mod_1_1graph__partitioning__t_aae773b355997b386feb2a963b2a75c99}
+
+
+Total number of global partitions. 
+
+
+
+Definition at line 69 of file graph\+\_\+mod.\+F90.
+
+\index{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}!totalprocs@{totalprocs}}
+\index{totalprocs@{totalprocs}!graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}}
+\subsubsection[{\texorpdfstring{totalprocs}{totalprocs}}]{\setlength{\rightskip}{0pt plus 5cm}integer graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t\+::totalprocs\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{structgraph__mod_1_1graph__partitioning__t_a94ca1fd9a8cf0d43b8a8f0dc8bce3129}{}\label{structgraph__mod_1_1graph__partitioning__t_a94ca1fd9a8cf0d43b8a8f0dc8bce3129}
+
+
+Number of processors. 
+
+
+
+Definition at line 66 of file graph\+\_\+mod.\+F90.
+
+\index{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}!vv@{vv}}
+\index{vv@{vv}!graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t@{graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t}}
+\subsubsection[{\texorpdfstring{vv}{vv}}]{\setlength{\rightskip}{0pt plus 5cm}real({\bf dp}), dimension(100) graph\+\_\+mod\+::graph\+\_\+partitioning\+\_\+t\+::vv\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{structgraph__mod_1_1graph__partitioning__t_a05d3506d21f2d326e2cfa19ee6da36dc}{}\label{structgraph__mod_1_1graph__partitioning__t_a05d3506d21f2d326e2cfa19ee6da36dc}
+
+
+Trace per iteration. 
+
+
+
+Definition at line 129 of file graph\+\_\+mod.\+F90.
+
+
+
+The documentation for this type was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+/home/christian/qmd-\/progress/src/\hyperlink{graph__mod_8F90}{graph\+\_\+mod.\+F90}\end{DoxyCompactItemize}

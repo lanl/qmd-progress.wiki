@@ -1,0 +1,44 @@
+\hypertarget{structtbparams__latte__mod_1_1intpairs__type}{}\section{tbparams\+\_\+latte\+\_\+mod\+:\+:intpairs\+\_\+type Type Reference}
+\label{structtbparams__latte__mod_1_1intpairs__type}\index{tbparams\+\_\+latte\+\_\+mod\+::intpairs\+\_\+type@{tbparams\+\_\+latte\+\_\+mod\+::intpairs\+\_\+type}}
+
+
+Type to store the Integral paramenters for every pair. This type will store all the possible pair bond integrals Allocation\+: If int\+Pairs is of type int\+Pairs\+\_\+type, then.  
+
+
+\subsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+real(\hyperlink{namespacetbparams__latte__mod_a1e3e7df5b4913ed16035bc990c926298}{dp}), dimension(\+:,\+:), allocatable \hyperlink{structtbparams__latte__mod_1_1intpairs__type_ad3971c675bf355e76179cbcf64051069}{intparams}
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Type to store the Integral paramenters for every pair. This type will store all the possible pair bond integrals Allocation\+: If int\+Pairs is of type int\+Pairs\+\_\+type, then. 
+
+\begin{DoxyVerb}intPairs(nsp,nsp) \end{DoxyVerb}
+ and for any particular pair of species i,j then\+: \begin{DoxyVerb}intPairs(i,j)%intParams(maxparams,maxint) \end{DoxyVerb}
+ Where maxint is the maximum number of diferent integral\textquotesingle{}s kind.
+\begin{DoxyItemize}
+\item Up to now there are only a total of four integral kinds\+: sss,sps,pps and ppp.
+\item Example\+: If we want to know the parameter number 10 for the integral pps of the pair i,j we can do\+: \begin{DoxyVerb}intPairs(i,j)%intParams(10,3)  
+\end{DoxyVerb}
+
+\end{DoxyItemize}
+
+Definition at line 97 of file tbparams\+\_\+latte\+\_\+mod.\+F90.
+
+
+
+\subsection{Member Data Documentation}
+\index{tbparams\+\_\+latte\+\_\+mod\+::intpairs\+\_\+type@{tbparams\+\_\+latte\+\_\+mod\+::intpairs\+\_\+type}!intparams@{intparams}}
+\index{intparams@{intparams}!tbparams\+\_\+latte\+\_\+mod\+::intpairs\+\_\+type@{tbparams\+\_\+latte\+\_\+mod\+::intpairs\+\_\+type}}
+\subsubsection[{\texorpdfstring{intparams}{intparams}}]{\setlength{\rightskip}{0pt plus 5cm}real({\bf dp}), dimension(\+:,\+:), allocatable tbparams\+\_\+latte\+\_\+mod\+::intpairs\+\_\+type\+::intparams}\hypertarget{structtbparams__latte__mod_1_1intpairs__type_ad3971c675bf355e76179cbcf64051069}{}\label{structtbparams__latte__mod_1_1intpairs__type_ad3971c675bf355e76179cbcf64051069}
+
+
+Definition at line 98 of file tbparams\+\_\+latte\+\_\+mod.\+F90.
+
+
+
+The documentation for this type was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+/home/christian/qmd-\/progress/src/latte\+\_\+mods/\hyperlink{tbparams__latte__mod_8F90}{tbparams\+\_\+latte\+\_\+mod.\+F90}\end{DoxyCompactItemize}

@@ -1,0 +1,19 @@
+\hypertarget{dos__mod_8F90}{}\section{/home/christian/qmd-\/progress/src/dos\+\_\+mod.F90 File Reference}
+\label{dos__mod_8F90}\index{/home/christian/qmd-\/progress/src/dos\+\_\+mod.\+F90@{/home/christian/qmd-\/progress/src/dos\+\_\+mod.\+F90}}
+\subsection*{Modules}
+\begin{DoxyCompactItemize}
+\item 
+module \hyperlink{namespacedos__mod}{dos\+\_\+mod}
+\begin{DoxyCompactList}\small\item\em A module to compute the Density of state (D\+OS) and l\+D\+OS. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\subsection*{Functions/\+Subroutines}
+\begin{DoxyCompactItemize}
+\item 
+subroutine, public \hyperlink{namespacedos__mod_a5e39850070711dd1ef3c3eb0f322f036}{dos\+\_\+mod\+::write\+\_\+tdos} (eigenvals, gamma, npts, emin, emax, filename)
+\begin{DoxyCompactList}\small\item\em Writes the total D\+OS into a file. $ DOS(\epsilon) = \sum_k L(\epsilon - \epsilon_k) $ Where $ \int_{-\infty}^{\infty} DOS(\epsilon) = Nstates $. \end{DoxyCompactList}\item 
+real(dp) function \hyperlink{namespacedos__mod_a4a61e2e4bbc0b92b718c6cd62c93590b}{dos\+\_\+mod\+::lorentz} (energy, eigenvals, loads, Gamma)
+\begin{DoxyCompactList}\small\item\em Lorentzian Function. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\subsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+integer, parameter \hyperlink{namespacedos__mod_aa281313ff99bf9330799e0dd85d5ab3f}{dos\+\_\+mod\+::dp} = kind(1.\+0d0)
+\end{DoxyCompactItemize}

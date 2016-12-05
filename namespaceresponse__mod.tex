@@ -1,0 +1,360 @@
+\hypertarget{namespaceresponse__mod}{}\section{response\+\_\+mod Module Reference}
+\label{namespaceresponse__mod}\index{response\+\_\+mod@{response\+\_\+mod}}
+
+
+Module to compute the response and related quantities.  
+
+
+\subsection*{Data Types}
+\begin{DoxyCompactItemize}
+\item 
+type \hyperlink{structresponse__mod_1_1respdata__type}{respdata\+\_\+type}
+\end{DoxyCompactItemize}
+\subsection*{Functions/\+Subroutines}
+\begin{DoxyCompactItemize}
+\item 
+subroutine, public \hyperlink{namespaceresponse__mod_ad1d74fe843d3205cdf707b35bf30b5a8}{parse\+\_\+response} (Resp\+Data, filename)
+\begin{DoxyCompactList}\small\item\em The parser for the response calculation. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespaceresponse__mod_a24d7bee689c3b50cc928168020b00520}{compute\+\_\+dipole} (charges, coordinate, dipole\+Moment, factor, verbose)
+\begin{DoxyCompactList}\small\item\em To compute the dipole moment of the system. The units of the dipole moment are determined by the units of the coordinates and charges that are given. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespaceresponse__mod_a2e1cfc2fb2e8b6b5dd1e1e711e45948b}{compute\+\_\+polarizability} (resp\+\_\+bml, pert\+\_\+bml, polarizability, factor, verbose)
+\begin{DoxyCompactList}\small\item\em To compute the polarizability of the system. The units of the directional polarizability are determined by the unis of the perturbation and Hamiltonian. This equation can be found in \cite{Weber2005} equation 4a. Note that in equation 4a of the reference there is a 2 that acount for the double occupancy which is not present in this case cause the density matrix construction is done by taking the occupancy into account. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespaceresponse__mod_a47f28b5621fc830654dd36e95fe86a1b}{pert\+\_\+from\+\_\+file} (pert\+\_\+bml, norb)
+\begin{DoxyCompactList}\small\item\em Read perturbation from file. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespaceresponse__mod_a6b7dbfe8d9fc20c2f30eb3f7e6a09ec6}{compute\+\_\+response\+\_\+rs} (ham\+\_\+bml, pert\+\_\+bml, resp\+\_\+bml, lambda, bndfil, threshold, verbose)
+\begin{DoxyCompactList}\small\item\em Computes the first order response density matrix using Rayleigh Schrodinger Pertrubations theory The transformation hereby performed are\+: \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespaceresponse__mod_aab5a897902f41d7d385b7dfd21c53535}{compute\+\_\+response\+\_\+fd} (ham\+\_\+bml, pert\+\_\+bml, resp\+\_\+bml, delta, bndfil, threshold, verbose)
+\begin{DoxyCompactList}\small\item\em Computes the first order response density matrix using Finite Differences. The transformation hereby performed are\+: \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespaceresponse__mod_aa3177af3ec7766fd94ea7b529b319b5a}{pert\+\_\+constant\+\_\+field} (field, intensity, coordinate, lambda, pert\+\_\+bml, threshold, spindex, norbi, verbose, over\+\_\+bml)
+\begin{DoxyCompactList}\small\item\em Apply a constant field perturbation through the dipole moment operator ( $ \hat{\mu} = e \hat{\textbf{r}} $). In the matrix representation, this is\+: $ H^{(1)} = \lambda \frac{1}{2}(\,S \, e \textbf{r} \cdot \textbf{E} + \, e \textbf{r} \cdot \textbf{E}S) $. The symmetrization is done in order to preserve the Hermiticity of H. In this case the whole system will be affected by the field. In a latter version we will add the possibility of applying this field to a region of the system. In this implemetation $ e= 1 $ and units can be transformed by using the parameter $ \lambda $. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespaceresponse__mod_a2874210ef42e757492b7cd47feff462e}{compute\+\_\+response\+\_\+sp2} (ham\+\_\+bml, pert\+\_\+bml, resp\+\_\+bml, rho\+\_\+bml, lambda, bndfil, minsp2iter, maxsp2iter, sp2conv, idemtol, threshold, verbose)
+\begin{DoxyCompactList}\small\item\em Finds the first order response matrix from a Hamiltonian matrix. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\subsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+integer, parameter \hyperlink{namespaceresponse__mod_a5cd69fc4666f27078202793f365b14cb}{dp} = kind(1.\+0d0)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Module to compute the response and related quantities. 
+
+\begin{DoxyRefDesc}{Todo}
+\item[\hyperlink{todo__todo000005}{Todo}]Add the response scf 
+
+Change name response\+\_\+\+S\+P2 to dm\+\_\+prt\+\_\+response 
+
+Change name response\+\_\+rs to rs\+\_\+prt\+\_\+response More information about the teory can be found at \cite{Niklasson2005} and Niklasson2015 \end{DoxyRefDesc}
+
+
+\subsection{Function/\+Subroutine Documentation}
+\index{response\+\_\+mod@{response\+\_\+mod}!compute\+\_\+dipole@{compute\+\_\+dipole}}
+\index{compute\+\_\+dipole@{compute\+\_\+dipole}!response\+\_\+mod@{response\+\_\+mod}}
+\subsubsection[{\texorpdfstring{compute\+\_\+dipole(charges, coordinate, dipole\+Moment, factor, verbose)}{compute_dipole(charges, coordinate, dipoleMoment, factor, verbose)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public response\+\_\+mod\+::compute\+\_\+dipole (
+\begin{DoxyParamCaption}
+\item[{real({\bf dp}), dimension(\+:), intent(in)}]{charges, }
+\item[{real({\bf dp}), dimension(\+:,\+:), intent(in)}]{coordinate, }
+\item[{real({\bf dp}), dimension(3), intent(inout)}]{dipole\+Moment, }
+\item[{real({\bf dp}), intent(in)}]{factor, }
+\item[{integer}]{verbose}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceresponse__mod_a24d7bee689c3b50cc928168020b00520}{}\label{namespaceresponse__mod_a24d7bee689c3b50cc928168020b00520}
+
+
+To compute the dipole moment of the system. The units of the dipole moment are determined by the units of the coordinates and charges that are given. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em charges} & Charges on each atomic position. \\
+\hline
+{\em coordinate} & Coordinates of the atoms. \\
+\hline
+{\em nats} & Number of atoms. \\
+\hline
+{\em dipole\+Moment} & Dipole moment vector. \\
+\hline
+{\em factor} & Unit conversion factor (use 1.\+0 is no conversion is requiered). \\
+\hline
+{\em verbose} & To give different verbosity levels. If coordinates are in $ \AA $ and charges are in fractions of electron, then transformation ea2debye form L\+A\+T\+TE lib can be used to change units to Debye. \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 113 of file response\+\_\+mod.\+F90.
+
+\index{response\+\_\+mod@{response\+\_\+mod}!compute\+\_\+polarizability@{compute\+\_\+polarizability}}
+\index{compute\+\_\+polarizability@{compute\+\_\+polarizability}!response\+\_\+mod@{response\+\_\+mod}}
+\subsubsection[{\texorpdfstring{compute\+\_\+polarizability(resp\+\_\+bml, pert\+\_\+bml, polarizability, factor, verbose)}{compute_polarizability(resp_bml, pert_bml, polarizability, factor, verbose)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public response\+\_\+mod\+::compute\+\_\+polarizability (
+\begin{DoxyParamCaption}
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(in)}]{resp\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(in)}]{pert\+\_\+bml, }
+\item[{real({\bf dp}), intent(inout)}]{polarizability, }
+\item[{real({\bf dp}), intent(in)}]{factor, }
+\item[{integer}]{verbose}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceresponse__mod_a2e1cfc2fb2e8b6b5dd1e1e711e45948b}{}\label{namespaceresponse__mod_a2e1cfc2fb2e8b6b5dd1e1e711e45948b}
+
+
+To compute the polarizability of the system. The units of the directional polarizability are determined by the unis of the perturbation and Hamiltonian. This equation can be found in \cite{Weber2005} equation 4a. Note that in equation 4a of the reference there is a 2 that acount for the double occupancy which is not present in this case cause the density matrix construction is done by taking the occupancy into account. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em charges} & Charges on each atomic position. \\
+\hline
+{\em coordinate} & Coordinates of the atoms. \\
+\hline
+{\em nats} & Number of atoms. \\
+\hline
+{\em dipole\+Moment} & Dipole moment vector. \\
+\hline
+{\em factor} & Unit conversion factor (use 1.\+0 is no conversion is requiered). \\
+\hline
+{\em verbose} & To give different verbosity levels. If coordinates are in $ \AA $ and charges are in fractions of electron, then transformation ea2debye form L\+A\+T\+TE lib can be used to change units to Debye. \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 157 of file response\+\_\+mod.\+F90.
+
+\index{response\+\_\+mod@{response\+\_\+mod}!compute\+\_\+response\+\_\+fd@{compute\+\_\+response\+\_\+fd}}
+\index{compute\+\_\+response\+\_\+fd@{compute\+\_\+response\+\_\+fd}!response\+\_\+mod@{response\+\_\+mod}}
+\subsubsection[{\texorpdfstring{compute\+\_\+response\+\_\+fd(ham\+\_\+bml, pert\+\_\+bml, resp\+\_\+bml, delta, bndfil, threshold, verbose)}{compute_response_fd(ham_bml, pert_bml, resp_bml, delta, bndfil, threshold, verbose)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public response\+\_\+mod\+::compute\+\_\+response\+\_\+fd (
+\begin{DoxyParamCaption}
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(in)}]{ham\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(in)}]{pert\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(inout)}]{resp\+\_\+bml, }
+\item[{real({\bf dp})}]{delta, }
+\item[{real({\bf dp}), intent(in)}]{bndfil, }
+\item[{real({\bf dp}), intent(in)}]{threshold, }
+\item[{integer}]{verbose}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceresponse__mod_aab5a897902f41d7d385b7dfd21c53535}{}\label{namespaceresponse__mod_aab5a897902f41d7d385b7dfd21c53535}
+
+
+Computes the first order response density matrix using Finite Differences. The transformation hereby performed are\+: 
+
+
+\begin{DoxyItemize}
+\item $ H^+ = H^{(0)} + \delta H^{(1)} $
+\item $ H^- = H^{(0)} - \delta H^{(1)} $
+\item $ \rho^+ = f(H^+) $
+\item $ \rho^- = f(H^-) $
+\item $ \rho^{(1)} = (\rho^+ - \rho^-)/(2\delta) $. Where f denotes the Fermi function (construction of the density matrix) 
+\begin{DoxyParams}{Parameters}
+{\em ham\+\_\+bml} & Hamiltonian in bml format ( $ H^{(0)} $). \\
+\hline
+{\em pert\+\_\+bml} & Perturbation in bml format ( $ H^{(1)} $). \\
+\hline
+{\em resp\+\_\+bml} & First order response to the perturbation ( $ \rho^{(1)} $). \\
+\hline
+{\em bndfil} & Filing factor. \\
+\hline
+{\em threshold} & Threshold value for matrix elements. \\
+\hline
+{\em verbose} & Different levels of verbosity. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyWarning}{Warning}
+This works only for the orthogonalized form of ham\+\_\+bml. 
+
+The response must be in the orthogonalized form. 
+\end{DoxyWarning}
+
+\end{DoxyItemize}
+
+Definition at line 355 of file response\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=345pt]{namespaceresponse__mod_aab5a897902f41d7d385b7dfd21c53535_cgraph}
+\end{center}
+\end{figure}
+
+
+\index{response\+\_\+mod@{response\+\_\+mod}!compute\+\_\+response\+\_\+rs@{compute\+\_\+response\+\_\+rs}}
+\index{compute\+\_\+response\+\_\+rs@{compute\+\_\+response\+\_\+rs}!response\+\_\+mod@{response\+\_\+mod}}
+\subsubsection[{\texorpdfstring{compute\+\_\+response\+\_\+rs(ham\+\_\+bml, pert\+\_\+bml, resp\+\_\+bml, lambda, bndfil, threshold, verbose)}{compute_response_rs(ham_bml, pert_bml, resp_bml, lambda, bndfil, threshold, verbose)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public response\+\_\+mod\+::compute\+\_\+response\+\_\+rs (
+\begin{DoxyParamCaption}
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(in)}]{ham\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(in)}]{pert\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(inout)}]{resp\+\_\+bml, }
+\item[{real({\bf dp})}]{lambda, }
+\item[{real({\bf dp}), intent(in)}]{bndfil, }
+\item[{real({\bf dp}), intent(in)}]{threshold, }
+\item[{integer}]{verbose}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceresponse__mod_a6b7dbfe8d9fc20c2f30eb3f7e6a09ec6}{}\label{namespaceresponse__mod_a6b7dbfe8d9fc20c2f30eb3f7e6a09ec6}
+
+
+Computes the first order response density matrix using Rayleigh Schrodinger Pertrubations theory The transformation hereby performed are\+: 
+
+
+\begin{DoxyItemize}
+\item $ V = C^{\dagger} H^{(1)} C $
+\item $ \tilde{V}_{ij} = \frac{V_{ij}}{\epsilon_j - \epsilon_i} $, with $ \tilde{V}_{ii} = 0 \, \forall i $.
+\item $ C^{(1)} = C \tilde{V} $
+\item And finally\+: $ \rho^{(1)} = Cf(C^{(1)})^{\dagger} + C^{(1)}fC^{\dagger}$ 
+\begin{DoxyParams}{Parameters}
+{\em ham\+\_\+bml} & Hamiltonian in bml format ( $ H^{(0)} $). \\
+\hline
+{\em pert\+\_\+bml} & Perturbation in bml format ( $ H^{(1)} $). \\
+\hline
+{\em resp\+\_\+bml} & First order response to the perturbation ( $ \rho^{(1)} $). \\
+\hline
+{\em bndfil} & Filing factor. \\
+\hline
+{\em threshold} & Threshold value for matrix elements. \\
+\hline
+{\em verbose} & Different levels of verbosity. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyWarning}{Warning}
+This works only for the orthogonalized form of ham\+\_\+bml. 
+
+The response must be in the orthogonalized form. 
+\end{DoxyWarning}
+
+\end{DoxyItemize}
+
+Definition at line 225 of file response\+\_\+mod.\+F90.
+
+\index{response\+\_\+mod@{response\+\_\+mod}!compute\+\_\+response\+\_\+sp2@{compute\+\_\+response\+\_\+sp2}}
+\index{compute\+\_\+response\+\_\+sp2@{compute\+\_\+response\+\_\+sp2}!response\+\_\+mod@{response\+\_\+mod}}
+\subsubsection[{\texorpdfstring{compute\+\_\+response\+\_\+sp2(ham\+\_\+bml, pert\+\_\+bml, resp\+\_\+bml, rho\+\_\+bml, lambda, bndfil, minsp2iter, maxsp2iter, sp2conv, idemtol, threshold, verbose)}{compute_response_sp2(ham_bml, pert_bml, resp_bml, rho_bml, lambda, bndfil, minsp2iter, maxsp2iter, sp2conv, idemtol, threshold, verbose)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public response\+\_\+mod\+::compute\+\_\+response\+\_\+sp2 (
+\begin{DoxyParamCaption}
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(in)}]{ham\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(in)}]{pert\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(inout)}]{resp\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(inout)}]{rho\+\_\+bml, }
+\item[{real({\bf dp})}]{lambda, }
+\item[{real({\bf dp}), intent(in)}]{bndfil, }
+\item[{integer, intent(in)}]{minsp2iter, }
+\item[{integer, intent(in)}]{maxsp2iter, }
+\item[{character(len=$\ast$), intent(in)}]{sp2conv, }
+\item[{real({\bf dp}), intent(in)}]{idemtol, }
+\item[{real({\bf dp}), intent(in)}]{threshold, }
+\item[{integer}]{verbose}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceresponse__mod_a2874210ef42e757492b7cd47feff462e}{}\label{namespaceresponse__mod_a2874210ef42e757492b7cd47feff462e}
+
+
+Finds the first order response matrix from a Hamiltonian matrix. 
+
+
+
+Definition at line 490 of file response\+\_\+mod.\+F90.
+
+\index{response\+\_\+mod@{response\+\_\+mod}!parse\+\_\+response@{parse\+\_\+response}}
+\index{parse\+\_\+response@{parse\+\_\+response}!response\+\_\+mod@{response\+\_\+mod}}
+\subsubsection[{\texorpdfstring{parse\+\_\+response(\+Resp\+Data, filename)}{parse_response(RespData, filename)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public response\+\_\+mod\+::parse\+\_\+response (
+\begin{DoxyParamCaption}
+\item[{type({\bf respdata\+\_\+type})}]{Resp\+Data, }
+\item[{character(len=$\ast$)}]{filename}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceresponse__mod_ad1d74fe843d3205cdf707b35bf30b5a8}{}\label{namespaceresponse__mod_ad1d74fe843d3205cdf707b35bf30b5a8}
+
+
+The parser for the response calculation. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em Resp\+Data} & Response data type. \\
+\hline
+{\em filename} & Name of the file to parse. \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 42 of file response\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespaceresponse__mod_ad1d74fe843d3205cdf707b35bf30b5a8_cgraph}
+\end{center}
+\end{figure}
+
+
+\index{response\+\_\+mod@{response\+\_\+mod}!pert\+\_\+constant\+\_\+field@{pert\+\_\+constant\+\_\+field}}
+\index{pert\+\_\+constant\+\_\+field@{pert\+\_\+constant\+\_\+field}!response\+\_\+mod@{response\+\_\+mod}}
+\subsubsection[{\texorpdfstring{pert\+\_\+constant\+\_\+field(field, intensity, coordinate, lambda, pert\+\_\+bml, threshold, spindex, norbi, verbose, over\+\_\+bml)}{pert_constant_field(field, intensity, coordinate, lambda, pert_bml, threshold, spindex, norbi, verbose, over_bml)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public response\+\_\+mod\+::pert\+\_\+constant\+\_\+field (
+\begin{DoxyParamCaption}
+\item[{real({\bf dp}), dimension(3), intent(in)}]{field, }
+\item[{real({\bf dp})}]{intensity, }
+\item[{real({\bf dp}), dimension(\+:,\+:), intent(in)}]{coordinate, }
+\item[{real({\bf dp})}]{lambda, }
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(inout)}]{pert\+\_\+bml, }
+\item[{real({\bf dp})}]{threshold, }
+\item[{integer, dimension(\+:), intent(in)}]{spindex, }
+\item[{integer, dimension(\+:), intent(in)}]{norbi, }
+\item[{integer, intent(in)}]{verbose, }
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(in), optional}]{over\+\_\+bml}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceresponse__mod_aa3177af3ec7766fd94ea7b529b319b5a}{}\label{namespaceresponse__mod_aa3177af3ec7766fd94ea7b529b319b5a}
+
+
+Apply a constant field perturbation through the dipole moment operator ( $ \hat{\mu} = e \hat{\textbf{r}} $). In the matrix representation, this is\+: $ H^{(1)} = \lambda \frac{1}{2}(\,S \, e \textbf{r} \cdot \textbf{E} + \, e \textbf{r} \cdot \textbf{E}S) $. The symmetrization is done in order to preserve the Hermiticity of H. In this case the whole system will be affected by the field. In a latter version we will add the possibility of applying this field to a region of the system. In this implemetation $ e= 1 $ and units can be transformed by using the parameter $ \lambda $. 
+
+\begin{DoxyNote}{Note}
+If the Hamiltonian is already in the orthogonalized form, then parameter over\+\_\+bml can be omitted. 
+\end{DoxyNote}
+
+\begin{DoxyParams}{Parameters}
+{\em field} & Direction of the applied field ( $ \hat{\textbf{E}} $). \\
+\hline
+{\em intensity} & Intensity of the field ( $ ||\textbf{E}|| $).. \\
+\hline
+{\em coordinate} & Coordinates of the system ( $ \textbf{r}$). \\
+\hline
+{\em lambda} & Constant to premultiply the perturbation ( $ \lambda$). \\
+\hline
+{\em pert\+\_\+bml} & Perturbation in bml format ( $ H^{(1)} $). \\
+\hline
+{\em threshold} & Threshold value for bml format matrices. \\
+\hline
+{\em norbi} & Number of orbitals for each atomic site. \\
+\hline
+{\em verbose} & Different levels of verbosity. \\
+\hline
+{\em over\+\_\+bml} & It has to be present for a nonorthogonal representation ( $ S $). \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 421 of file response\+\_\+mod.\+F90.
+
+\index{response\+\_\+mod@{response\+\_\+mod}!pert\+\_\+from\+\_\+file@{pert\+\_\+from\+\_\+file}}
+\index{pert\+\_\+from\+\_\+file@{pert\+\_\+from\+\_\+file}!response\+\_\+mod@{response\+\_\+mod}}
+\subsubsection[{\texorpdfstring{pert\+\_\+from\+\_\+file(pert\+\_\+bml, norb)}{pert_from_file(pert_bml, norb)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public response\+\_\+mod\+::pert\+\_\+from\+\_\+file (
+\begin{DoxyParamCaption}
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(inout)}]{pert\+\_\+bml, }
+\item[{integer}]{norb}
+\end{DoxyParamCaption}
+)}\hypertarget{namespaceresponse__mod_a47f28b5621fc830654dd36e95fe86a1b}{}\label{namespaceresponse__mod_a47f28b5621fc830654dd36e95fe86a1b}
+
+
+Read perturbation from file. 
+
+\begin{DoxyRefDesc}{Todo}
+\item[\hyperlink{todo__todo000006}{Todo}]Add read perturbation from file \end{DoxyRefDesc}
+
+
+Definition at line 183 of file response\+\_\+mod.\+F90.
+
+
+
+\subsection{Variable Documentation}
+\index{response\+\_\+mod@{response\+\_\+mod}!dp@{dp}}
+\index{dp@{dp}!response\+\_\+mod@{response\+\_\+mod}}
+\subsubsection[{\texorpdfstring{dp}{dp}}]{\setlength{\rightskip}{0pt plus 5cm}integer, parameter response\+\_\+mod\+::dp = kind(1.\+0d0)\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{namespaceresponse__mod_a5cd69fc4666f27078202793f365b14cb}{}\label{namespaceresponse__mod_a5cd69fc4666f27078202793f365b14cb}
+
+
+Definition at line 17 of file response\+\_\+mod.\+F90.
+

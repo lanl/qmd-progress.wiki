@@ -1,0 +1,153 @@
+\hypertarget{namespacemd__latte__mod}{}\section{md\+\_\+latte\+\_\+mod Module Reference}
+\label{namespacemd__latte__mod}\index{md\+\_\+latte\+\_\+mod@{md\+\_\+latte\+\_\+mod}}
+
+
+Molecular dynamics module.  
+
+
+\subsection*{Data Types}
+\begin{DoxyCompactItemize}
+\item 
+type \hyperlink{structmd__latte__mod_1_1md__type}{md\+\_\+type}
+\begin{DoxyCompactList}\small\item\em General md type. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\subsection*{Functions/\+Subroutines}
+\begin{DoxyCompactItemize}
+\item 
+subroutine, public \hyperlink{namespacemd__latte__mod_a95359c236cf2c905492e434456bbbd2e}{parse\+\_\+md} (md, filename)
+\begin{DoxyCompactList}\small\item\em The parser for md solver. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacemd__latte__mod_adcfda7e13717a0a3817a7897a3130621}{halfverlet} (mass, F\+T\+OT, timestep, VX, VY, VZ)
+\begin{DoxyCompactList}\small\item\em Half Verlet integration. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacemd__latte__mod_ac9498e4a850c320357ff07f5a6d779f2}{updatecoords} (origin, lattice\+\_\+vector, timestep, VX, VY, VZ, coordinate)
+\begin{DoxyCompactList}\small\item\em Update atomic positions. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\subsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+integer, parameter \hyperlink{namespacemd__latte__mod_a072df9da05323945372adf7f2c5bb813}{dp} = kind(1.\+0d0)
+\item 
+real(\hyperlink{namespacemd__latte__mod_a072df9da05323945372adf7f2c5bb813}{dp}), parameter \hyperlink{namespacemd__latte__mod_a510ba9ee35dbd2ef5f7fa93a613ecbc1}{f2v} = 0.\+01602176487\+\_\+dp/1.\+660548782\+\_\+dp
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Molecular dynamics module. 
+
+This module will be used to perform operations related with MD. 
+
+\subsection{Function/\+Subroutine Documentation}
+\index{md\+\_\+latte\+\_\+mod@{md\+\_\+latte\+\_\+mod}!halfverlet@{halfverlet}}
+\index{halfverlet@{halfverlet}!md\+\_\+latte\+\_\+mod@{md\+\_\+latte\+\_\+mod}}
+\subsubsection[{\texorpdfstring{halfverlet(mass, F\+T\+O\+T, timestep, V\+X, V\+Y, V\+Z)}{halfverlet(mass, FTOT, timestep, VX, VY, VZ)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public md\+\_\+latte\+\_\+mod\+::halfverlet (
+\begin{DoxyParamCaption}
+\item[{real({\bf dp}), dimension(\+:), intent(in)}]{mass, }
+\item[{real({\bf dp}), dimension(\+:,\+:), intent(in)}]{F\+T\+OT, }
+\item[{real({\bf dp}), intent(in)}]{timestep, }
+\item[{real({\bf dp}), dimension(\+:), intent(inout)}]{VX, }
+\item[{real({\bf dp}), dimension(\+:), intent(inout)}]{VY, }
+\item[{real({\bf dp}), dimension(\+:), intent(inout)}]{VZ}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacemd__latte__mod_adcfda7e13717a0a3817a7897a3130621}{}\label{namespacemd__latte__mod_adcfda7e13717a0a3817a7897a3130621}
+
+
+Half Verlet integration. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em mass} & Mass of every atom in the system. \\
+\hline
+{\em F\+T\+OT} & Total force on every atom. \\
+\hline
+{\em timestep} & Time step for Verlet integration. \\
+\hline
+{\em VX} & Velocities for the x direction. \\
+\hline
+{\em VY} & Velocities for the y direction. \\
+\hline
+{\em VZ} & Velocities for the z direction. \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 104 of file md\+\_\+latte\+\_\+mod.\+F90.
+
+\index{md\+\_\+latte\+\_\+mod@{md\+\_\+latte\+\_\+mod}!parse\+\_\+md@{parse\+\_\+md}}
+\index{parse\+\_\+md@{parse\+\_\+md}!md\+\_\+latte\+\_\+mod@{md\+\_\+latte\+\_\+mod}}
+\subsubsection[{\texorpdfstring{parse\+\_\+md(md, filename)}{parse_md(md, filename)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public md\+\_\+latte\+\_\+mod\+::parse\+\_\+md (
+\begin{DoxyParamCaption}
+\item[{type({\bf md\+\_\+type}), intent(inout)}]{md, }
+\item[{character(len=$\ast$)}]{filename}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacemd__latte__mod_a95359c236cf2c905492e434456bbbd2e}{}\label{namespacemd__latte__mod_a95359c236cf2c905492e434456bbbd2e}
+
+
+The parser for md solver. 
+
+
+
+Definition at line 46 of file md\+\_\+latte\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacemd__latte__mod_a95359c236cf2c905492e434456bbbd2e_cgraph}
+\end{center}
+\end{figure}
+
+
+\index{md\+\_\+latte\+\_\+mod@{md\+\_\+latte\+\_\+mod}!updatecoords@{updatecoords}}
+\index{updatecoords@{updatecoords}!md\+\_\+latte\+\_\+mod@{md\+\_\+latte\+\_\+mod}}
+\subsubsection[{\texorpdfstring{updatecoords(origin, lattice\+\_\+vector, timestep, V\+X, V\+Y, V\+Z, coordinate)}{updatecoords(origin, lattice_vector, timestep, VX, VY, VZ, coordinate)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public md\+\_\+latte\+\_\+mod\+::updatecoords (
+\begin{DoxyParamCaption}
+\item[{real({\bf dp}), dimension(\+:), intent(in)}]{origin, }
+\item[{real({\bf dp}), dimension(\+:,\+:), intent(in)}]{lattice\+\_\+vector, }
+\item[{real({\bf dp}), intent(in)}]{timestep, }
+\item[{real({\bf dp}), dimension(\+:), intent(in)}]{VX, }
+\item[{real({\bf dp}), dimension(\+:), intent(in)}]{VY, }
+\item[{real({\bf dp}), dimension(\+:), intent(in)}]{VZ, }
+\item[{real({\bf dp}), dimension(\+:,\+:), intent(inout)}]{coordinate}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacemd__latte__mod_ac9498e4a850c320357ff07f5a6d779f2}{}\label{namespacemd__latte__mod_ac9498e4a850c320357ff07f5a6d779f2}
+
+
+Update atomic positions. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em origin} & Coordinate origin. \\
+\hline
+{\em lattice\+\_\+vector} & Lattice vectors of the system. \\
+\hline
+{\em timestep} & Time step for Verlet integration. \\
+\hline
+{\em VX} & Velocities for the x direction. \\
+\hline
+{\em VY} & Velocities for the y direction. \\
+\hline
+{\em VZ} & Velocities for the z direction. \\
+\hline
+{\em coordinate} & Coordinates of every atom in the system. \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 125 of file md\+\_\+latte\+\_\+mod.\+F90.
+
+
+
+\subsection{Variable Documentation}
+\index{md\+\_\+latte\+\_\+mod@{md\+\_\+latte\+\_\+mod}!dp@{dp}}
+\index{dp@{dp}!md\+\_\+latte\+\_\+mod@{md\+\_\+latte\+\_\+mod}}
+\subsubsection[{\texorpdfstring{dp}{dp}}]{\setlength{\rightskip}{0pt plus 5cm}integer, parameter md\+\_\+latte\+\_\+mod\+::dp = kind(1.\+0d0)\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{namespacemd__latte__mod_a072df9da05323945372adf7f2c5bb813}{}\label{namespacemd__latte__mod_a072df9da05323945372adf7f2c5bb813}
+
+
+Definition at line 16 of file md\+\_\+latte\+\_\+mod.\+F90.
+
+\index{md\+\_\+latte\+\_\+mod@{md\+\_\+latte\+\_\+mod}!f2v@{f2v}}
+\index{f2v@{f2v}!md\+\_\+latte\+\_\+mod@{md\+\_\+latte\+\_\+mod}}
+\subsubsection[{\texorpdfstring{f2v}{f2v}}]{\setlength{\rightskip}{0pt plus 5cm}real({\bf dp}), parameter md\+\_\+latte\+\_\+mod\+::f2v = 0.\+01602176487\+\_\+dp/1.\+660548782\+\_\+dp\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{namespacemd__latte__mod_a510ba9ee35dbd2ef5f7fa93a613ecbc1}{}\label{namespacemd__latte__mod_a510ba9ee35dbd2ef5f7fa93a613ecbc1}
+
+
+Definition at line 18 of file md\+\_\+latte\+\_\+mod.\+F90.
+

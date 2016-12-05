@@ -1,0 +1,527 @@
+\hypertarget{namespacesp2__mod}{}\section{sp2\+\_\+mod Module Reference}
+\label{namespacesp2__mod}\index{sp2\+\_\+mod@{sp2\+\_\+mod}}
+
+
+The S\+P2 module.  
+
+
+\subsection*{Functions/\+Subroutines}
+\begin{DoxyCompactItemize}
+\item 
+subroutine, public \hyperlink{namespacesp2__mod_aabe1daa498127fd0a9315724f3a53114}{sp2\+\_\+basic} (h\+\_\+bml, rho\+\_\+bml, threshold, bndfil, minsp2iter, maxsp2iter, sp2conv, idemtol, verbose)
+\begin{DoxyCompactList}\small\item\em Calculates the density matrix from a Hamiltonian matrix by purification. The method implemented here is the very first verion of the S\+P2 method. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacesp2__mod_ae73d9e4b71bdd4b43f24fc368e46b5ae}{sp2\+\_\+alg2} (h\+\_\+bml, rho\+\_\+bml, threshold, bndfil, minsp2iter, maxsp2iter, sp2conv, idemtol, verbose)
+\item 
+subroutine, public \hyperlink{namespacesp2__mod_a9ccefe76fd79cf1ce6ad6abf5e213db6}{sp2\+\_\+alg2\+\_\+genseq} (h\+\_\+bml, rho\+\_\+bml, threshold, bndfil, minsp2iter, maxsp2iter, sp2conv, idemtol, pp, icount, vv, verbose)
+\item 
+subroutine, public \hyperlink{namespacesp2__mod_a153225d8f56a362b8ddb3563d9947832}{sp2\+\_\+alg2\+\_\+seq} (h\+\_\+bml, rho\+\_\+bml, threshold, pp, icount, vv, verbose)
+\item 
+subroutine, public \hyperlink{namespacesp2__mod_a7edf335322f968501729c30a1916dd78}{sp2\+\_\+alg2\+\_\+seq\+\_\+inplace} (rho\+\_\+bml, threshold, pp, icount, vv, mineval, maxeval, verbose)
+\item 
+subroutine, public \hyperlink{namespacesp2__mod_a7867ea45bbc8c0792cf818784d6fab70}{sp2\+\_\+alg1} (h\+\_\+bml, rho\+\_\+bml, threshold, bndfil, minsp2iter, maxsp2iter, sp2conv, idemtol, verbose)
+\item 
+subroutine, public \hyperlink{namespacesp2__mod_a16a280baf4c5ece54cabbc60c8fae9c6}{sp2\+\_\+alg1\+\_\+genseq} (h\+\_\+bml, rho\+\_\+bml, threshold, bndfil, minsp2iter, maxsp2iter, sp2conv, idemtol, pp, icount, vv)
+\item 
+subroutine, public \hyperlink{namespacesp2__mod_a875790d96f3d80730b014f86c302120c}{sp2\+\_\+alg1\+\_\+seq} (h\+\_\+bml, rho\+\_\+bml, threshold, pp, icount, vv)
+\item 
+subroutine, public \hyperlink{namespacesp2__mod_a34524c7311d08ae95b73494743fb2f8b}{sp2\+\_\+alg1\+\_\+seq\+\_\+inplace} (rho\+\_\+bml, threshold, pp, icount, vv, mineval, maxeval)
+\item 
+subroutine, public \hyperlink{namespacesp2__mod_aa3ff6680bb4ddc66f19ab4b846bfa409}{sp2\+\_\+submatrix} (ham\+\_\+bml, rho\+\_\+bml, threshold, pp, icount, vv, mineval, maxeval, core\+\_\+size)
+\begin{DoxyCompactList}\small\item\em Perform S\+P2 algorithm using sequence and calculate norm for a submatrix. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacesp2__mod_af710ad6ea6b5be6c31c275d122f31c20}{sp2\+\_\+submatrix\+\_\+inplace} (rho\+\_\+bml, threshold, pp, icount, vv, mineval, maxeval, core\+\_\+size)
+\end{DoxyCompactItemize}
+\subsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+integer, parameter \hyperlink{namespacesp2__mod_aa6d72c1bff1f1df8dd2c67d04709a3ff}{dp} = kind(1.\+0d0)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+The S\+P2 module. 
+
+\begin{DoxyAuthor}{Author}
+S. Mniszewski (\href{mailto:smn@lanl.gov}{\tt smn@lanl.\+gov})
+\end{DoxyAuthor}
+This subroutine implements Niklasson\textquotesingle{}s S\+P2 density matrix purification algorithm. 
+
+\subsection{Function/\+Subroutine Documentation}
+\index{sp2\+\_\+mod@{sp2\+\_\+mod}!sp2\+\_\+alg1@{sp2\+\_\+alg1}}
+\index{sp2\+\_\+alg1@{sp2\+\_\+alg1}!sp2\+\_\+mod@{sp2\+\_\+mod}}
+\subsubsection[{\texorpdfstring{sp2\+\_\+alg1(h\+\_\+bml, rho\+\_\+bml, threshold, bndfil, minsp2iter, maxsp2iter, sp2conv, idemtol, verbose)}{sp2_alg1(h_bml, rho_bml, threshold, bndfil, minsp2iter, maxsp2iter, sp2conv, idemtol, verbose)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public sp2\+\_\+mod\+::sp2\+\_\+alg1 (
+\begin{DoxyParamCaption}
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(in)}]{h\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(inout)}]{rho\+\_\+bml, }
+\item[{real({\bf dp}), intent(in)}]{threshold, }
+\item[{real({\bf dp}), intent(in)}]{bndfil, }
+\item[{integer, intent(in)}]{minsp2iter, }
+\item[{integer, intent(in)}]{maxsp2iter, }
+\item[{character(len=$\ast$), intent(in)}]{sp2conv, }
+\item[{real({\bf dp}), intent(in)}]{idemtol, }
+\item[{integer, intent(in), optional}]{verbose}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacesp2__mod_a7867ea45bbc8c0792cf818784d6fab70}{}\label{namespacesp2__mod_a7867ea45bbc8c0792cf818784d6fab70}
+
+
+Definition at line 624 of file sp2\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacesp2__mod_a7867ea45bbc8c0792cf818784d6fab70_cgraph}
+\end{center}
+\end{figure}
+
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=255pt]{namespacesp2__mod_a7867ea45bbc8c0792cf818784d6fab70_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{sp2\+\_\+mod@{sp2\+\_\+mod}!sp2\+\_\+alg1\+\_\+genseq@{sp2\+\_\+alg1\+\_\+genseq}}
+\index{sp2\+\_\+alg1\+\_\+genseq@{sp2\+\_\+alg1\+\_\+genseq}!sp2\+\_\+mod@{sp2\+\_\+mod}}
+\subsubsection[{\texorpdfstring{sp2\+\_\+alg1\+\_\+genseq(h\+\_\+bml, rho\+\_\+bml, threshold, bndfil, minsp2iter, maxsp2iter, sp2conv, idemtol, pp, icount, vv)}{sp2_alg1_genseq(h_bml, rho_bml, threshold, bndfil, minsp2iter, maxsp2iter, sp2conv, idemtol, pp, icount, vv)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public sp2\+\_\+mod\+::sp2\+\_\+alg1\+\_\+genseq (
+\begin{DoxyParamCaption}
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(in)}]{h\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(inout)}]{rho\+\_\+bml, }
+\item[{real({\bf dp}), intent(in)}]{threshold, }
+\item[{real({\bf dp}), intent(in)}]{bndfil, }
+\item[{integer, intent(in)}]{minsp2iter, }
+\item[{integer, intent(in)}]{maxsp2iter, }
+\item[{character(len=$\ast$), intent(in)}]{sp2conv, }
+\item[{real({\bf dp}), intent(in)}]{idemtol, }
+\item[{integer, dimension(\+:), intent(inout)}]{pp, }
+\item[{integer, intent(inout)}]{icount, }
+\item[{real({\bf dp}), dimension(\+:), intent(inout)}]{vv}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacesp2__mod_a16a280baf4c5ece54cabbc60c8fae9c6}{}\label{namespacesp2__mod_a16a280baf4c5ece54cabbc60c8fae9c6}
+
+
+Definition at line 751 of file sp2\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacesp2__mod_a16a280baf4c5ece54cabbc60c8fae9c6_cgraph}
+\end{center}
+\end{figure}
+
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=292pt]{namespacesp2__mod_a16a280baf4c5ece54cabbc60c8fae9c6_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{sp2\+\_\+mod@{sp2\+\_\+mod}!sp2\+\_\+alg1\+\_\+seq@{sp2\+\_\+alg1\+\_\+seq}}
+\index{sp2\+\_\+alg1\+\_\+seq@{sp2\+\_\+alg1\+\_\+seq}!sp2\+\_\+mod@{sp2\+\_\+mod}}
+\subsubsection[{\texorpdfstring{sp2\+\_\+alg1\+\_\+seq(h\+\_\+bml, rho\+\_\+bml, threshold, pp, icount, vv)}{sp2_alg1_seq(h_bml, rho_bml, threshold, pp, icount, vv)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public sp2\+\_\+mod\+::sp2\+\_\+alg1\+\_\+seq (
+\begin{DoxyParamCaption}
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(in)}]{h\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(inout)}]{rho\+\_\+bml, }
+\item[{real({\bf dp}), intent(in)}]{threshold, }
+\item[{integer, dimension(\+:), intent(inout)}]{pp, }
+\item[{integer, intent(inout)}]{icount, }
+\item[{real({\bf dp}), dimension(\+:), intent(inout)}]{vv}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacesp2__mod_a875790d96f3d80730b014f86c302120c}{}\label{namespacesp2__mod_a875790d96f3d80730b014f86c302120c}
+
+
+Definition at line 880 of file sp2\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacesp2__mod_a875790d96f3d80730b014f86c302120c_cgraph}
+\end{center}
+\end{figure}
+
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=276pt]{namespacesp2__mod_a875790d96f3d80730b014f86c302120c_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{sp2\+\_\+mod@{sp2\+\_\+mod}!sp2\+\_\+alg1\+\_\+seq\+\_\+inplace@{sp2\+\_\+alg1\+\_\+seq\+\_\+inplace}}
+\index{sp2\+\_\+alg1\+\_\+seq\+\_\+inplace@{sp2\+\_\+alg1\+\_\+seq\+\_\+inplace}!sp2\+\_\+mod@{sp2\+\_\+mod}}
+\subsubsection[{\texorpdfstring{sp2\+\_\+alg1\+\_\+seq\+\_\+inplace(rho\+\_\+bml, threshold, pp, icount, vv, mineval, maxeval)}{sp2_alg1_seq_inplace(rho_bml, threshold, pp, icount, vv, mineval, maxeval)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public sp2\+\_\+mod\+::sp2\+\_\+alg1\+\_\+seq\+\_\+inplace (
+\begin{DoxyParamCaption}
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(inout)}]{rho\+\_\+bml, }
+\item[{real({\bf dp}), intent(in)}]{threshold, }
+\item[{integer, dimension(\+:), intent(inout)}]{pp, }
+\item[{integer, intent(inout)}]{icount, }
+\item[{real({\bf dp}), dimension(\+:), intent(inout)}]{vv, }
+\item[{real({\bf dp}), intent(in)}]{mineval, }
+\item[{real({\bf dp}), intent(in)}]{maxeval}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacesp2__mod_a34524c7311d08ae95b73494743fb2f8b}{}\label{namespacesp2__mod_a34524c7311d08ae95b73494743fb2f8b}
+
+
+Definition at line 971 of file sp2\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacesp2__mod_a34524c7311d08ae95b73494743fb2f8b_cgraph}
+\end{center}
+\end{figure}
+
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=276pt]{namespacesp2__mod_a34524c7311d08ae95b73494743fb2f8b_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{sp2\+\_\+mod@{sp2\+\_\+mod}!sp2\+\_\+alg2@{sp2\+\_\+alg2}}
+\index{sp2\+\_\+alg2@{sp2\+\_\+alg2}!sp2\+\_\+mod@{sp2\+\_\+mod}}
+\subsubsection[{\texorpdfstring{sp2\+\_\+alg2(h\+\_\+bml, rho\+\_\+bml, threshold, bndfil, minsp2iter, maxsp2iter, sp2conv, idemtol, verbose)}{sp2_alg2(h_bml, rho_bml, threshold, bndfil, minsp2iter, maxsp2iter, sp2conv, idemtol, verbose)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public sp2\+\_\+mod\+::sp2\+\_\+alg2 (
+\begin{DoxyParamCaption}
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(in)}]{h\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(inout)}]{rho\+\_\+bml, }
+\item[{real({\bf dp}), intent(in)}]{threshold, }
+\item[{real({\bf dp}), intent(in)}]{bndfil, }
+\item[{integer, intent(in)}]{minsp2iter, }
+\item[{integer, intent(in)}]{maxsp2iter, }
+\item[{character(len=$\ast$), intent(in)}]{sp2conv, }
+\item[{real({\bf dp}), intent(in)}]{idemtol, }
+\item[{integer, intent(in), optional}]{verbose}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacesp2__mod_ae73d9e4b71bdd4b43f24fc368e46b5ae}{}\label{namespacesp2__mod_ae73d9e4b71bdd4b43f24fc368e46b5ae}
+
+
+Definition at line 153 of file sp2\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacesp2__mod_ae73d9e4b71bdd4b43f24fc368e46b5ae_cgraph}
+\end{center}
+\end{figure}
+
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=255pt]{namespacesp2__mod_ae73d9e4b71bdd4b43f24fc368e46b5ae_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{sp2\+\_\+mod@{sp2\+\_\+mod}!sp2\+\_\+alg2\+\_\+genseq@{sp2\+\_\+alg2\+\_\+genseq}}
+\index{sp2\+\_\+alg2\+\_\+genseq@{sp2\+\_\+alg2\+\_\+genseq}!sp2\+\_\+mod@{sp2\+\_\+mod}}
+\subsubsection[{\texorpdfstring{sp2\+\_\+alg2\+\_\+genseq(h\+\_\+bml, rho\+\_\+bml, threshold, bndfil, minsp2iter, maxsp2iter, sp2conv, idemtol, pp, icount, vv, verbose)}{sp2_alg2_genseq(h_bml, rho_bml, threshold, bndfil, minsp2iter, maxsp2iter, sp2conv, idemtol, pp, icount, vv, verbose)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public sp2\+\_\+mod\+::sp2\+\_\+alg2\+\_\+genseq (
+\begin{DoxyParamCaption}
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(in)}]{h\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(inout)}]{rho\+\_\+bml, }
+\item[{real({\bf dp}), intent(in)}]{threshold, }
+\item[{real({\bf dp}), intent(in)}]{bndfil, }
+\item[{integer, intent(in)}]{minsp2iter, }
+\item[{integer, intent(in)}]{maxsp2iter, }
+\item[{character(len=$\ast$), intent(in)}]{sp2conv, }
+\item[{real({\bf dp}), intent(in)}]{idemtol, }
+\item[{integer, dimension(\+:), intent(inout)}]{pp, }
+\item[{integer, intent(inout)}]{icount, }
+\item[{real({\bf dp}), dimension(\+:), intent(inout)}]{vv, }
+\item[{integer, intent(in), optional}]{verbose}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacesp2__mod_a9ccefe76fd79cf1ce6ad6abf5e213db6}{}\label{namespacesp2__mod_a9ccefe76fd79cf1ce6ad6abf5e213db6}
+
+
+Definition at line 285 of file sp2\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacesp2__mod_a9ccefe76fd79cf1ce6ad6abf5e213db6_cgraph}
+\end{center}
+\end{figure}
+
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacesp2__mod_a9ccefe76fd79cf1ce6ad6abf5e213db6_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{sp2\+\_\+mod@{sp2\+\_\+mod}!sp2\+\_\+alg2\+\_\+seq@{sp2\+\_\+alg2\+\_\+seq}}
+\index{sp2\+\_\+alg2\+\_\+seq@{sp2\+\_\+alg2\+\_\+seq}!sp2\+\_\+mod@{sp2\+\_\+mod}}
+\subsubsection[{\texorpdfstring{sp2\+\_\+alg2\+\_\+seq(h\+\_\+bml, rho\+\_\+bml, threshold, pp, icount, vv, verbose)}{sp2_alg2_seq(h_bml, rho_bml, threshold, pp, icount, vv, verbose)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public sp2\+\_\+mod\+::sp2\+\_\+alg2\+\_\+seq (
+\begin{DoxyParamCaption}
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(in)}]{h\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(inout)}]{rho\+\_\+bml, }
+\item[{real({\bf dp}), intent(in)}]{threshold, }
+\item[{integer, dimension(\+:), intent(inout)}]{pp, }
+\item[{integer, intent(inout)}]{icount, }
+\item[{real({\bf dp}), dimension(\+:), intent(inout)}]{vv, }
+\item[{integer, intent(in), optional}]{verbose}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacesp2__mod_a153225d8f56a362b8ddb3563d9947832}{}\label{namespacesp2__mod_a153225d8f56a362b8ddb3563d9947832}
+
+
+Definition at line 432 of file sp2\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacesp2__mod_a153225d8f56a362b8ddb3563d9947832_cgraph}
+\end{center}
+\end{figure}
+
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=276pt]{namespacesp2__mod_a153225d8f56a362b8ddb3563d9947832_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{sp2\+\_\+mod@{sp2\+\_\+mod}!sp2\+\_\+alg2\+\_\+seq\+\_\+inplace@{sp2\+\_\+alg2\+\_\+seq\+\_\+inplace}}
+\index{sp2\+\_\+alg2\+\_\+seq\+\_\+inplace@{sp2\+\_\+alg2\+\_\+seq\+\_\+inplace}!sp2\+\_\+mod@{sp2\+\_\+mod}}
+\subsubsection[{\texorpdfstring{sp2\+\_\+alg2\+\_\+seq\+\_\+inplace(rho\+\_\+bml, threshold, pp, icount, vv, mineval, maxeval, verbose)}{sp2_alg2_seq_inplace(rho_bml, threshold, pp, icount, vv, mineval, maxeval, verbose)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public sp2\+\_\+mod\+::sp2\+\_\+alg2\+\_\+seq\+\_\+inplace (
+\begin{DoxyParamCaption}
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(inout)}]{rho\+\_\+bml, }
+\item[{real({\bf dp}), intent(in)}]{threshold, }
+\item[{integer, dimension(\+:), intent(inout)}]{pp, }
+\item[{integer, intent(inout)}]{icount, }
+\item[{real({\bf dp}), dimension(\+:), intent(inout)}]{vv, }
+\item[{real({\bf dp}), intent(in), optional}]{mineval, }
+\item[{real({\bf dp}), intent(in), optional}]{maxeval, }
+\item[{integer, intent(in), optional}]{verbose}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacesp2__mod_a7edf335322f968501729c30a1916dd78}{}\label{namespacesp2__mod_a7edf335322f968501729c30a1916dd78}
+
+
+Definition at line 528 of file sp2\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacesp2__mod_a7edf335322f968501729c30a1916dd78_cgraph}
+\end{center}
+\end{figure}
+
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=276pt]{namespacesp2__mod_a7edf335322f968501729c30a1916dd78_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{sp2\+\_\+mod@{sp2\+\_\+mod}!sp2\+\_\+basic@{sp2\+\_\+basic}}
+\index{sp2\+\_\+basic@{sp2\+\_\+basic}!sp2\+\_\+mod@{sp2\+\_\+mod}}
+\subsubsection[{\texorpdfstring{sp2\+\_\+basic(h\+\_\+bml, rho\+\_\+bml, threshold, bndfil, minsp2iter, maxsp2iter, sp2conv, idemtol, verbose)}{sp2_basic(h_bml, rho_bml, threshold, bndfil, minsp2iter, maxsp2iter, sp2conv, idemtol, verbose)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public sp2\+\_\+mod\+::sp2\+\_\+basic (
+\begin{DoxyParamCaption}
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(in)}]{h\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(inout)}]{rho\+\_\+bml, }
+\item[{real({\bf dp})}]{threshold, }
+\item[{real({\bf dp})}]{bndfil, }
+\item[{integer}]{minsp2iter, }
+\item[{integer}]{maxsp2iter, }
+\item[{character(len=$\ast$), intent(in)}]{sp2conv, }
+\item[{real({\bf dp})}]{idemtol, }
+\item[{integer}]{verbose}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacesp2__mod_aabe1daa498127fd0a9315724f3a53114}{}\label{namespacesp2__mod_aabe1daa498127fd0a9315724f3a53114}
+
+
+Calculates the density matrix from a Hamiltonian matrix by purification. The method implemented here is the very first verion of the S\+P2 method. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em h\+\_\+bml} & Input Hamiltonian matrix \\
+\hline
+{\em rho\+\_\+bml} & Output density matrix \\
+\hline
+{\em threshold} & Threshold for sparse matrix algebra \\
+\hline
+{\em bndfil} & Bond \\
+\hline
+{\em minsp2iter} & Minimum sp2 iterations \\
+\hline
+{\em maxsp2iter} & Maximum S\+P2 iterations \\
+\hline
+{\em sp2conv} & Convergence type \\
+\hline
+{\em idemtol} & Idempotency tolerance \\
+\hline
+{\em verbose} & A verbosity level \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 52 of file sp2\+\_\+mod.\+F90.
+
+
+
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacesp2__mod_aabe1daa498127fd0a9315724f3a53114_cgraph}
+\end{center}
+\end{figure}
+
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=261pt]{namespacesp2__mod_aabe1daa498127fd0a9315724f3a53114_icgraph}
+\end{center}
+\end{figure}
+
+
+\index{sp2\+\_\+mod@{sp2\+\_\+mod}!sp2\+\_\+submatrix@{sp2\+\_\+submatrix}}
+\index{sp2\+\_\+submatrix@{sp2\+\_\+submatrix}!sp2\+\_\+mod@{sp2\+\_\+mod}}
+\subsubsection[{\texorpdfstring{sp2\+\_\+submatrix(ham\+\_\+bml, rho\+\_\+bml, threshold, pp, icount, vv, mineval, maxeval, core\+\_\+size)}{sp2_submatrix(ham_bml, rho_bml, threshold, pp, icount, vv, mineval, maxeval, core_size)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public sp2\+\_\+mod\+::sp2\+\_\+submatrix (
+\begin{DoxyParamCaption}
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(in)}]{ham\+\_\+bml, }
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(inout)}]{rho\+\_\+bml, }
+\item[{real({\bf dp}), intent(in)}]{threshold, }
+\item[{integer, dimension(\+:), intent(in)}]{pp, }
+\item[{integer, intent(in)}]{icount, }
+\item[{real({\bf dp}), dimension(\+:), intent(inout)}]{vv, }
+\item[{real({\bf dp}), intent(in)}]{mineval, }
+\item[{real({\bf dp}), intent(in)}]{maxeval, }
+\item[{integer, intent(in)}]{core\+\_\+size}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacesp2__mod_aa3ff6680bb4ddc66f19ab4b846bfa409}{}\label{namespacesp2__mod_aa3ff6680bb4ddc66f19ab4b846bfa409}
+
+
+Perform S\+P2 algorithm using sequence and calculate norm for a submatrix. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em rho\+\_\+bml} & Input Hamiltonian/\+Output density matrix \\
+\hline
+{\em threshold} & Threshold for sparse matrix algebra \\
+\hline
+{\em pp} & Vector containing sequence of 0s and 1s \\
+\hline
+{\em icount} & Sequence count \\
+\hline
+{\em vv} & Vector of sum of squares per iteration \\
+\hline
+{\em mineval} & Min value used for normalization (optional) \\
+\hline
+{\em maxeval} & Max value used for normalization (optional) \\
+\hline
+{\em core\+\_\+size} & Number of core rows \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 1061 of file sp2\+\_\+mod.\+F90.
+
+\index{sp2\+\_\+mod@{sp2\+\_\+mod}!sp2\+\_\+submatrix\+\_\+inplace@{sp2\+\_\+submatrix\+\_\+inplace}}
+\index{sp2\+\_\+submatrix\+\_\+inplace@{sp2\+\_\+submatrix\+\_\+inplace}!sp2\+\_\+mod@{sp2\+\_\+mod}}
+\subsubsection[{\texorpdfstring{sp2\+\_\+submatrix\+\_\+inplace(rho\+\_\+bml, threshold, pp, icount, vv, mineval, maxeval, core\+\_\+size)}{sp2_submatrix_inplace(rho_bml, threshold, pp, icount, vv, mineval, maxeval, core_size)}}]{\setlength{\rightskip}{0pt plus 5cm}subroutine, public sp2\+\_\+mod\+::sp2\+\_\+submatrix\+\_\+inplace (
+\begin{DoxyParamCaption}
+\item[{type(bml\+\_\+matrix\+\_\+t), intent(inout)}]{rho\+\_\+bml, }
+\item[{real({\bf dp}), intent(in)}]{threshold, }
+\item[{integer, dimension(\+:), intent(inout)}]{pp, }
+\item[{integer, intent(inout)}]{icount, }
+\item[{real({\bf dp}), dimension(\+:), intent(inout)}]{vv, }
+\item[{real({\bf dp}), intent(in)}]{mineval, }
+\item[{real({\bf dp}), intent(in)}]{maxeval, }
+\item[{integer, intent(in)}]{core\+\_\+size}
+\end{DoxyParamCaption}
+)}\hypertarget{namespacesp2__mod_af710ad6ea6b5be6c31c275d122f31c20}{}\label{namespacesp2__mod_af710ad6ea6b5be6c31c275d122f31c20}
+
+
+Definition at line 1130 of file sp2\+\_\+mod.\+F90.
+
+
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{namespacesp2__mod_af710ad6ea6b5be6c31c275d122f31c20_icgraph}
+\end{center}
+\end{figure}
+
+
+
+
+\subsection{Variable Documentation}
+\index{sp2\+\_\+mod@{sp2\+\_\+mod}!dp@{dp}}
+\index{dp@{dp}!sp2\+\_\+mod@{sp2\+\_\+mod}}
+\subsubsection[{\texorpdfstring{dp}{dp}}]{\setlength{\rightskip}{0pt plus 5cm}integer, parameter sp2\+\_\+mod\+::dp = kind(1.\+0d0)\hspace{0.3cm}{\ttfamily [private]}}\hypertarget{namespacesp2__mod_aa6d72c1bff1f1df8dd2c67d04709a3ff}{}\label{namespacesp2__mod_aa6d72c1bff1f1df8dd2c67d04709a3ff}
+
+
+Definition at line 21 of file sp2\+\_\+mod.\+F90.
+

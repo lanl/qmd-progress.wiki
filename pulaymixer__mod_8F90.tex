@@ -1,0 +1,21 @@
+\hypertarget{pulaymixer__mod_8F90}{}\section{/home/christian/qmd-\/progress/src/pulaymixer\+\_\+mod.F90 File Reference}
+\label{pulaymixer__mod_8F90}\index{/home/christian/qmd-\/progress/src/pulaymixer\+\_\+mod.\+F90@{/home/christian/qmd-\/progress/src/pulaymixer\+\_\+mod.\+F90}}
+\subsection*{Modules}
+\begin{DoxyCompactItemize}
+\item 
+module \hyperlink{namespacepulaymixer__mod}{pulaymixer\+\_\+mod}
+\begin{DoxyCompactList}\small\item\em Pulay mixer mode.
+
+Gets the best coefficient for mixing the charges during scf. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\subsection*{Functions/\+Subroutines}
+\begin{DoxyCompactItemize}
+\item 
+subroutine, public \hyperlink{namespacepulaymixer__mod_a167a682bc0a7f89f01ca7f156ff9720a}{pulaymixer\+\_\+mod\+::qmixer} (charges, oldcharges, dqin, dqout, scferror, piter, pulaycoef, mpulay, verbose)
+\begin{DoxyCompactList}\small\item\em Mixing the charges to acelerate scf convergence. \end{DoxyCompactList}\item 
+subroutine, public \hyperlink{namespacepulaymixer__mod_abcf9f9a21ff40332a0f3977ac5c9f717}{pulaymixer\+\_\+mod\+::linearmixer} (charges, oldcharges, scferror, linmixcoef, verbose)
+\begin{DoxyCompactList}\small\item\em Routine to perform linear mixing. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\subsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+integer, parameter \hyperlink{namespacepulaymixer__mod_a3749de7d48d0b0964ff500d7a295a9dd}{pulaymixer\+\_\+mod\+::dp} = kind(1.\+0d0)
+\end{DoxyCompactItemize}
