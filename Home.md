@@ -141,8 +141,7 @@ An example code can be find in `qmd-progress/examples/sp2run/src`. This
 folder contains a makefile and an example `mai.F90` code (application
 code) that uses both libraries. This code implements the
 “[SP2](http://journals.aps.org/prb/pdf/10.1103/PhysRevB.66.155115)”
-algorithm to solve for the density matrix given a Hamiltonian matrix
-@Mniszewski2015 [@Niklasson].
+algorithm to solve for the density matrix given a Hamiltonian matrix.
 
 To compile this code just do:
 
