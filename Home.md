@@ -6,15 +6,15 @@ library. It is a step-by-step explanation on how to use and contribute
 with this computational framework. The tutorial is organized as follows:
 First, it gives a guide on how to properly install these libraries and
 have a “sample program” running. Next, it shows how to add a
-functionality to the libraries. Finally, it shows how to integrate these
+functionality to the library. Finally, it shows how to integrate these
 libraries to an existing code. (This wiki is still under construction)
 
 Three level abstraction framework
 ---------------------------------
 
-These capabilities are included in a computational framework aiming to
-foster developments in computational chemistry packages. The framework
-relies on two main libraries (`PROGRESS` and
+These capability is part of a computational framework aiming to foster
+developments in computational chemistry packages. The framework relies
+on two main libraries (`PROGRESS` and
 [`BML`](https://github.com/qmmd/bml)) were the computational
 developments are performed. In the `BML` library, the basic matrix
 operations are taken into account. Essentially, these operations consist
@@ -118,8 +118,7 @@ For some applications and to use the graph-based approach, the METIS
 library needs to be installed. To do this, an installation package needs
 to be downloaded from the
 [METIS](http://glaros.dtc.umn.edu/gkhome/metis/metis/download) webpage.
-Follow the instructions to properly install the library as lines will
-need to be added in the application code to call this library.
+Follow the instructions to properly install this library.
 
 Compiling the application code with PROGRESS and BML
 ====================================================
