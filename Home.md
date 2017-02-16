@@ -26,8 +26,11 @@ is taken care by calling the `BML` library. At the highest end of the
 calls we have the “application code” which is the code that will benefit
 from the new techniques developed at the `PROGRESS` level.
 
-Requirements
+Installation
 ============
+
+Requirements
+------------
 
 In order to follow this tutorial, we will assume that the reader have a
 `LINUX` or `MAC` operative system with the following packages properly
@@ -60,8 +63,8 @@ typed are the following:
 follower will work and install the programs in the home directory
 (`$HOME`).
 
-Download:
-=========
+Download
+--------
 
 We will need to clone two essential repositories. One for PROGRESS:
 
@@ -83,14 +86,15 @@ and for BML go to:
 [`https://github.com/lanl/bml/tree/develop`](https://github.com/lanl/bml/tree/develop).
 
 Installing the libraries
-========================
+------------------------
 
 We first need to install the BML library. There is an `example_build.sh`
 file that has all the settings for both configuration and installation
 that are needed. Edit this file accordingly and then type:
 
-      $ cd bml; ./example_build.sh
-      $ cd build; make; make install 
+        $ cd bml; ./example_build.sh
+        $ cd build; make; make install 
+      
 
 To ensure bml is installed correctly type `$ make tests` or
 `$ make test ARGS="-V"` to see details of the output. Series of tests
@@ -100,8 +104,9 @@ After installing this library we need to install the PROGRESS library.
 Also for this library, there is an `example_build.sh` file that has all
 the settings for both configuration and installation.
 
-      $ cd bml; ./example_build.sh
-      $ cd build; make; make install 
+        $ cd bml; ./example_build.sh
+        $ cd build; make; make install 
+      
 
 You can test the installation by typing `$ make tests` in the same way
 as it is done for BML.
@@ -126,5 +131,28 @@ as following:
         bml_PATH = ${HOME}/bml
         metis_PATH = ${HOME}/Programs/metis-5.1.0
         
-        LINKLINE = -L${progress_PATH}/install/lib -lprogress -L${bml_PATH}/install/lib -lbml \                                                                           
-                      -L${metis_PATH}/install -lmetis 
+        COMPFLAGS+= -L${bml_PATH}/install/include -I${progress_PATH}/install/include 
+        
+        LINKFLAGS+= -L${progress_PATH}/install/lib -lprogress -L${bml_PATH}/install/lib -lbml \                                                                           
+        -L${metis_PATH}/install -lmetis 
+      
+
+An example code can be find in `qmd-progress/examples/sp2run/src`. This
+folder contains a makefile and an example `mai.F90` code (application
+code) that uses both libraries. This code implements the “SP2” algorithm
+to solve for the density matrix given a Hamiltonian matrix
+@Mniszewski2015 [@Niklasson].
+
+To compile this code just do:
+
+        $ cd ~/qmd-progress/examples/sp2run/src
+        $ make 
+      
+
+To run this code go to `qmd-progress/examples/sp2run/run`. In this
+folder you will find the Hamiltonian matrix in `.mtx` format and an
+input file (`input.in`). Try running the code as following:
+
+        $ cd ~/qmd-progress/examples/sp2run/run
+        $ ../src/main
+      
